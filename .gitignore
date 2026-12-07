@@ -1,0 +1,8 @@
+data/*.zip
+data/*.docx
+!data/zenodo.zip
+!data/protocol.docx
+!data/dryad_ppc.zip
+.venv/
+__pycache__/
+.DS_Store

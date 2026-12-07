@@ -1,0 +1,3 @@
+Rows, columns (13116, 42) Distinct strings 12804
+Complete triples 167
+Distinct Tg strings 8388
