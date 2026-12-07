@@ -2,7 +2,7 @@
 
 Can a measurement policy choose fewer frequencies while preserving the ability to reconstruct the unmeasured complex spectrum and estimate a relaxation time when the data support it?
 
-**Phase 1 is ready for review.** The review checkpoint covers the experimental feasibility studies and preliminary literature screening. Phase 2 requires the project owner's approval.
+**Phase 2 is ready for review.** The [Phase 2 report](docs/PHASE2.md) records 16 synthetic cases and the shared Debye, Cole–Cole and Havriliak–Negami forward evaluator. The approved [Phase 1 closeout](docs/PHASE1.md) contains the experimental feasibility studies.
 
 ## Start with the findings
 
@@ -28,4 +28,13 @@ python phase1_fit.py
 python ppc_audit.py data/dryad_ppc.zip
 ```
 
-`run.py` runs the nine unit tests, checks the original reference outputs, and regenerates the synthetic sanity check, Zenodo inventory, and overview. The remaining commands regenerate the figures and machine-readable audit tables. The checked-in reports document the analysis settings, candidate regimes, and open provenance questions.
+`run.py` runs the unit tests, checks the original reference outputs, and regenerates the synthetic sanity check, Zenodo inventory, and overview. The remaining commands regenerate the figures and machine-readable audit tables. The checked-in reports document the analysis settings, candidate regimes, and open provenance questions.
+
+## Reproduce Phase 2
+
+```sh
+python -m unittest -v
+python phase2_forward.py
+```
+
+The generator writes the [case manifest](results/phase2/cases.csv), [noiseless spectra](results/phase2/spectra.csv), [peak checks](results/phase2/peak_checks.csv), and [coverage figure](results/phase2/peak_coverage.png).
