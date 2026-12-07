@@ -4,9 +4,11 @@ from scipy.optimize import least_squares
 from pathlib import Path
 import csv
 
+from forward_models import relative_permittivity
+
 def debye(f, p):
     high, strength, log_tau = p
-    return high + strength/(1 + 2j*np.pi*f*10**log_tau)
+    return relative_permittivity(f, high, strength, 10**log_tau)
 
 def fit(f,y):
     def residual(p):

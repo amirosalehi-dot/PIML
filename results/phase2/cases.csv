@@ -1,0 +1,17 @@
+source,case_id,model,peak_placement,alpha,beta,target_peak_hz,tau_s,sigma_dc_s_m,epsilon_inf,delta_epsilon,tau_peak_s
+synthetic,debye_below_band,Debye,below band,1.0,1.0,0.1,1.5915494309189535,0.0,2.4,0.35,1.5915494309189535
+synthetic,debye_lower_edge,Debye,lower edge,1.0,1.0,1.0,0.15915494309189535,0.0,2.4,0.35,0.15915494309189535
+synthetic,debye_inside_band,Debye,inside band,1.0,1.0,333.0,0.00047794277204773377,0.0,2.4,0.35,0.00047794277204773377
+synthetic,debye_upper_edge,Debye,upper edge,1.0,1.0,100000.0,1.5915494309189535e-06,0.0,2.4,0.35,1.5915494309189535e-06
+synthetic,debye_above_band,Debye,above band,1.0,1.0,1000000.0,1.5915494309189535e-07,0.0,2.4,0.35,1.5915494309189535e-07
+synthetic,cole_cole_below_band,Cole–Cole,below band,0.7,1.0,0.1,1.5915494309189535,0.0,2.4,0.35,1.5915494309189535
+synthetic,cole_cole_lower_edge,Cole–Cole,lower edge,0.7,1.0,1.0,0.15915494309189535,0.0,2.4,0.35,0.15915494309189535
+synthetic,cole_cole_inside_band,Cole–Cole,inside band,0.7,1.0,333.0,0.00047794277204773377,0.0,2.4,0.35,0.00047794277204773377
+synthetic,cole_cole_upper_edge,Cole–Cole,upper edge,0.7,1.0,100000.0,1.5915494309189535e-06,0.0,2.4,0.35,1.5915494309189535e-06
+synthetic,cole_cole_above_band,Cole–Cole,above band,0.7,1.0,1000000.0,1.5915494309189535e-07,0.0,2.4,0.35,1.5915494309189535e-07
+synthetic,hn_below_band,HN,below band,0.68,0.47,0.1,4.357803448229991,0.0,2.4,0.35,1.5915494309189535
+synthetic,hn_lower_edge,HN,lower edge,0.68,0.47,1.0,0.43578034482299915,0.0,2.4,0.35,0.15915494309189535
+synthetic,hn_inside_band,HN,inside band,0.68,0.47,333.0,0.0013086496841531506,0.0,2.4,0.35,0.00047794277204773377
+synthetic,hn_upper_edge,HN,upper edge,0.68,0.47,100000.0,4.357803448229992e-06,0.0,2.4,0.35,1.5915494309189535e-06
+synthetic,hn_above_band,HN,above band,0.68,0.47,1000000.0,4.357803448229992e-07,0.0,2.4,0.35,1.5915494309189535e-07
+synthetic,hn_inside_band_dc,HN,inside band,0.68,0.47,333.0,0.0013086496841531506,8e-10,2.4,0.35,0.00047794277204773377

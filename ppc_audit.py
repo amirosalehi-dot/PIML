@@ -14,6 +14,8 @@ from scipy.optimize import least_squares
 from scipy.signal import find_peaks
 
 from baseline import debye
+from forward_models import peak_time_ratio as peak_ratio
+from forward_models import relative_permittivity
 
 SHA256 = "a1dfa4195c40e056d46fe8ed8f22cdbb9b1457714f1b2b4c3c85bac3a31381d2"
 TEMPERATURES = (315, 319, 324, 330, 334)
@@ -44,11 +46,6 @@ def read_spectra(path):
     return values[:, 0], values[:, 1:6] - 1j * values[:, 6:11]
 
 
-def peak_ratio(alpha, beta):
-    return (np.sin(np.pi * alpha * beta / (2 + 2 * beta))
-            / np.sin(np.pi * alpha / (2 + 2 * beta))) ** (1 / alpha)
-
-
 def predict(model, f, parameters):
     high, strength, log_peak, *shape = parameters
     tau_peak = 1 / (2 * np.pi * 10 ** log_peak)
@@ -57,7 +54,7 @@ def predict(model, f, parameters):
     alpha = shape[0]
     beta = shape[1] if model == "hn" else 1
     tau_hn = tau_peak / peak_ratio(alpha, beta)
-    return high + strength / (1 + (2j * np.pi * f * tau_hn) ** alpha) ** beta
+    return relative_permittivity(f, high, strength, tau_hn, alpha=alpha, beta=beta)
 
 
 def fit_model(model, f, y, loss_weight):

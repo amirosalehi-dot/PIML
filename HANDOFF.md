@@ -2,7 +2,7 @@
 
 ## Current checkpoint
 
-Phase 1 is complete and ready for project-owner review. Start with [the Phase 1 closeout](docs/PHASE1.md). The Zenodo and PPC audits, public source files, machine-readable results, figures, and reproduction commands are included in this review branch. Wait for explicit approval before starting Phase 2.
+The project owner approved Phase 1 and authorized a draft Phase 2 PR. See the [Phase 2 report](docs/PHASE2.md) and [Phase 1 closeout](docs/PHASE1.md). The shared evaluator covers Debye, Cole–Cole and HN, with an optional DC conductivity term. The deterministic study produced 16 cases and verified all analytic peak frequencies against direct numerical maximization. Review the held-band edge and conductivity diagnostics before designing the Phase 3 identifiability study. Wait for explicit approval before starting Phase 3.
 
 ## Original starting prompt
 
