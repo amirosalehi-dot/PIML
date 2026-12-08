@@ -1,0 +1,10 @@
+symbol,name,units,mathematical_constraints,experimental_evidence,literature_basis,synthetic_range,distribution,fit_transform,provenance
+ε∞,high-frequency permittivity,dimensionless,finite nonnegative,"PPC full plateau unresolved; values in-window near 2.4–2.7","HN asymptotic offset in Venkatesh Eq. 1","1.8–3.2",uniform,linear,"Polymer-inspired design, not independently measured"
+Δε,dielectric strength,dimensionless,nonnegative,"PPC primary HN fits 0.34–0.43, conditional on model","Venkatesh Eqs. 1–2","0.05–1.2",log uniform,log10,"Hypothetical strength stress around PPC"
+τ,relaxation scale,s,positive,"PPC scale is fit-dependent","Venkatesh Eq. 1","derived from τpeak and shapes",induced,derived,"Preserve τ and τpeak labels"
+τpeak,dipolar peak relaxation time,s,positive if Δε positive,"PPC published comparators 4.74e-6–6.65e-2 s","Venkatesh Eq. 3","derived from band and placements",stratified continuous and edge points,log10,"Synthetic ground truth from generating component"
+α,low-frequency broadening exponent,dimensionless,0<α≤1,"PPC fits roughly 0.66–0.86 in historical window","HN shape convention and Cole–Cole limit","0.55–0.99 or fixed 1",uniform or fixed,linear,"One-pole synthetic design"
+β,asymmetry exponent,dimensionless,0<β≤1,"PPC fits roughly 0.20–0.35 in historical window","HN convention and Cole–Davidson limit","0.22–0.95 or fixed 1",uniform or fixed,linear,"Strongly broad combinations hypothetical"
+σdc,DC conductivity,S/m,nonnegative,"Unknown from exports; published variable power background differs","DC Maxwell contribution, see METHODS","1e-13–1e-9 or structural zero",log uniform or fixed,log10 when active,"Hypothetical synthetic nuisance"
+f,measurement frequency,Hz,positive with conductivity,"PPC 0.10583–3e6; Zenodo protocol 1e9–2e10","Hardware and published acquisition protocols","fixed geometric center × 2–6 decades",design,log coordinate for grid,"Separate simulated and measured axes"
+T,temperature,K,strictly positive,"PPC Fig. S3a labels 315–334 K, published time table uses +0.15 K","Venkatesh article and supplement","not sampled",none,condition label,"No temperature-law truth assumed"
