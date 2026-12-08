@@ -81,3 +81,32 @@ class ForwardModelTests(unittest.TestCase):
             relative_permittivity(10, 2, .4, 1e-3, beta=0)
         with self.assertRaises(ValueError):
             dipolar_peak_hz(0)
+
+    def test_extreme_products_preserve_finite_hn_response(self):
+        z = relative_permittivity(1e7, 2., .4, 1e308, alpha=.5, beta=.5)
+        self.assertTrue(np.isfinite(z))
+        self.assertLess(z.imag, 0)
+        # Its high-frequency power-law limit is already exact to float precision here.
+        expected_loss = .4 * np.exp(-.25 * (np.log(2 * np.pi) + np.log(1e7) + np.log(1e308)))
+        np.testing.assert_allclose(-z.imag, expected_loss * np.sin(np.pi / 8), rtol=1e-13)
+        z = relative_permittivity(1e-305, 2, .4, 1e-305, alpha=.001, beta=.5)
+        self.assertLess(z.imag, 0)
+
+    def test_peak_with_unrepresentable_ratio_or_frequency(self):
+        with self.assertRaises(OverflowError):
+            dipolar_peak_hz(1, alpha=.001, beta=.1)
+        # The ratio underflows, but the product with a large tau would compensate.
+        with self.assertRaises(OverflowError):
+            peak_time_ratio(.002, .15)
+        self.assertTrue(np.isfinite(dipolar_peak_hz(1e300, alpha=.002, beta=.15)))
+        self.assertGreater(dipolar_peak_hz(1e308), 0)
+
+    def test_unrepresentable_conductive_loss_is_reported(self):
+        with self.assertRaises(OverflowError):
+            relative_permittivity(1e-308, 2, .4, 1e-3, sigma_dc_s_m=1)
+        z = relative_permittivity(1e-308, 2, .4, 1e-305, sigma_dc_s_m=1e-310)
+        self.assertAlmostEqual(-z.imag / (1e-2 / (2 * np.pi * EPSILON_0_F_M)), 1)
+
+    def test_float32_frequency_promotes_to_float64_kernel(self):
+        self.assertEqual(relative_permittivity(np.array([1, 10], dtype=np.float32), 2, .4, 1e-3).dtype,
+                         np.dtype(np.complex128))

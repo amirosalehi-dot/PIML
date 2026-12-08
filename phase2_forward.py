@@ -39,7 +39,13 @@ class Case:
     tau_s: float
     sigma_dc_s_m: float = 0.0
 
-    def spectrum(self, f, *, sigma_dc_s_m=0.0):
+    def dipolar_spectrum(self, f):
+        return self._evaluate(f, 0.0)
+
+    def total_spectrum(self, f):
+        return self._evaluate(f, self.sigma_dc_s_m)
+
+    def _evaluate(self, f, sigma_dc_s_m):
         return relative_permittivity(
             f, EPSILON_INF, DELTA_EPSILON, self.tau_s,
             alpha=self.alpha, beta=self.beta, sigma_dc_s_m=sigma_dc_s_m,
@@ -71,7 +77,7 @@ def verify(case, frequency, dipolar, total):
     analytic = dipolar_peak_hz(case.tau_s, alpha=case.alpha, beta=case.beta)
     # The numerical search evaluates the spectrum without using the peak formula.
     result = minimize_scalar(
-        lambda log_f: case.spectrum(10**log_f).imag,
+        lambda log_f: case.dipolar_spectrum(10**log_f).imag,
         bounds=(-2, 7), method="bounded", options={"xatol": 1e-10},
     )
     numerical = 10**result.x
@@ -100,14 +106,14 @@ def plot_cases(output, synthetic_cases):
     for model, ax in zip(MODEL_SHAPES, axes.flat):
         model_cases = [c for c in synthetic_cases if c.model == model and c.sigma_dc_s_m == 0]
         for case, color in zip(model_cases, colors, strict=True):
-            ax.semilogx(wide, -case.spectrum(wide).imag, label=case.peak_placement, color=color)
-            ax.plot(case.target_peak_hz, -case.spectrum(case.target_peak_hz).imag,
+            ax.semilogx(wide, -case.dipolar_spectrum(wide).imag, label=case.peak_placement, color=color)
+            ax.plot(case.target_peak_hz, -case.dipolar_spectrum(case.target_peak_hz).imag,
                     "o", color=color, markersize=3.8)
         ax.set_title(model if model != "HN" else "Havriliak–Negami")
     dc = synthetic_cases[-1]
     ax = axes[-1, -1]
-    ax.loglog(wide, -dc.spectrum(wide).imag, label="Dipolar only", color="#237447")
-    ax.loglog(wide, -dc.spectrum(wide, sigma_dc_s_m=dc.sigma_dc_s_m).imag, label="With DC conduction", color="#ac4035")
+    ax.loglog(wide, -dc.dipolar_spectrum(wide).imag, label="Dipolar only", color="#237447")
+    ax.loglog(wide, -dc.total_spectrum(wide).imag, label="With DC conduction", color="#ac4035")
     ax.axvline(dc.target_peak_hz, color="#237447", linestyle=":", linewidth=1)
     ax.set_title("Havriliak–Negami with conductivity")
     ax.legend(fontsize=8)
@@ -134,8 +140,8 @@ def main():
         case_rows.append(dict(source="synthetic", **asdict(case), epsilon_inf=EPSILON_INF,
                               delta_epsilon=DELTA_EPSILON,
                               tau_peak_s=1 / (2 * np.pi * case.target_peak_hz)))
-        dipolar = case.spectrum(grid)
-        total = case.spectrum(grid, sigma_dc_s_m=case.sigma_dc_s_m)
+        dipolar = case.dipolar_spectrum(grid)
+        total = case.total_spectrum(grid)
         checks.append(verify(case, grid, dipolar, total))
         for f, pure, complete in zip(grid, dipolar, total, strict=True):
             spectral_rows.append(dict(case_id=case.case_id, frequency_hz=f,
