@@ -1,0 +1,1041 @@
+case_id,stage,fixed,start,success,status,nfev,cost,message
+confirmatory-260208-0,fit,,0,True,2,7,6.181061570293216,`ftol` termination condition is satisfied.
+confirmatory-260208-0,fit,,1,True,3,7,6.181061570293193,`xtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-7.798179868358115,0,True,2,42,951.5180379457213,`ftol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-7.798179868358115,1,True,2,36,951.518037943592,`ftol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-3.3476852981488605,0,True,1,5,328.7197539286819,`gtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-3.3476852981488605,1,True,1,6,328.71975392868245,`gtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-2.5476852981488602,0,True,1,5,290.47912363674914,`gtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-2.5476852981488602,1,True,1,6,290.47912363674925,`gtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-1.9476852981488602,0,True,1,5,195.02275046874217,`gtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-1.9476852981488602,1,True,1,6,195.02275046874232,`gtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-1.6476852981488603,0,True,2,4,91.28318536200241,`ftol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-1.6476852981488603,1,True,1,6,91.2831853620023,`gtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-1.5076852981488602,0,True,1,4,37.98227284541058,`gtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-1.5076852981488602,1,True,1,6,37.98227284541058,`gtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-1.4276852981488604,0,True,1,4,15.351762757510063,`gtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-1.4276852981488604,1,True,1,6,15.35176275751012,`gtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-1.3876852981488603,0,True,1,4,8.62776216203012,`gtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-1.3876852981488603,1,True,1,6,8.627762162030105,`gtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-1.3476852981488603,0,True,3,2,6.181061570293193,`xtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-1.3476852981488603,1,True,1,6,6.181061570293142,`gtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-1.3076852981488603,0,True,1,4,8.918074063902552,`gtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-1.3076852981488603,1,True,1,6,8.918074063902498,`gtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-1.2676852981488602,0,True,1,4,17.633002925916436,`gtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-1.2676852981488602,1,True,1,6,17.633002925916266,`gtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-1.1876852981488604,0,True,2,4,54.976600420014385,`ftol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-1.1876852981488604,1,True,3,6,54.97660042001412,`xtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-1.0476852981488602,0,True,1,5,180.14471304879453,`gtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-1.0476852981488602,1,True,3,6,180.14471304879368,`xtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-0.7476852981488603,0,True,2,5,514.7067964511253,`ftol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-0.7476852981488603,1,True,2,5,514.7067964511259,`ftol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-0.14768529814886033,0,True,2,4,791.8483007820204,`ftol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,-0.14768529814886033,1,True,2,5,791.8483007820197,`ftol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,0.6523147018511397,0,True,1,6,849.6635741572916,`gtol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,0.6523147018511397,1,True,2,7,849.6635741572934,`ftol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,1.201820131641885,0,True,2,5,856.5123483954889,`ftol` termination condition is satisfied.
+confirmatory-260208-0,profile-log10_tau_peak-bounds-2.0,1.201820131641885,1,True,1,7,856.5123483954878,`gtol` termination condition is satisfied.
+confirmatory-260208-1,fit,,0,True,2,46,89.72125862665962,`ftol` termination condition is satisfied.
+confirmatory-260208-1,fit,,1,True,2,31,89.72125862716955,`ftol` termination condition is satisfied.
+confirmatory-260208-2,fit,,0,True,2,10,20.12215378315919,`ftol` termination condition is satisfied.
+confirmatory-260208-2,fit,,1,True,2,14,20.12215378318112,`ftol` termination condition is satisfied.
+confirmatory-260208-3,fit,,0,True,2,11,98.1371385397089,`ftol` termination condition is satisfied.
+confirmatory-260208-3,fit,,1,True,4,18,98.1371385396939,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-4,fit,,0,True,2,12,27.213633721972297,`ftol` termination condition is satisfied.
+confirmatory-260208-4,fit,,1,True,2,25,27.213633725262195,`ftol` termination condition is satisfied.
+confirmatory-260208-5,fit,,0,True,2,10,60.44774570962877,`ftol` termination condition is satisfied.
+confirmatory-260208-5,fit,,1,True,2,13,60.447745709627846,`ftol` termination condition is satisfied.
+confirmatory-260208-6,fit,,0,True,2,13,21.96868056737185,`ftol` termination condition is satisfied.
+confirmatory-260208-6,fit,,1,True,2,25,21.96868056737014,`ftol` termination condition is satisfied.
+confirmatory-260208-7,fit,,0,True,2,12,170.33887645798734,`ftol` termination condition is satisfied.
+confirmatory-260208-7,fit,,1,True,2,95,168.59114904077632,`ftol` termination condition is satisfied.
+confirmatory-260208-8,fit,,0,True,2,120,58.97282255864249,`ftol` termination condition is satisfied.
+confirmatory-260208-8,fit,,1,True,2,146,58.97282255891053,`ftol` termination condition is satisfied.
+confirmatory-260208-9,fit,,0,True,2,9,82.40032211977959,`ftol` termination condition is satisfied.
+confirmatory-260208-9,fit,,1,True,2,11,82.40032211936007,`ftol` termination condition is satisfied.
+confirmatory-260208-10,fit,,0,True,2,17,12.062746362125273,`ftol` termination condition is satisfied.
+confirmatory-260208-10,fit,,1,True,2,12,12.062746359708969,`ftol` termination condition is satisfied.
+confirmatory-260208-11,fit,,0,True,4,24,193.10300013044085,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-11,fit,,1,True,4,17,193.10300013043627,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-12,fit,,0,True,2,11,15.050767524240605,`ftol` termination condition is satisfied.
+confirmatory-260208-12,fit,,1,True,2,17,15.050767524244247,`ftol` termination condition is satisfied.
+confirmatory-260208-13,fit,,0,True,2,20,207.49093259814921,`ftol` termination condition is satisfied.
+confirmatory-260208-13,fit,,1,True,2,21,207.4909325981333,`ftol` termination condition is satisfied.
+confirmatory-260208-14,fit,,0,True,4,10,26.224931198290246,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-14,fit,,1,True,3,12,26.224931198281794,`xtol` termination condition is satisfied.
+confirmatory-260208-15,fit,,0,True,2,23,50.13330419836964,`ftol` termination condition is satisfied.
+confirmatory-260208-15,fit,,1,True,2,126,50.13330419810826,`ftol` termination condition is satisfied.
+confirmatory-260208-16,fit,,0,True,2,25,11.43452555799635,`ftol` termination condition is satisfied.
+confirmatory-260208-16,fit,,1,True,2,38,11.434525557012408,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,0,True,2,36,7763.391828997147,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,1,True,2,33,7763.391829048163,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-2.932772319926402,0,True,2,20,6516.06050350318,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-2.932772319926402,1,True,2,19,6516.060513925295,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-2.1327723199264024,0,True,2,12,2154.5004564669493,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-2.1327723199264024,1,True,2,11,2154.500456470401,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-1.5327723199264023,0,True,4,9,64.94220707106695,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-1.5327723199264023,1,True,3,16,64.94220707114822,`xtol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-1.2327723199264022,0,True,2,12,12.816812156925984,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-1.2327723199264022,1,True,2,19,12.816812156754489,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-1.0927723199264023,0,True,2,9,11.64754717981909,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-1.0927723199264023,1,True,2,17,11.647547179794795,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-1.0127723199264023,0,True,2,7,11.473888215429183,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-1.0127723199264023,1,True,2,16,11.47388821542054,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-0.9727723199264023,0,True,2,6,11.443072914927711,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-0.9727723199264023,1,True,2,16,11.443072914926967,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-0.9327723199264023,0,True,2,2,11.434525557005701,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-0.9327723199264023,1,True,2,15,11.434525557002925,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-0.8927723199264023,0,True,2,6,11.441092760739851,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-0.8927723199264023,1,True,2,15,11.44109276074609,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-0.8527723199264023,0,True,2,7,11.457725817046988,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-0.8527723199264023,1,True,2,15,11.457725817047104,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-0.7727723199264023,0,True,2,8,11.507926673357517,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-0.7727723199264023,1,True,2,16,11.507926673343954,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-0.6327723199264024,0,True,2,10,11.612328714454595,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-0.6327723199264024,1,True,2,14,11.612328714465027,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-0.3327723199264023,0,True,2,18,11.797240717144218,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,-0.3327723199264023,1,True,2,15,11.797240715732691,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,0.26722768007359765,0,True,2,38,11.963900925816711,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,0.26722768007359765,1,True,2,13,11.963900925826561,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,0,True,2,57,12.002564768943902,`ftol` termination condition is satisfied.
+confirmatory-260208-16,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,1,True,2,24,12.00256476575634,`ftol` termination condition is satisfied.
+confirmatory-260208-17,fit,,0,True,2,19,78.12266229789391,`ftol` termination condition is satisfied.
+confirmatory-260208-17,fit,,1,True,2,16,78.12266229771342,`ftol` termination condition is satisfied.
+confirmatory-260208-18,fit,,0,True,2,10,7.398000937127024,`ftol` termination condition is satisfied.
+confirmatory-260208-18,fit,,1,True,2,11,7.398000937180539,`ftol` termination condition is satisfied.
+confirmatory-260208-19,fit,,0,True,4,8,189.33945102678786,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-19,fit,,1,True,2,8,189.33945102684893,`ftol` termination condition is satisfied.
+confirmatory-260208-20,fit,,0,True,2,42,9.885531158072144,`ftol` termination condition is satisfied.
+confirmatory-260208-20,fit,,1,True,2,23,29.410869220878272,`ftol` termination condition is satisfied.
+confirmatory-260208-21,fit,,0,True,2,13,176.02732176803963,`ftol` termination condition is satisfied.
+confirmatory-260208-21,fit,,1,True,2,18,176.0273217680355,`ftol` termination condition is satisfied.
+confirmatory-260208-22,fit,,0,False,0,160,58.43832713647827,The maximum number of function evaluations is exceeded.
+confirmatory-260208-22,fit,,1,False,0,160,58.45173160907518,The maximum number of function evaluations is exceeded.
+confirmatory-260208-23,fit,,0,True,4,7,85.27942529344239,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-23,fit,,1,True,4,9,85.27942529343534,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-24,fit,,0,True,2,13,20.902955312093027,`ftol` termination condition is satisfied.
+confirmatory-260208-24,fit,,1,True,2,13,20.902955312093376,`ftol` termination condition is satisfied.
+confirmatory-260208-25,fit,,0,True,2,10,197.63043249605388,`ftol` termination condition is satisfied.
+confirmatory-260208-25,fit,,1,True,2,10,197.63043249614668,`ftol` termination condition is satisfied.
+confirmatory-260208-26,fit,,0,False,0,160,26.68148384569191,The maximum number of function evaluations is exceeded.
+confirmatory-260208-26,fit,,1,True,2,20,26.593633707760066,`ftol` termination condition is satisfied.
+confirmatory-260208-27,fit,,0,True,2,5,70.72300994820242,`ftol` termination condition is satisfied.
+confirmatory-260208-27,fit,,1,True,2,12,70.72300994819292,`ftol` termination condition is satisfied.
+confirmatory-260208-28,fit,,0,True,2,34,62.69915879258085,`ftol` termination condition is satisfied.
+confirmatory-260208-28,fit,,1,True,2,48,62.699158792359306,`ftol` termination condition is satisfied.
+confirmatory-260208-29,fit,,0,True,4,7,102.36655924613612,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-29,fit,,1,True,3,12,102.36655924613466,`xtol` termination condition is satisfied.
+confirmatory-260208-30,fit,,0,True,2,32,7.330789111453582,`ftol` termination condition is satisfied.
+confirmatory-260208-30,fit,,1,True,2,46,7.330789111452573,`ftol` termination condition is satisfied.
+confirmatory-260208-31,fit,,0,True,4,86,195.48723486900118,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-31,fit,,1,True,2,107,195.48723487684418,`ftol` termination condition is satisfied.
+confirmatory-260208-32,fit,,0,True,2,19,61.96730326438957,`ftol` termination condition is satisfied.
+confirmatory-260208-32,fit,,1,True,2,17,61.967303264353454,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,0,True,2,45,8899.661799743406,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,1,True,2,51,8899.661799482355,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-6.3960767614282865,0,True,2,34,6424.021062037863,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-6.3960767614282865,1,True,2,41,6424.0210619928375,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-5.596076761428287,0,True,2,34,3826.070901787497,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-5.596076761428287,1,True,2,36,3826.070902231274,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-4.996076761428286,0,True,2,25,1553.4689316189645,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-4.996076761428286,1,True,2,41,1553.468931624451,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-4.696076761428286,0,True,4,27,623.0707546972551,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-4.696076761428286,1,True,4,53,623.0707546972067,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-4.556076761428287,0,True,2,17,310.1327503856764,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-4.556076761428287,1,True,2,36,310.13275041707965,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-4.476076761428287,0,True,2,9,137.6492907507323,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-4.476076761428287,1,True,2,22,137.64929074102272,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-4.4360767614282866,0,True,2,7,82.29038272847372,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-4.4360767614282866,1,True,2,22,82.29038272896359,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-4.3960767614282865,0,True,3,2,61.967303264353454,`xtol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-4.3960767614282865,1,True,2,21,61.967303264388015,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-4.3560767614282865,0,True,2,5,84.49757511904897,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-4.3560767614282865,1,True,2,20,84.4975751217612,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-4.3160767614282864,0,True,2,6,155.58479318338883,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-4.3160767614282864,1,True,2,21,155.5847931698643,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-4.236076761428286,0,True,2,9,459.23279399474575,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-4.236076761428286,1,True,2,17,459.23279399321086,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-4.096076761428287,0,True,2,10,1557.011162478279,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-4.096076761428287,1,True,2,20,1557.011164203989,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-3.7960767614282864,0,True,2,14,6580.618764111722,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-3.7960767614282864,1,True,2,19,6580.61876411163,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-3.1960767614282863,0,True,4,15,29082.741335173854,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-3.1960767614282863,1,True,4,19,29082.741335174404,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-2.3960767614282865,0,True,2,99,46462.97275700804,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,-2.3960767614282865,1,True,2,106,46462.97275700721,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,0,True,2,72,48401.69412772452,`ftol` termination condition is satisfied.
+confirmatory-260208-32,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,1,True,2,77,48401.69412775883,`ftol` termination condition is satisfied.
+confirmatory-260208-33,fit,,0,True,2,16,114.48512516812171,`ftol` termination condition is satisfied.
+confirmatory-260208-33,fit,,1,True,2,14,114.48512516667574,`ftol` termination condition is satisfied.
+confirmatory-260208-34,fit,,0,True,2,134,2.0816805498952156,`ftol` termination condition is satisfied.
+confirmatory-260208-34,fit,,1,True,2,66,2.08168054989448,`ftol` termination condition is satisfied.
+confirmatory-260208-35,fit,,0,True,2,10,61.82670675049446,`ftol` termination condition is satisfied.
+confirmatory-260208-35,fit,,1,True,2,20,61.82670675049419,`ftol` termination condition is satisfied.
+confirmatory-260208-36,fit,,0,True,2,35,15.856724440852151,`ftol` termination condition is satisfied.
+confirmatory-260208-36,fit,,1,True,2,48,15.856724436267946,`ftol` termination condition is satisfied.
+confirmatory-260208-37,fit,,0,True,2,8,266.4630985033452,`ftol` termination condition is satisfied.
+confirmatory-260208-37,fit,,1,True,2,17,266.46309850333904,`ftol` termination condition is satisfied.
+confirmatory-260208-38,fit,,0,True,2,8,17.65210119887468,`ftol` termination condition is satisfied.
+confirmatory-260208-38,fit,,1,True,2,9,17.652101198823825,`ftol` termination condition is satisfied.
+confirmatory-260208-39,fit,,0,True,2,22,81.05126771278918,`ftol` termination condition is satisfied.
+confirmatory-260208-39,fit,,1,True,2,48,81.05126770911203,`ftol` termination condition is satisfied.
+confirmatory-260208-40,fit,,0,True,2,135,2.0529058019185102,`ftol` termination condition is satisfied.
+confirmatory-260208-40,fit,,1,True,2,128,2.052905801911422,`ftol` termination condition is satisfied.
+confirmatory-260208-41,fit,,0,True,2,8,197.75531294680303,`ftol` termination condition is satisfied.
+confirmatory-260208-41,fit,,1,True,2,13,197.75531294614447,`ftol` termination condition is satisfied.
+confirmatory-260208-42,fit,,0,True,2,10,63.663585140435785,`ftol` termination condition is satisfied.
+confirmatory-260208-42,fit,,1,True,2,14,63.66358514039586,`ftol` termination condition is satisfied.
+confirmatory-260208-43,fit,,0,True,2,7,109.4380768009425,`ftol` termination condition is satisfied.
+confirmatory-260208-43,fit,,1,True,2,12,109.43807680094932,`ftol` termination condition is satisfied.
+confirmatory-260208-44,fit,,0,True,2,61,24.77631439031713,`ftol` termination condition is satisfied.
+confirmatory-260208-44,fit,,1,True,2,69,24.776314390319516,`ftol` termination condition is satisfied.
+confirmatory-260208-45,fit,,0,True,2,12,63.32920865019517,`ftol` termination condition is satisfied.
+confirmatory-260208-45,fit,,1,True,4,22,63.329208650164794,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-46,fit,,0,True,2,16,6.456836725290998,`ftol` termination condition is satisfied.
+confirmatory-260208-46,fit,,1,True,2,15,6.456836725248631,`ftol` termination condition is satisfied.
+confirmatory-260208-47,fit,,0,True,2,8,195.11345015499532,`ftol` termination condition is satisfied.
+confirmatory-260208-47,fit,,1,True,2,10,195.1134501536086,`ftol` termination condition is satisfied.
+confirmatory-260208-48,fit,,0,True,2,9,8.00633029958013,`ftol` termination condition is satisfied.
+confirmatory-260208-48,fit,,1,True,2,13,8.006330299598492,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,0,True,2,21,21.905031028902958,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,1,True,2,26,21.905031028730257,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-7.2976197622097745,0,True,2,21,21.903218605969375,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-7.2976197622097745,1,True,2,26,21.903218605688476,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-6.497619762209775,0,True,2,13,18.26421726851644,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-6.497619762209775,1,True,2,16,18.26421726884494,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-5.897619762209774,0,True,2,7,13.510264521392854,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-5.897619762209774,1,True,2,11,13.510264521167484,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-5.597619762209774,0,True,2,5,10.343121219235591,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-5.597619762209774,1,True,2,7,10.343121219237139,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-5.457619762209775,0,True,2,5,8.909629975346546,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-5.457619762209775,1,True,2,7,8.909629975346217,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-5.377619762209775,0,True,2,5,8.28189990351624,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-5.377619762209775,1,True,2,7,8.281899903507762,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-5.3376197622097745,0,True,2,5,8.083013545623835,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-5.3376197622097745,1,True,2,7,8.083013545613234,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-5.2976197622097745,0,True,2,2,8.006330299579565,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-5.2976197622097745,1,True,2,7,8.006330299884318,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-5.2576197622097744,0,True,2,6,8.102988489472917,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-5.2576197622097744,1,True,2,8,8.10298848945634,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-5.217619762209774,0,True,2,7,8.444036829996758,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-5.217619762209774,1,True,2,8,8.444036830112136,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-5.137619762209774,0,True,2,7,10.283204579056823,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-5.137619762209774,1,True,2,8,10.283204579089142,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-4.997619762209775,0,True,2,7,20.648912968955052,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-4.997619762209775,1,True,2,7,20.648912968954452,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-4.697619762209775,0,True,2,20,86.27719526368193,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-4.697619762209775,1,True,2,21,86.27719528521595,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-4.097619762209774,0,True,2,17,206.8461311347686,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-4.097619762209774,1,True,2,16,206.84613144395635,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-3.2976197622097745,0,True,2,15,256.22837255832894,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,-3.2976197622097745,1,True,2,15,256.2283725583289,`ftol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,0,True,1,10,295.94660195188027,`gtol` termination condition is satisfied.
+confirmatory-260208-48,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,1,True,1,6,476.84227980154054,`gtol` termination condition is satisfied.
+confirmatory-260208-49,fit,,0,True,2,17,172.56901792669254,`ftol` termination condition is satisfied.
+confirmatory-260208-49,fit,,1,True,2,18,172.56901792664962,`ftol` termination condition is satisfied.
+confirmatory-260208-50,fit,,0,True,2,11,31.765550601162612,`ftol` termination condition is satisfied.
+confirmatory-260208-50,fit,,1,True,2,13,31.76555060120421,`ftol` termination condition is satisfied.
+confirmatory-260208-51,fit,,0,True,2,38,72.66631152905454,`ftol` termination condition is satisfied.
+confirmatory-260208-51,fit,,1,True,2,36,72.66631153128937,`ftol` termination condition is satisfied.
+confirmatory-260208-52,fit,,0,True,2,16,77.55419379418828,`ftol` termination condition is satisfied.
+confirmatory-260208-52,fit,,1,True,2,17,208.7299485410651,`ftol` termination condition is satisfied.
+confirmatory-260208-53,fit,,0,False,0,160,97.44420572711053,The maximum number of function evaluations is exceeded.
+confirmatory-260208-53,fit,,1,False,0,160,97.45241637838599,The maximum number of function evaluations is exceeded.
+confirmatory-260208-54,fit,,0,True,2,11,3.1715312647964935,`ftol` termination condition is satisfied.
+confirmatory-260208-54,fit,,1,True,2,8,3.1715312647970433,`ftol` termination condition is satisfied.
+confirmatory-260208-55,fit,,0,True,2,37,206.85435395225417,`ftol` termination condition is satisfied.
+confirmatory-260208-55,fit,,1,True,2,43,206.8543539583014,`ftol` termination condition is satisfied.
+confirmatory-260208-56,fit,,0,True,2,5,18.764836584589055,`ftol` termination condition is satisfied.
+confirmatory-260208-56,fit,,1,True,4,7,18.764836584588974,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-57,fit,,0,True,2,11,71.92681826965133,`ftol` termination condition is satisfied.
+confirmatory-260208-57,fit,,1,True,2,9,71.92681826965196,`ftol` termination condition is satisfied.
+confirmatory-260208-58,fit,,0,True,1,27,1.8576008351048867,`gtol` termination condition is satisfied.
+confirmatory-260208-58,fit,,1,True,2,20,1.8576008351048885,`ftol` termination condition is satisfied.
+confirmatory-260208-59,fit,,0,False,0,160,211.53694270280585,The maximum number of function evaluations is exceeded.
+confirmatory-260208-59,fit,,1,False,0,160,211.59397547878845,The maximum number of function evaluations is exceeded.
+confirmatory-260208-60,fit,,0,True,4,8,3.6106478336899532,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-60,fit,,1,True,2,10,3.610647833689843,`ftol` termination condition is satisfied.
+confirmatory-260208-61,fit,,0,True,2,17,96.8325357714398,`ftol` termination condition is satisfied.
+confirmatory-260208-61,fit,,1,True,2,23,96.8325357695883,`ftol` termination condition is satisfied.
+confirmatory-260208-62,fit,,0,True,2,8,83.95656513254914,`ftol` termination condition is satisfied.
+confirmatory-260208-62,fit,,1,True,2,11,83.95656513254055,`ftol` termination condition is satisfied.
+confirmatory-260208-63,fit,,0,True,2,24,85.56876755441633,`ftol` termination condition is satisfied.
+confirmatory-260208-63,fit,,1,True,2,27,85.56876755441982,`ftol` termination condition is satisfied.
+confirmatory-260208-64,fit,,0,True,2,39,14.062260709637991,`ftol` termination condition is satisfied.
+confirmatory-260208-64,fit,,1,True,2,33,14.062260709637972,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-7.798179868358115,0,True,4,27,1527.16107840596,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-7.798179868358115,1,True,2,31,1527.1610784069742,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-6.999887685898786,0,True,2,39,417.35682884618103,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-6.999887685898786,1,True,2,41,417.3568288859973,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-6.399887685898785,0,True,4,48,50.41757381241173,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-6.399887685898785,1,True,2,55,50.41757381242385,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-6.099887685898786,0,True,2,41,24.167913871801858,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-6.099887685898786,1,True,2,54,24.16791387288407,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-5.959887685898786,0,True,2,26,19.04168874668515,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-5.959887685898786,1,True,2,40,19.04168874682139,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-5.879887685898786,0,True,2,16,15.892083267305958,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-5.879887685898786,1,True,2,34,15.892083267287596,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-5.839887685898786,0,True,2,11,14.629430310070042,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-5.839887685898786,1,True,2,30,14.629430310069468,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-5.799887685898786,0,True,4,2,14.06226070963747,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-5.799887685898786,1,True,4,27,14.062260709637787,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-5.759887685898786,0,True,2,10,14.951911092187418,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-5.759887685898786,1,True,2,24,14.951911092097559,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-5.719887685898786,0,True,2,13,18.43627532663973,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-5.719887685898786,1,True,2,19,18.436275327549026,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-5.639887685898786,0,True,2,17,38.313715365367194,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-5.639887685898786,1,True,2,20,38.31371536446069,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-5.499887685898786,0,True,2,16,143.2709756505482,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-5.499887685898786,1,True,2,24,143.2709756004899,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-5.199887685898786,0,True,2,17,1131.5323853745513,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-5.199887685898786,1,True,2,20,1131.532390900665,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-4.599887685898786,0,True,2,23,4681.6081785997285,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-4.599887685898786,1,True,2,26,4681.608170279947,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-3.799887685898786,0,True,4,17,8150.566894102422,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,-3.799887685898786,1,True,4,21,8150.566894089407,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,1.201820131641885,0,True,2,57,10330.579356865794,`ftol` termination condition is satisfied.
+confirmatory-260208-64,profile-log10_tau_peak-bounds-2.0,1.201820131641885,1,True,2,82,10330.579356853963,`ftol` termination condition is satisfied.
+confirmatory-260208-65,fit,,0,True,2,10,97.13889472393257,`ftol` termination condition is satisfied.
+confirmatory-260208-65,fit,,1,True,2,11,97.13889473095895,`ftol` termination condition is satisfied.
+confirmatory-260208-66,fit,,0,True,2,16,16.243163008985267,`ftol` termination condition is satisfied.
+confirmatory-260208-66,fit,,1,True,2,17,16.24316300898346,`ftol` termination condition is satisfied.
+confirmatory-260208-67,fit,,0,True,2,8,199.53257069654623,`ftol` termination condition is satisfied.
+confirmatory-260208-67,fit,,1,True,2,11,199.53257069663027,`ftol` termination condition is satisfied.
+confirmatory-260208-68,fit,,0,True,2,21,7.6058620833956185,`ftol` termination condition is satisfied.
+confirmatory-260208-68,fit,,1,True,2,35,7.605862089532926,`ftol` termination condition is satisfied.
+confirmatory-260208-69,fit,,0,True,2,9,91.43959512997766,`ftol` termination condition is satisfied.
+confirmatory-260208-69,fit,,1,True,2,16,91.4395951300054,`ftol` termination condition is satisfied.
+confirmatory-260208-70,fit,,0,True,2,16,25.04013712222753,`ftol` termination condition is satisfied.
+confirmatory-260208-70,fit,,1,True,2,12,25.040137122296503,`ftol` termination condition is satisfied.
+confirmatory-260208-71,fit,,0,True,2,6,103.79720871863404,`ftol` termination condition is satisfied.
+confirmatory-260208-71,fit,,1,True,2,7,103.79720871863297,`ftol` termination condition is satisfied.
+confirmatory-260208-72,fit,,0,True,4,14,3.5648314972521247,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-72,fit,,1,True,4,15,3.5648314972546618,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-73,fit,,0,True,2,11,191.92670544330892,`ftol` termination condition is satisfied.
+confirmatory-260208-73,fit,,1,True,2,11,191.9267054430415,`ftol` termination condition is satisfied.
+confirmatory-260208-74,fit,,0,True,2,12,19.546280127231498,`ftol` termination condition is satisfied.
+confirmatory-260208-74,fit,,1,True,2,24,19.54628010192121,`ftol` termination condition is satisfied.
+confirmatory-260208-75,fit,,0,True,2,26,70.58551446919245,`ftol` termination condition is satisfied.
+confirmatory-260208-75,fit,,1,True,2,25,70.58551446919546,`ftol` termination condition is satisfied.
+confirmatory-260208-76,fit,,0,True,2,13,65.56871392896839,`ftol` termination condition is satisfied.
+confirmatory-260208-76,fit,,1,True,2,17,65.56871392943697,`ftol` termination condition is satisfied.
+confirmatory-260208-77,fit,,0,True,2,6,69.73162931126852,`ftol` termination condition is satisfied.
+confirmatory-260208-77,fit,,1,True,4,7,69.73162931126014,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-78,fit,,0,False,0,160,5.424170365781122,The maximum number of function evaluations is exceeded.
+confirmatory-260208-78,fit,,1,False,0,160,5.424895408070425,The maximum number of function evaluations is exceeded.
+confirmatory-260208-79,fit,,0,True,2,9,208.9477433801861,`ftol` termination condition is satisfied.
+confirmatory-260208-79,fit,,1,True,2,16,208.94774338012454,`ftol` termination condition is satisfied.
+confirmatory-260208-80,fit,,0,True,2,5,5.197119508933559,`ftol` termination condition is satisfied.
+confirmatory-260208-80,fit,,1,True,2,8,5.197119508932567,`ftol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,0,True,1,18,253537.35626354293,`gtol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,1,True,1,18,253537.35626354293,`gtol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-6.944882312690786,0,True,1,16,200324.5261534818,`gtol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-6.944882312690786,1,True,1,17,200324.52615348104,`gtol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-6.144882312690786,0,True,2,10,63989.69128708672,`ftol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-6.144882312690786,1,True,1,9,63989.69128708668,`gtol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-5.544882312690786,0,True,2,5,45051.30796214598,`ftol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-5.544882312690786,1,True,2,5,45051.307962145955,`ftol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-5.244882312690786,0,True,2,4,18175.303702212896,`ftol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-5.244882312690786,1,True,1,5,18175.303702212866,`gtol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-5.104882312690786,0,True,2,4,6046.44197803484,`ftol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-5.104882312690786,1,True,1,5,6046.441978034831,`gtol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-5.024882312690786,0,True,2,4,1615.8669748304021,`ftol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-5.024882312690786,1,True,3,5,1615.8669748304067,`xtol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-4.984882312690786,0,True,1,4,417.968760029293,`gtol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-4.984882312690786,1,True,1,5,417.9687600292927,`gtol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-4.944882312690786,0,True,3,2,5.197119508932567,`xtol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-4.944882312690786,1,True,1,5,5.197119508933473,`gtol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-4.904882312690786,0,True,1,4,431.9161805931142,`gtol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-4.904882312690786,1,True,3,5,431.91618059311435,`xtol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-4.864882312690786,0,True,1,4,1725.1889938001948,`gtol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-4.864882312690786,1,True,3,5,1725.1889938001927,`xtol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-4.784882312690786,0,True,2,4,6855.2249145577925,`ftol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-4.784882312690786,1,True,3,5,6855.224914557793,`xtol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-4.644882312690786,0,True,3,5,22455.45219154098,`xtol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-4.644882312690786,1,True,1,5,22455.452191541008,`gtol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-4.344882312690786,0,True,2,5,68650.25858349178,`ftol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-4.344882312690786,1,True,2,5,68650.25858349178,`ftol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-3.7448823126907858,0,True,2,5,212338.10593900926,`ftol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-3.7448823126907858,1,True,2,5,212338.10593900926,`ftol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-2.944882312690786,0,True,2,4,287661.7238822012,`ftol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,-2.944882312690786,1,True,2,4,287661.7238822009,`ftol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,0,True,2,7,302031.88823593105,`ftol` termination condition is satisfied.
+confirmatory-260208-80,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,1,True,2,7,302031.8882305615,`ftol` termination condition is satisfied.
+confirmatory-260208-81,fit,,0,True,2,86,201.38574620919601,`ftol` termination condition is satisfied.
+confirmatory-260208-81,fit,,1,True,2,65,201.38574892704523,`ftol` termination condition is satisfied.
+confirmatory-260208-82,fit,,0,True,2,34,61.526221820606835,`ftol` termination condition is satisfied.
+confirmatory-260208-82,fit,,1,True,2,28,61.5262218444533,`ftol` termination condition is satisfied.
+confirmatory-260208-83,fit,,0,True,2,14,97.80958608053162,`ftol` termination condition is satisfied.
+confirmatory-260208-83,fit,,1,True,2,24,97.80958608052238,`ftol` termination condition is satisfied.
+confirmatory-260208-84,fit,,0,True,2,9,26.09985020308827,`ftol` termination condition is satisfied.
+confirmatory-260208-84,fit,,1,True,2,13,26.099850203084607,`ftol` termination condition is satisfied.
+confirmatory-260208-85,fit,,0,True,2,17,55.929427892852736,`ftol` termination condition is satisfied.
+confirmatory-260208-85,fit,,1,True,4,24,55.929427892840515,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-86,fit,,0,True,2,8,9.314737230548225,`ftol` termination condition is satisfied.
+confirmatory-260208-86,fit,,1,True,4,11,9.314737230548538,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-87,fit,,0,True,2,139,172.7296963950967,`ftol` termination condition is satisfied.
+confirmatory-260208-87,fit,,1,True,2,24,172.7296963951074,`ftol` termination condition is satisfied.
+confirmatory-260208-88,fit,,0,True,2,10,54.28446885189337,`ftol` termination condition is satisfied.
+confirmatory-260208-88,fit,,1,True,2,13,54.284468852144066,`ftol` termination condition is satisfied.
+confirmatory-260208-89,fit,,0,True,2,28,99.58477965562477,`ftol` termination condition is satisfied.
+confirmatory-260208-89,fit,,1,True,2,17,99.58477965562517,`ftol` termination condition is satisfied.
+confirmatory-260208-90,fit,,0,True,2,21,4.680176725408523,`ftol` termination condition is satisfied.
+confirmatory-260208-90,fit,,1,True,2,19,4.680176725408534,`ftol` termination condition is satisfied.
+confirmatory-260208-91,fit,,0,True,2,13,99.00983595629556,`ftol` termination condition is satisfied.
+confirmatory-260208-91,fit,,1,True,2,15,99.00983595630773,`ftol` termination condition is satisfied.
+confirmatory-260208-92,fit,,0,False,0,160,4.0546644302202255,The maximum number of function evaluations is exceeded.
+confirmatory-260208-92,fit,,1,True,2,15,117.78214595982402,`ftol` termination condition is satisfied.
+confirmatory-260208-93,fit,,0,True,2,30,178.86030741648824,`ftol` termination condition is satisfied.
+confirmatory-260208-93,fit,,1,True,2,37,178.8603074153533,`ftol` termination condition is satisfied.
+confirmatory-260208-94,fit,,0,True,2,9,23.21406876200077,`ftol` termination condition is satisfied.
+confirmatory-260208-94,fit,,1,True,4,10,23.214068762001954,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-95,fit,,0,True,2,13,54.57193838242573,`ftol` termination condition is satisfied.
+confirmatory-260208-95,fit,,1,True,2,19,54.57193838242337,`ftol` termination condition is satisfied.
+confirmatory-260208-96,fit,,0,True,2,18,17.32139581968772,`ftol` termination condition is satisfied.
+confirmatory-260208-96,fit,,1,True,2,19,17.321395819686924,`ftol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,0,True,2,51,18491.419504724177,`ftol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,1,True,2,48,18491.41950448694,`ftol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,-1.7486894871776697,0,True,1,12,1311.7959744214652,`gtol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,-1.7486894871776697,1,True,4,7,1311.7959744214584,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,-0.9486894871776697,0,True,2,8,33.2323675606092,`ftol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,-0.9486894871776697,1,True,2,8,33.2323675606361,`ftol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,-0.3486894871776696,0,True,2,6,17.86555260954214,`ftol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,-0.3486894871776696,1,True,2,7,17.865552609543663,`ftol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,-0.04868948717766963,0,True,2,5,17.380415502347667,`ftol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,-0.04868948717766963,1,True,2,8,17.380415502345834,`ftol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,0.09131051282233035,0,True,2,5,17.33312923636303,`ftol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,0.09131051282233035,1,True,4,8,17.333129236362158,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,0.17131051282233034,0,True,3,5,17.323807047426275,`xtol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,0.17131051282233034,1,True,2,8,17.323807047425586,`ftol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,0.21131051282233035,0,True,2,4,17.321943627595953,`ftol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,0.21131051282233035,1,True,2,8,17.321943627596244,`ftol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,0.25131051282233036,0,True,1,2,17.32139581968624,`gtol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,0.25131051282233036,1,True,2,8,17.3213958196865,`ftol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,0.29131051282233034,0,True,2,4,17.321850315847005,`ftol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,0.29131051282233034,1,True,2,8,17.321850315846493,`ftol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,0.33131051282233037,0,True,3,5,17.323055536232847,`xtol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,0.33131051282233037,1,True,1,9,17.32305553623322,`gtol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,0.41131051282233033,0,True,1,5,17.326954107414537,`gtol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,0.41131051282233033,1,True,2,8,17.32695410741349,`ftol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,0.5513105128223303,0,True,4,6,17.3359204535823,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,0.5513105128223303,1,True,2,8,17.33592045358414,`ftol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,0,True,2,6,17.34567805839318,`ftol` termination condition is satisfied.
+confirmatory-260208-96,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,1,True,2,10,17.34567805839246,`ftol` termination condition is satisfied.
+confirmatory-260208-97,fit,,0,False,0,160,217.8857900845915,The maximum number of function evaluations is exceeded.
+confirmatory-260208-97,fit,,1,False,0,160,217.89400714412977,The maximum number of function evaluations is exceeded.
+confirmatory-260208-98,fit,,0,True,2,6,22.766677504011263,`ftol` termination condition is satisfied.
+confirmatory-260208-98,fit,,1,True,2,8,22.766677504009515,`ftol` termination condition is satisfied.
+confirmatory-260208-99,fit,,0,True,3,15,85.22370865805105,`xtol` termination condition is satisfied.
+confirmatory-260208-99,fit,,1,True,2,15,85.22370865805172,`ftol` termination condition is satisfied.
+confirmatory-260208-100,fit,,0,True,4,9,33.1877950161516,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-100,fit,,1,True,2,16,33.187795016156684,`ftol` termination condition is satisfied.
+confirmatory-260208-101,fit,,0,True,2,18,90.66619047799735,`ftol` termination condition is satisfied.
+confirmatory-260208-101,fit,,1,True,2,18,90.66619047720371,`ftol` termination condition is satisfied.
+confirmatory-260208-102,fit,,0,True,2,8,5.402708385297446,`ftol` termination condition is satisfied.
+confirmatory-260208-102,fit,,1,True,4,14,5.402708385297741,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-103,fit,,0,True,2,34,109.19231339284242,`ftol` termination condition is satisfied.
+confirmatory-260208-103,fit,,1,True,2,47,109.19231341062779,`ftol` termination condition is satisfied.
+confirmatory-260208-104,fit,,0,True,2,10,24.082670809665284,`ftol` termination condition is satisfied.
+confirmatory-260208-104,fit,,1,True,2,13,24.082670809665718,`ftol` termination condition is satisfied.
+confirmatory-260208-105,fit,,0,True,2,26,61.85691003996324,`ftol` termination condition is satisfied.
+confirmatory-260208-105,fit,,1,True,2,21,61.85691003985437,`ftol` termination condition is satisfied.
+confirmatory-260208-106,fit,,0,True,2,47,0.6265879168469037,`ftol` termination condition is satisfied.
+confirmatory-260208-106,fit,,1,True,2,22,0.6265879168458456,`ftol` termination condition is satisfied.
+confirmatory-260208-107,fit,,0,True,2,42,226.26353889938315,`ftol` termination condition is satisfied.
+confirmatory-260208-107,fit,,1,True,2,39,226.26353889924266,`ftol` termination condition is satisfied.
+confirmatory-260208-108,fit,,0,True,2,8,4.920263288524178,`ftol` termination condition is satisfied.
+confirmatory-260208-108,fit,,1,True,2,10,4.920263288523913,`ftol` termination condition is satisfied.
+confirmatory-260208-109,fit,,0,True,2,8,215.57632094102,`ftol` termination condition is satisfied.
+confirmatory-260208-109,fit,,1,True,2,6,215.57632094091377,`ftol` termination condition is satisfied.
+confirmatory-260208-110,fit,,0,True,2,7,67.71678705105109,`ftol` termination condition is satisfied.
+confirmatory-260208-110,fit,,1,True,2,10,67.71678705105494,`ftol` termination condition is satisfied.
+confirmatory-260208-111,fit,,0,False,0,160,83.64224880102344,The maximum number of function evaluations is exceeded.
+confirmatory-260208-111,fit,,1,False,0,160,83.64080806031284,The maximum number of function evaluations is exceeded.
+confirmatory-260208-112,fit,,0,True,2,8,66.94963230901378,`ftol` termination condition is satisfied.
+confirmatory-260208-112,fit,,1,True,2,12,66.9496323085831,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,0,True,2,146,41856.217474026584,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,1,True,2,81,41856.21738752298,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-3.3007326896239757,0,True,4,15,27049.530256245973,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-3.3007326896239757,1,True,2,13,28010.36013554169,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-2.500732689623976,0,True,2,16,15375.048799895496,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-2.500732689623976,1,True,2,14,15375.048805915729,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-1.9007326896239758,0,True,2,10,3888.0738271538094,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-1.9007326896239758,1,True,2,8,3888.073827388414,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-1.600732689623976,0,True,2,8,729.6619146108491,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-1.600732689623976,1,True,2,9,729.661914610977,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-1.4607326896239758,0,True,2,6,208.22345228340328,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-1.4607326896239758,1,True,2,8,208.2234522815183,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-1.380732689623976,0,True,2,6,96.22379409925276,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-1.380732689623976,1,True,2,8,96.22379409927548,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-1.340732689623976,0,True,2,5,73.58893101404772,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-1.340732689623976,1,True,2,8,73.5889310140418,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-1.300732689623976,0,True,4,2,66.9496323085822,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-1.300732689623976,1,True,4,8,66.94963230858505,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-1.2607326896239759,0,True,2,4,72.3962031463069,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-1.2607326896239759,1,True,2,7,72.39620314630181,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-1.2207326896239759,0,True,2,5,86.67658732222033,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-1.2207326896239759,1,True,2,7,86.67658732230025,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-1.140732689623976,0,True,2,5,131.76936275551236,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-1.140732689623976,1,True,2,8,131.7693627555,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-1.0007326896239759,0,True,2,6,230.5164487936983,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-1.0007326896239759,1,True,2,9,230.51644879332108,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-0.700732689623976,0,True,2,7,413.10170234163957,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-0.700732689623976,1,True,2,9,413.10170234207663,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-0.10073268962397597,0,True,2,8,579.6845812808998,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,-0.10073268962397597,1,True,2,9,579.684581316031,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,0.6992673103760241,0,True,2,11,630.0298901783544,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,0.6992673103760241,1,True,2,9,630.0298901095409,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,0,True,2,11,630.0861368871547,`ftol` termination condition is satisfied.
+confirmatory-260208-112,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,1,True,2,9,630.0861368168854,`ftol` termination condition is satisfied.
+confirmatory-260208-113,fit,,0,True,4,14,92.77330864676298,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-113,fit,,1,True,4,20,92.77330864674235,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-114,fit,,0,True,2,40,3.792377649209329,`ftol` termination condition is satisfied.
+confirmatory-260208-114,fit,,1,True,2,45,3.7923776492035333,`ftol` termination condition is satisfied.
+confirmatory-260208-115,fit,,0,True,4,7,197.1364396843396,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-115,fit,,1,True,2,7,197.13643968433962,`ftol` termination condition is satisfied.
+confirmatory-260208-116,fit,,0,True,2,19,4.6536371934129,`ftol` termination condition is satisfied.
+confirmatory-260208-116,fit,,1,True,2,19,4.6536371736583675,`ftol` termination condition is satisfied.
+confirmatory-260208-117,fit,,0,True,2,5,172.65662040695264,`ftol` termination condition is satisfied.
+confirmatory-260208-117,fit,,1,True,2,5,172.65662040697194,`ftol` termination condition is satisfied.
+confirmatory-260208-118,fit,,0,True,2,16,26.648063993642687,`ftol` termination condition is satisfied.
+confirmatory-260208-118,fit,,1,True,2,21,26.6480639936459,`ftol` termination condition is satisfied.
+confirmatory-260208-119,fit,,0,True,2,14,83.66359018067057,`ftol` termination condition is satisfied.
+confirmatory-260208-119,fit,,1,True,2,18,83.66359018068208,`ftol` termination condition is satisfied.
+confirmatory-260208-120,fit,,0,True,3,28,1.3799395166230841,`xtol` termination condition is satisfied.
+confirmatory-260208-120,fit,,1,True,1,31,1.3799395166250423,`gtol` termination condition is satisfied.
+confirmatory-260208-121,fit,,0,True,2,9,204.64884476295853,`ftol` termination condition is satisfied.
+confirmatory-260208-121,fit,,1,True,2,15,204.64884474924142,`ftol` termination condition is satisfied.
+confirmatory-260208-122,fit,,0,True,2,12,61.88162141650987,`ftol` termination condition is satisfied.
+confirmatory-260208-122,fit,,1,True,4,13,61.88162141650846,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-123,fit,,0,True,2,6,75.08490294838144,`ftol` termination condition is satisfied.
+confirmatory-260208-123,fit,,1,True,2,13,75.08490294795303,`ftol` termination condition is satisfied.
+confirmatory-260208-124,fit,,0,True,2,58,22.001841391816388,`ftol` termination condition is satisfied.
+confirmatory-260208-124,fit,,1,True,2,24,22.00184141484247,`ftol` termination condition is satisfied.
+confirmatory-260208-125,fit,,0,True,2,15,76.3889869614134,`ftol` termination condition is satisfied.
+confirmatory-260208-125,fit,,1,True,2,16,76.38898696140134,`ftol` termination condition is satisfied.
+confirmatory-260208-126,fit,,0,True,2,18,36.369224934959554,`ftol` termination condition is satisfied.
+confirmatory-260208-126,fit,,1,True,2,15,36.36922493497129,`ftol` termination condition is satisfied.
+confirmatory-260208-127,fit,,0,True,2,9,252.14278468069932,`ftol` termination condition is satisfied.
+confirmatory-260208-127,fit,,1,True,2,11,252.1427846806836,`ftol` termination condition is satisfied.
+confirmatory-260208-128,fit,,0,True,2,14,80.69025823038513,`ftol` termination condition is satisfied.
+confirmatory-260208-128,fit,,1,True,2,15,80.69025823690988,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,0,True,2,53,271.7344089231796,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,1,True,2,37,271.73440892044806,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-3.364776693844095,0,True,2,103,260.0555062615169,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-3.364776693844095,1,True,2,90,260.0555062616581,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-2.5647766938440952,0,True,2,18,213.07381535019329,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-2.5647766938440952,1,True,2,23,213.07381541633765,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-1.9647766938440951,0,True,2,8,113.54812899475301,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-1.9647766938440951,1,True,2,10,113.54812902782032,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-1.664776693844095,0,True,2,13,85.86605680084017,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-1.664776693844095,1,True,2,16,85.8660568031905,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-1.524776693844095,0,True,2,10,81.62000768037217,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-1.524776693844095,1,True,2,11,81.62000768118683,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-1.4447766938440951,0,True,2,11,80.82245758693854,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-1.4447766938440951,1,True,2,13,80.82245757794585,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-1.404776693844095,0,True,2,9,80.7146662068129,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-1.404776693844095,1,True,2,10,80.71466620480388,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-1.364776693844095,0,True,2,2,80.69025822359019,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-1.364776693844095,1,True,2,11,80.6902582303978,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-1.324776693844095,0,True,2,11,80.70504240149054,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-1.324776693844095,1,True,2,16,80.70504240001549,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-1.284776693844095,0,True,2,10,80.75804723143271,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-1.284776693844095,1,True,4,14,80.7580472314322,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-1.2047766938440951,0,True,2,9,81.0065491779599,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-1.2047766938440951,1,True,4,13,81.00654917795924,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-1.064776693844095,0,True,2,9,81.70491963918515,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-1.064776693844095,1,True,2,10,81.70491964111937,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-0.7647766938440951,0,True,2,12,83.5197420858641,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-0.7647766938440951,1,True,2,13,83.51974208588501,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-0.1647766938440951,0,True,2,13,86.63134217845469,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,-0.1647766938440951,1,True,2,14,86.63134216985551,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,0.6352233061559049,0,True,2,16,89.21344968627234,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,0.6352233061559049,1,True,2,18,89.21344967990805,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,0,True,2,19,89.36629466595433,`ftol` termination condition is satisfied.
+confirmatory-260208-128,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,1,True,2,18,89.3662946702014,`ftol` termination condition is satisfied.
+confirmatory-260208-129,fit,,0,True,4,11,113.97769641765527,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-129,fit,,1,True,2,11,113.9776964176544,`ftol` termination condition is satisfied.
+confirmatory-260208-130,fit,,0,True,2,9,7.107551364617122,`ftol` termination condition is satisfied.
+confirmatory-260208-130,fit,,1,True,2,16,7.107551364612699,`ftol` termination condition is satisfied.
+confirmatory-260208-131,fit,,0,True,2,8,216.9674139188755,`ftol` termination condition is satisfied.
+confirmatory-260208-131,fit,,1,True,2,10,216.9674139188753,`ftol` termination condition is satisfied.
+confirmatory-260208-132,fit,,0,True,3,135,3.538225202186047,`xtol` termination condition is satisfied.
+confirmatory-260208-132,fit,,1,True,2,88,3.5382252021880736,`ftol` termination condition is satisfied.
+confirmatory-260208-133,fit,,0,True,2,7,201.45550467694125,`ftol` termination condition is satisfied.
+confirmatory-260208-133,fit,,1,True,2,15,201.4555046769385,`ftol` termination condition is satisfied.
+confirmatory-260208-134,fit,,0,True,2,16,27.097617072209353,`ftol` termination condition is satisfied.
+confirmatory-260208-134,fit,,1,True,2,16,27.097617072213122,`ftol` termination condition is satisfied.
+confirmatory-260208-135,fit,,0,True,2,9,77.55648754042953,`ftol` termination condition is satisfied.
+confirmatory-260208-135,fit,,1,True,2,11,77.55648754209837,`ftol` termination condition is satisfied.
+confirmatory-260208-136,fit,,0,True,2,50,3.2210833598237505,`ftol` termination condition is satisfied.
+confirmatory-260208-136,fit,,1,True,2,28,3.221083364976712,`ftol` termination condition is satisfied.
+confirmatory-260208-137,fit,,0,True,4,6,102.81544865925984,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-137,fit,,1,True,4,6,102.81544865925237,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-138,fit,,0,True,2,18,60.63246374144585,`ftol` termination condition is satisfied.
+confirmatory-260208-138,fit,,1,True,2,34,60.63246374144945,`ftol` termination condition is satisfied.
+confirmatory-260208-139,fit,,0,True,2,13,94.51422145835683,`ftol` termination condition is satisfied.
+confirmatory-260208-139,fit,,1,True,2,17,94.51422145832709,`ftol` termination condition is satisfied.
+confirmatory-260208-140,fit,,0,True,2,18,8.441772063856535,`ftol` termination condition is satisfied.
+confirmatory-260208-140,fit,,1,True,2,30,8.44177206407236,`ftol` termination condition is satisfied.
+confirmatory-260208-141,fit,,0,True,2,9,114.10553927642687,`ftol` termination condition is satisfied.
+confirmatory-260208-141,fit,,1,True,2,15,114.1055393613366,`ftol` termination condition is satisfied.
+confirmatory-260208-142,fit,,0,True,2,46,16.02657059534946,`ftol` termination condition is satisfied.
+confirmatory-260208-142,fit,,1,True,2,56,16.026570595236432,`ftol` termination condition is satisfied.
+confirmatory-260208-143,fit,,0,True,2,7,190.40088295197208,`ftol` termination condition is satisfied.
+confirmatory-260208-143,fit,,1,True,2,11,190.4008829521312,`ftol` termination condition is satisfied.
+confirmatory-260208-144,fit,,0,True,4,10,14.80187260211443,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-144,fit,,1,True,4,9,14.801872602109402,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,0,True,2,25,68439.68041187969,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,1,True,2,25,68439.6803978101,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-5.724496924389502,0,True,2,19,63176.161303120265,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-5.724496924389502,1,True,2,20,63176.16128959439,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-4.924496924389502,0,True,2,16,56012.52734337225,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-4.924496924389502,1,True,2,17,56012.52730189046,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-4.324496924389502,0,True,2,9,41172.59978522564,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-4.324496924389502,1,True,2,10,41172.59977872247,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-4.024496924389502,0,True,2,7,20014.624353510782,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-4.024496924389502,1,True,2,8,20014.62435298315,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-3.8844969243895022,0,True,2,6,6719.029361814152,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-3.8844969243895022,1,True,2,8,6719.02936199348,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-3.804496924389502,0,True,2,5,1766.6820269429265,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-3.804496924389502,1,True,2,8,1766.682026949798,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-3.764496924389502,0,True,2,4,457.9391106621365,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-3.764496924389502,1,True,2,8,457.9391106618217,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-3.724496924389502,0,True,3,2,14.801872602109402,`xtol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-3.724496924389502,1,True,2,8,14.801872602112097,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-3.684496924389502,0,True,2,4,460.4157636482729,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-3.684496924389502,1,True,2,8,460.4157636482703,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-3.644496924389502,0,True,2,4,1787.7319070929334,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-3.644496924389502,1,True,2,8,1787.7319070928982,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-3.564496924389502,0,True,2,5,6929.414046560994,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-3.564496924389502,1,True,2,7,6929.414046619937,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-3.4244969243895023,0,True,2,6,22375.712991303768,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-3.4244969243895023,1,True,2,6,22375.712991647284,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-3.124496924389502,0,True,2,6,66783.19240075677,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-3.124496924389502,1,True,2,8,66783.19240036316,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-2.524496924389502,0,True,2,23,103137.49742637722,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-2.524496924389502,1,True,2,20,103137.49742637257,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-1.724496924389502,0,True,2,19,110386.11602152487,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,-1.724496924389502,1,True,2,17,110386.11602157878,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,0,True,2,13,133885.07714951615,`ftol` termination condition is satisfied.
+confirmatory-260208-144,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,1,True,2,12,133885.07714951664,`ftol` termination condition is satisfied.
+confirmatory-260208-145,fit,,0,True,2,8,187.8475241580317,`ftol` termination condition is satisfied.
+confirmatory-260208-145,fit,,1,True,2,20,187.84752417011555,`ftol` termination condition is satisfied.
+confirmatory-260208-146,fit,,0,True,2,8,23.450305422754028,`ftol` termination condition is satisfied.
+confirmatory-260208-146,fit,,1,True,2,16,23.450305422754102,`ftol` termination condition is satisfied.
+confirmatory-260208-147,fit,,0,False,0,160,49.750609282798926,The maximum number of function evaluations is exceeded.
+confirmatory-260208-147,fit,,1,False,0,160,49.750699526991724,The maximum number of function evaluations is exceeded.
+confirmatory-260208-148,fit,,0,True,4,13,66.17392755291921,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-148,fit,,1,True,4,21,66.1739275529194,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-149,fit,,0,True,2,17,73.22558617404891,`ftol` termination condition is satisfied.
+confirmatory-260208-149,fit,,1,True,2,16,73.22558617403146,`ftol` termination condition is satisfied.
+confirmatory-260208-150,fit,,0,True,2,14,12.776037789218831,`ftol` termination condition is satisfied.
+confirmatory-260208-150,fit,,1,True,2,49,12.776037789218918,`ftol` termination condition is satisfied.
+confirmatory-260208-151,fit,,0,True,2,10,80.2582307531467,`ftol` termination condition is satisfied.
+confirmatory-260208-151,fit,,1,True,4,10,80.2582307531451,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-152,fit,,0,True,2,7,17.75700414690213,`ftol` termination condition is satisfied.
+confirmatory-260208-152,fit,,1,True,2,19,17.75700414725366,`ftol` termination condition is satisfied.
+confirmatory-260208-153,fit,,0,True,2,50,61.31465740810428,`ftol` termination condition is satisfied.
+confirmatory-260208-153,fit,,1,True,2,33,61.31465740837953,`ftol` termination condition is satisfied.
+confirmatory-260208-154,fit,,0,True,4,13,2.4144836079019365,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-154,fit,,1,True,4,17,2.4144836079021696,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-155,fit,,0,True,2,8,186.19065228589798,`ftol` termination condition is satisfied.
+confirmatory-260208-155,fit,,1,True,2,12,186.19065228744893,`ftol` termination condition is satisfied.
+confirmatory-260208-156,fit,,0,True,1,73,4.8370051482994585,`gtol` termination condition is satisfied.
+confirmatory-260208-156,fit,,1,True,3,104,4.837005148297119,`xtol` termination condition is satisfied.
+confirmatory-260208-157,fit,,0,False,0,160,194.9038784501947,The maximum number of function evaluations is exceeded.
+confirmatory-260208-157,fit,,1,True,2,51,193.63457119780395,`ftol` termination condition is satisfied.
+confirmatory-260208-158,fit,,0,True,2,7,69.20540928025848,`ftol` termination condition is satisfied.
+confirmatory-260208-158,fit,,1,True,2,7,69.20540928025827,`ftol` termination condition is satisfied.
+confirmatory-260208-159,fit,,0,True,2,31,102.97036516421502,`ftol` termination condition is satisfied.
+confirmatory-260208-159,fit,,1,True,2,29,102.9703651642075,`ftol` termination condition is satisfied.
+confirmatory-260208-160,fit,,0,True,2,89,1.182136413461558,`ftol` termination condition is satisfied.
+confirmatory-260208-160,fit,,1,True,2,145,1.1821364134606087,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,0,True,2,59,1.3946358959234313,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,1,True,2,65,1.394635895924617,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-7.1865489163628915,0,True,2,49,1.3559533797602534,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-7.1865489163628915,1,True,4,49,1.3559533797590788,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-6.886548916362892,0,True,2,18,1.2467952687790638,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-6.886548916362892,1,True,2,14,1.246795268779895,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-6.746548916362892,0,True,2,12,1.2045123914300542,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-6.746548916362892,1,True,3,12,1.20451239142995,`xtol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-6.666548916362892,0,True,3,8,1.1884140204797793,`xtol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-6.666548916362892,1,True,2,8,1.1884140204797815,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-6.626548916362892,0,True,2,6,1.1838004931468924,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-6.626548916362892,1,True,1,12,1.1838004931468225,`gtol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-6.586548916362892,0,True,1,2,1.1821364134602994,`gtol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-6.586548916362892,1,True,4,13,1.182136413458893,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-6.546548916362892,0,True,2,6,1.184010974171107,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-6.546548916362892,1,True,2,11,1.1840109741713614,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-6.506548916362892,0,True,2,7,1.1901028208408815,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-6.506548916362892,1,True,3,12,1.1901028208395545,`xtol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-6.426548916362892,0,True,2,8,1.218182780246757,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-6.426548916362892,1,True,2,14,1.2181827802464074,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-6.286548916362892,0,True,2,9,1.3405619398752842,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-6.286548916362892,1,True,2,15,1.3405619398731747,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-5.986548916362892,0,True,2,12,2.24663794276085,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-5.986548916362892,1,True,2,15,2.246637942758578,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-5.386548916362892,0,True,2,10,76.06763425610858,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-5.386548916362892,1,True,4,12,76.06763425611614,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-4.586548916362892,0,True,2,20,716.6662086234873,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,-4.586548916362892,1,True,2,25,716.6662082534709,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,0,True,2,15,958.2493647961883,`ftol` termination condition is satisfied.
+confirmatory-260208-160,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,1,True,2,18,958.2493647961895,`ftol` termination condition is satisfied.
+confirmatory-260208-161,fit,,0,True,2,56,206.45590891472497,`ftol` termination condition is satisfied.
+confirmatory-260208-161,fit,,1,True,2,49,206.4559089409098,`ftol` termination condition is satisfied.
+confirmatory-260208-162,fit,,0,True,2,7,70.05367717850405,`ftol` termination condition is satisfied.
+confirmatory-260208-162,fit,,1,True,2,7,70.05367717850113,`ftol` termination condition is satisfied.
+confirmatory-260208-163,fit,,0,True,2,25,100.5390909014364,`ftol` termination condition is satisfied.
+confirmatory-260208-163,fit,,1,True,2,20,100.53909095171403,`ftol` termination condition is satisfied.
+confirmatory-260208-164,fit,,0,True,2,9,17.872030517230222,`ftol` termination condition is satisfied.
+confirmatory-260208-164,fit,,1,True,2,13,17.87203051723598,`ftol` termination condition is satisfied.
+confirmatory-260208-165,fit,,0,True,2,10,91.99919236076134,`ftol` termination condition is satisfied.
+confirmatory-260208-165,fit,,1,True,2,21,91.99919236089046,`ftol` termination condition is satisfied.
+confirmatory-260208-166,fit,,0,True,2,7,6.397011313876697,`ftol` termination condition is satisfied.
+confirmatory-260208-166,fit,,1,True,2,8,6.397011313876917,`ftol` termination condition is satisfied.
+confirmatory-260208-167,fit,,0,True,4,45,238.6975461946141,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-167,fit,,1,True,4,20,238.6975461946165,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-168,fit,,0,True,2,17,14.310796470416987,`ftol` termination condition is satisfied.
+confirmatory-260208-168,fit,,1,True,2,20,14.310796473489471,`ftol` termination condition is satisfied.
+confirmatory-260208-169,fit,,0,True,2,16,81.93216519188964,`ftol` termination condition is satisfied.
+confirmatory-260208-169,fit,,1,True,2,15,81.9321651919086,`ftol` termination condition is satisfied.
+confirmatory-260208-170,fit,,0,True,4,7,8.28578374023772,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-170,fit,,1,True,1,9,8.285783740237177,`gtol` termination condition is satisfied.
+confirmatory-260208-171,fit,,0,True,2,51,100.66085746504267,`ftol` termination condition is satisfied.
+confirmatory-260208-171,fit,,1,True,2,50,100.66085746514102,`ftol` termination condition is satisfied.
+confirmatory-260208-172,fit,,0,True,2,6,28.368967968933546,`ftol` termination condition is satisfied.
+confirmatory-260208-172,fit,,1,True,2,10,28.36896796893456,`ftol` termination condition is satisfied.
+confirmatory-260208-173,fit,,0,True,2,31,210.86970326645536,`ftol` termination condition is satisfied.
+confirmatory-260208-173,fit,,1,True,2,13,210.8697032697708,`ftol` termination condition is satisfied.
+confirmatory-260208-174,fit,,0,True,2,19,35.38281392462046,`ftol` termination condition is satisfied.
+confirmatory-260208-174,fit,,1,True,2,13,35.38281392431998,`ftol` termination condition is satisfied.
+confirmatory-260208-175,fit,,0,True,2,23,63.6235184734942,`ftol` termination condition is satisfied.
+confirmatory-260208-175,fit,,1,True,2,46,63.623518477123405,`ftol` termination condition is satisfied.
+confirmatory-260208-176,fit,,0,True,2,12,20.447957269476973,`ftol` termination condition is satisfied.
+confirmatory-260208-176,fit,,1,True,2,17,20.44795727139708,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,0,True,2,43,358.58130547035864,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,1,True,2,46,358.5813049600381,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-6.586833073682087,0,True,2,29,320.5924911835728,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-6.586833073682087,1,True,2,31,320.5924922002719,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-5.786833073682087,0,True,2,29,262.2354491488154,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-5.786833073682087,1,True,2,23,262.2354489146099,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-5.186833073682086,0,True,2,29,201.00983804648973,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-5.186833073682086,1,True,2,28,201.00983804736833,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-4.886833073682086,0,True,2,8,144.24216077375866,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-4.886833073682086,1,True,2,9,144.24216077375934,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-4.746833073682087,0,True,2,7,63.91222502066903,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-4.746833073682087,1,True,2,8,63.91222502016728,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-4.666833073682087,0,True,2,7,28.25078311060995,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-4.666833073682087,1,True,2,8,28.250783110603706,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-4.626833073682087,0,True,2,11,21.51563101914186,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-4.626833073682087,1,True,2,11,21.51563101914194,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-4.586833073682087,0,True,2,2,20.447957268618296,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-4.586833073682087,1,True,2,9,20.447957268681478,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-4.546833073682087,0,True,2,9,21.48258709705397,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-4.546833073682087,1,True,2,11,21.48258709981978,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-4.5068330736820865,0,True,2,9,25.189786861301233,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-4.5068330736820865,1,True,2,11,25.189786861301375,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-4.4268330736820865,0,True,2,8,49.08626871318085,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-4.4268330736820865,1,True,2,9,49.086268717860115,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-4.286833073682087,0,True,2,13,125.988901765587,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-4.286833073682087,1,True,2,14,125.98890175290104,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-3.9868330736820865,0,True,2,26,328.3027035439237,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-3.9868330736820865,1,True,2,21,328.302703226554,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-3.3868330736820864,0,True,2,17,729.2417901265192,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-3.3868330736820864,1,True,2,11,729.241790130997,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-2.5868330736820866,0,True,2,70,1477.6954253959316,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,-2.5868330736820866,1,True,2,12,1412.7413321773377,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,0,True,2,51,1532.6834270798759,`ftol` termination condition is satisfied.
+confirmatory-260208-176,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,1,True,2,48,1532.68342713426,`ftol` termination condition is satisfied.
+confirmatory-260208-177,fit,,0,True,4,9,67.05933284833083,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-177,fit,,1,True,2,9,67.05933284834721,`ftol` termination condition is satisfied.
+confirmatory-260208-178,fit,,0,True,2,143,24.58221997867357,`ftol` termination condition is satisfied.
+confirmatory-260208-178,fit,,1,True,2,152,24.58221997906175,`ftol` termination condition is satisfied.
+confirmatory-260208-179,fit,,0,True,2,11,196.67176698815462,`ftol` termination condition is satisfied.
+confirmatory-260208-179,fit,,1,True,2,17,196.67176698959358,`ftol` termination condition is satisfied.
+confirmatory-260208-180,fit,,0,True,2,15,2.2545936161925337,`ftol` termination condition is satisfied.
+confirmatory-260208-180,fit,,1,True,2,15,2.2545936161918614,`ftol` termination condition is satisfied.
+confirmatory-260208-181,fit,,0,True,2,10,92.6302065978726,`ftol` termination condition is satisfied.
+confirmatory-260208-181,fit,,1,True,2,16,92.63020659649797,`ftol` termination condition is satisfied.
+confirmatory-260208-182,fit,,0,True,2,100,68.01293834873832,`ftol` termination condition is satisfied.
+confirmatory-260208-182,fit,,1,True,2,80,68.01293878554876,`ftol` termination condition is satisfied.
+confirmatory-260208-183,fit,,0,True,2,43,117.16274347940247,`ftol` termination condition is satisfied.
+confirmatory-260208-183,fit,,1,True,2,140,149.09481923120495,`ftol` termination condition is satisfied.
+confirmatory-260208-184,fit,,0,True,2,15,9.234284209824722,`ftol` termination condition is satisfied.
+confirmatory-260208-184,fit,,1,True,2,19,37.94602880805548,`ftol` termination condition is satisfied.
+confirmatory-260208-185,fit,,0,False,0,160,186.35029945340395,The maximum number of function evaluations is exceeded.
+confirmatory-260208-185,fit,,1,False,0,160,186.3553401752015,The maximum number of function evaluations is exceeded.
+confirmatory-260208-186,fit,,0,True,4,30,22.57949068585588,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-186,fit,,1,True,4,39,22.57949068585591,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-187,fit,,0,True,2,7,63.81055052549904,`ftol` termination condition is satisfied.
+confirmatory-260208-187,fit,,1,True,4,8,63.81055052547018,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-188,fit,,0,True,2,69,56.184176675094456,`ftol` termination condition is satisfied.
+confirmatory-260208-188,fit,,1,True,2,39,56.18417667613846,`ftol` termination condition is satisfied.
+confirmatory-260208-189,fit,,0,True,2,10,94.76107286429755,`ftol` termination condition is satisfied.
+confirmatory-260208-189,fit,,1,True,2,13,94.76107286573358,`ftol` termination condition is satisfied.
+confirmatory-260208-190,fit,,0,True,2,32,3.46418393779065,`ftol` termination condition is satisfied.
+confirmatory-260208-190,fit,,1,True,2,15,3.464183937791581,`ftol` termination condition is satisfied.
+confirmatory-260208-191,fit,,0,True,2,11,183.2696838276101,`ftol` termination condition is satisfied.
+confirmatory-260208-191,fit,,1,True,2,13,183.26968383107058,`ftol` termination condition is satisfied.
+confirmatory-260208-192,fit,,0,True,2,10,5.001571691843458,`ftol` termination condition is satisfied.
+confirmatory-260208-192,fit,,1,True,2,17,5.001571691843633,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-7.798179868358115,0,True,2,14,132.63836460744196,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-7.798179868358115,1,True,2,17,132.63836460568157,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-7.769568929399204,0,True,2,14,131.6479853035357,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-7.769568929399204,1,True,2,17,131.64798529886144,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-6.9695689293992045,0,True,2,11,94.1345386810444,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-6.9695689293992045,1,True,2,14,94.13453867325715,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-6.369568929399204,0,True,2,7,49.67605083448914,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-6.369568929399204,1,True,2,9,49.67605083400829,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-6.069568929399204,0,True,2,7,22.922238247564838,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-6.069568929399204,1,True,2,8,22.922238248334644,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-5.929568929399204,0,True,2,6,11.703199522803493,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-5.929568929399204,1,True,2,7,11.703199522828404,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-5.849568929399204,0,True,2,5,7.007707357044005,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-5.849568929399204,1,True,2,8,7.007707357039979,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-5.809568929399204,0,True,2,5,5.555237464513313,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-5.809568929399204,1,True,2,7,5.555237464513008,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-5.769568929399204,0,True,4,2,5.001571691843146,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-5.769568929399204,1,True,2,7,5.001571691843168,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-5.729568929399204,0,True,2,5,5.692779098024416,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-5.729568929399204,1,True,2,8,5.692779097993239,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-5.689568929399204,0,True,2,6,8.14216612751494,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-5.689568929399204,1,True,2,8,8.142166127376933,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-5.609568929399204,0,True,2,9,22.144280603864264,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-5.609568929399204,1,True,2,9,22.144280604008177,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-5.4695689293992045,0,True,4,9,138.95922010512663,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-5.4695689293992045,1,True,2,9,138.95922010514633,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-5.169568929399205,0,True,2,9,871.7146880281566,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-5.169568929399205,1,True,2,9,871.7146884092554,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-4.569568929399204,0,True,2,13,2602.0363142623523,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-4.569568929399204,1,True,2,13,2602.0363150890057,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-3.7695689293992043,0,True,2,11,3204.558398253248,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,-3.7695689293992043,1,True,2,14,3204.558398252838,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,1.201820131641885,0,True,2,11,3862.8688812058376,`ftol` termination condition is satisfied.
+confirmatory-260208-192,profile-log10_tau_peak-bounds-2.0,1.201820131641885,1,True,1,11,3862.8688812058576,`gtol` termination condition is satisfied.
+confirmatory-260208-193,fit,,0,True,2,9,190.957040363073,`ftol` termination condition is satisfied.
+confirmatory-260208-193,fit,,1,True,2,10,190.9570403630735,`ftol` termination condition is satisfied.
+confirmatory-260208-194,fit,,0,True,4,6,31.37585329432054,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-194,fit,,1,True,4,8,31.375853294317064,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-195,fit,,0,True,2,150,65.63793891475007,`ftol` termination condition is satisfied.
+confirmatory-260208-195,fit,,1,True,2,30,65.63793891437632,`ftol` termination condition is satisfied.
+confirmatory-260208-196,fit,,0,True,2,8,66.10262597778762,`ftol` termination condition is satisfied.
+confirmatory-260208-196,fit,,1,True,2,9,66.1026259777899,`ftol` termination condition is satisfied.
+confirmatory-260208-197,fit,,0,True,2,19,91.18892381611052,`ftol` termination condition is satisfied.
+confirmatory-260208-197,fit,,1,True,2,13,91.18892381580007,`ftol` termination condition is satisfied.
+confirmatory-260208-198,fit,,0,True,2,15,5.729478228065348,`ftol` termination condition is satisfied.
+confirmatory-260208-198,fit,,1,True,2,16,5.729478267083258,`ftol` termination condition is satisfied.
+confirmatory-260208-199,fit,,0,False,0,160,218.34325306968992,The maximum number of function evaluations is exceeded.
+confirmatory-260208-199,fit,,1,True,2,41,217.8342528845921,`ftol` termination condition is satisfied.
+confirmatory-260208-200,fit,,0,True,2,12,29.122997261277057,`ftol` termination condition is satisfied.
+confirmatory-260208-200,fit,,1,True,2,13,29.122997261277046,`ftol` termination condition is satisfied.
+confirmatory-260208-201,fit,,0,False,0,160,75.96492320123586,The maximum number of function evaluations is exceeded.
+confirmatory-260208-201,fit,,1,False,0,160,75.97361318665223,The maximum number of function evaluations is exceeded.
+confirmatory-260208-202,fit,,0,True,2,8,17.936469949197097,`ftol` termination condition is satisfied.
+confirmatory-260208-202,fit,,1,True,2,8,17.936469949198724,`ftol` termination condition is satisfied.
+confirmatory-260208-203,fit,,0,True,2,58,169.9274572789423,`ftol` termination condition is satisfied.
+confirmatory-260208-203,fit,,1,True,2,15,169.9274572718123,`ftol` termination condition is satisfied.
+confirmatory-260208-204,fit,,0,True,2,85,7.719173617922933,`ftol` termination condition is satisfied.
+confirmatory-260208-204,fit,,1,True,2,94,7.719173617920874,`ftol` termination condition is satisfied.
+confirmatory-260208-205,fit,,0,True,2,10,93.73032765306883,`ftol` termination condition is satisfied.
+confirmatory-260208-205,fit,,1,True,2,11,93.73032766114945,`ftol` termination condition is satisfied.
+confirmatory-260208-206,fit,,0,True,2,7,21.695057594838172,`ftol` termination condition is satisfied.
+confirmatory-260208-206,fit,,1,True,2,8,21.69505759483838,`ftol` termination condition is satisfied.
+confirmatory-260208-207,fit,,0,True,2,17,85.56234939388385,`ftol` termination condition is satisfied.
+confirmatory-260208-207,fit,,1,True,2,44,85.56234939389533,`ftol` termination condition is satisfied.
+confirmatory-260208-208,fit,,0,True,2,46,66.85370406306487,`ftol` termination condition is satisfied.
+confirmatory-260208-208,fit,,1,True,2,35,66.85370406091965,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,0,True,2,113,67.04417410239586,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,1,True,2,106,67.04417410248662,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-6.739705624307165,0,True,2,93,67.0126943252699,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-6.739705624307165,1,True,2,52,67.01269432521293,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-6.139705624307164,0,True,2,42,66.95740224012087,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-6.139705624307164,1,True,2,62,66.95740223867854,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-5.8397056243071646,0,True,2,20,66.91308451885016,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-5.8397056243071646,1,True,2,41,66.91308451884433,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-5.699705624307165,0,True,2,9,66.88662868945579,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-5.699705624307165,1,True,2,19,66.88662868947708,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-5.619705624307165,0,True,2,8,66.87005074701854,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-5.619705624307165,1,True,2,22,66.87005074698777,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-5.579705624307165,0,True,2,7,66.86157812304475,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-5.579705624307165,1,True,2,37,66.86157812340704,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-5.539705624307165,0,True,1,2,66.85370406091802,`gtol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-5.539705624307165,1,True,2,33,66.85370406091762,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-5.499705624307165,0,True,2,8,66.86635497801156,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-5.499705624307165,1,True,2,29,66.86635497796883,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-5.459705624307165,0,True,2,9,66.88343464416732,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-5.459705624307165,1,True,2,32,66.88343464328638,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-5.379705624307165,0,True,2,14,66.93150231804452,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-5.379705624307165,1,True,2,27,66.93150231799936,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-5.239705624307165,0,True,2,14,67.10941047459927,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-5.239705624307165,1,True,2,17,67.10941047318704,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-4.939705624307165,0,True,2,25,69.9058080817944,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-4.939705624307165,1,True,2,24,69.9058081638234,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-4.3397056243071646,0,True,4,9,83.49338193796979,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-4.3397056243071646,1,True,2,24,83.49338193796954,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-3.5397056243071647,0,True,2,110,90.99997812069837,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,-3.5397056243071647,1,True,2,101,90.99997811133706,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,0,True,2,57,92.24332823933388,`ftol` termination condition is satisfied.
+confirmatory-260208-208,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,1,True,2,61,92.2433282407088,`ftol` termination condition is satisfied.
+confirmatory-260208-209,fit,,0,True,2,8,69.5835297892451,`ftol` termination condition is satisfied.
+confirmatory-260208-209,fit,,1,True,2,10,69.58352978924259,`ftol` termination condition is satisfied.
+confirmatory-260208-210,fit,,0,True,2,18,5.026095680464834,`ftol` termination condition is satisfied.
+confirmatory-260208-210,fit,,1,True,2,15,5.026095680464448,`ftol` termination condition is satisfied.
+confirmatory-260208-211,fit,,0,True,2,7,203.10739530187388,`ftol` termination condition is satisfied.
+confirmatory-260208-211,fit,,1,True,2,11,203.107395301823,`ftol` termination condition is satisfied.
+confirmatory-260208-212,fit,,0,False,0,160,20.392477632829316,The maximum number of function evaluations is exceeded.
+confirmatory-260208-212,fit,,1,False,0,160,20.3774244810813,The maximum number of function evaluations is exceeded.
+confirmatory-260208-213,fit,,0,True,2,7,172.53166263647566,`ftol` termination condition is satisfied.
+confirmatory-260208-213,fit,,1,True,2,8,172.53166263647537,`ftol` termination condition is satisfied.
+confirmatory-260208-214,fit,,0,True,2,24,25.80676007401635,`ftol` termination condition is satisfied.
+confirmatory-260208-214,fit,,1,True,2,41,25.80676002088089,`ftol` termination condition is satisfied.
+confirmatory-260208-215,fit,,0,True,4,7,59.209223985700625,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-215,fit,,1,True,2,12,59.209223985701335,`ftol` termination condition is satisfied.
+confirmatory-260208-216,fit,,0,True,2,72,3.333842843805238,`ftol` termination condition is satisfied.
+confirmatory-260208-216,fit,,1,True,2,50,3.3338428440632795,`ftol` termination condition is satisfied.
+confirmatory-260208-217,fit,,0,True,2,8,204.67485417182706,`ftol` termination condition is satisfied.
+confirmatory-260208-217,fit,,1,True,2,12,204.67485417183613,`ftol` termination condition is satisfied.
+confirmatory-260208-218,fit,,0,True,2,16,51.6347083216191,`ftol` termination condition is satisfied.
+confirmatory-260208-218,fit,,1,True,2,14,51.63470832160723,`ftol` termination condition is satisfied.
+confirmatory-260208-219,fit,,0,True,2,15,99.94823996563547,`ftol` termination condition is satisfied.
+confirmatory-260208-219,fit,,1,True,2,13,99.94823996563052,`ftol` termination condition is satisfied.
+confirmatory-260208-220,fit,,0,True,2,6,22.600553789375976,`ftol` termination condition is satisfied.
+confirmatory-260208-220,fit,,1,True,2,7,22.600553789376825,`ftol` termination condition is satisfied.
+confirmatory-260208-221,fit,,0,True,2,11,74.383978960679,`ftol` termination condition is satisfied.
+confirmatory-260208-221,fit,,1,True,2,13,74.38397896058471,`ftol` termination condition is satisfied.
+confirmatory-260208-222,fit,,0,True,4,57,12.146379763615597,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-222,fit,,1,True,2,21,12.146379763623086,`ftol` termination condition is satisfied.
+confirmatory-260208-223,fit,,0,True,2,14,182.419825603456,`ftol` termination condition is satisfied.
+confirmatory-260208-223,fit,,1,True,2,23,182.41982560094849,`ftol` termination condition is satisfied.
+confirmatory-260208-224,fit,,0,True,2,12,16.88886810868809,`ftol` termination condition is satisfied.
+confirmatory-260208-224,fit,,1,True,2,12,16.88886811054983,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,0,True,2,64,423.758694798771,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,1,True,2,43,423.75869479239685,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-4.040645855302582,0,True,4,115,370.91726948551013,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-4.040645855302582,1,True,2,111,370.91726948517675,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-3.2406458553025814,0,True,2,11,319.4883585895823,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-3.2406458553025814,1,True,2,11,319.4883586615095,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-2.640645855302582,0,True,2,9,87.50295681826341,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-2.640645855302582,1,True,2,10,87.50295681803506,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-2.3406458553025815,0,True,2,15,29.490871548813033,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-2.3406458553025815,1,True,2,18,29.490871551094834,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-2.200645855302582,0,True,2,10,19.650863650314527,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-2.200645855302582,1,True,2,15,19.65086366525807,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-2.1206458553025818,0,True,2,8,17.420255324871874,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-2.1206458553025818,1,True,2,13,17.420255316318446,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-2.0806458553025817,0,True,2,6,17.0013409398287,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-2.0806458553025817,1,True,2,11,17.001340940783273,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-2.0406458553025817,0,True,2,2,16.888868108142205,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-2.0406458553025817,1,True,2,15,16.888868109363294,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-2.0006458553025817,0,True,2,7,16.966838569070674,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-2.0006458553025817,1,True,2,16,16.966838569747754,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-1.9606458553025816,0,True,2,10,17.149443549874615,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-1.9606458553025816,1,True,2,17,17.14944354889367,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-1.8806458553025818,0,True,4,14,17.669346349233443,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-1.8806458553025818,1,True,1,21,17.669346349231233,`gtol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-1.7406458553025816,0,True,4,12,20.026242611381665,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-1.7406458553025816,1,True,4,19,20.026242611384713,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-1.4406458553025816,0,True,2,12,28.551552720028372,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-1.4406458553025816,1,True,2,20,28.5515527199304,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-0.8406458553025817,0,True,2,16,44.91397182985926,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-0.8406458553025817,1,True,2,22,44.9139718298055,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-0.04064585530258169,0,True,2,18,59.52468008195379,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,-0.04064585530258169,1,True,2,27,59.524680079149206,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,0,True,2,21,68.17234674101124,`ftol` termination condition is satisfied.
+confirmatory-260208-224,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,1,True,2,26,68.17234675256228,`ftol` termination condition is satisfied.
+confirmatory-260208-225,fit,,0,True,2,8,65.86655263330823,`ftol` termination condition is satisfied.
+confirmatory-260208-225,fit,,1,True,4,8,65.86655263330982,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-226,fit,,0,True,2,20,4.4035040246779875,`ftol` termination condition is satisfied.
+confirmatory-260208-226,fit,,1,True,2,33,4.403504024677857,`ftol` termination condition is satisfied.
+confirmatory-260208-227,fit,,0,False,0,160,201.88979287643792,The maximum number of function evaluations is exceeded.
+confirmatory-260208-227,fit,,1,True,2,33,201.79409900886108,`ftol` termination condition is satisfied.
+confirmatory-260208-228,fit,,0,True,3,14,0.7710141022100713,`xtol` termination condition is satisfied.
+confirmatory-260208-228,fit,,1,True,4,15,0.7710141022107909,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-229,fit,,0,True,2,9,184.94646613649698,`ftol` termination condition is satisfied.
+confirmatory-260208-229,fit,,1,True,2,10,184.94646612970183,`ftol` termination condition is satisfied.
+confirmatory-260208-230,fit,,0,True,2,106,75.2382693337922,`ftol` termination condition is satisfied.
+confirmatory-260208-230,fit,,1,True,2,16,75.23826934200324,`ftol` termination condition is satisfied.
+confirmatory-260208-231,fit,,0,True,4,11,92.85636183608446,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-231,fit,,1,True,2,16,92.85636183608295,`ftol` termination condition is satisfied.
+confirmatory-260208-232,fit,,0,True,2,29,19.340622116253353,`ftol` termination condition is satisfied.
+confirmatory-260208-232,fit,,1,True,2,29,19.34062212223764,`ftol` termination condition is satisfied.
+confirmatory-260208-233,fit,,0,True,2,12,203.0838443027628,`ftol` termination condition is satisfied.
+confirmatory-260208-233,fit,,1,True,2,15,203.08384430279094,`ftol` termination condition is satisfied.
+confirmatory-260208-234,fit,,0,True,2,17,19.044627946361548,`ftol` termination condition is satisfied.
+confirmatory-260208-234,fit,,1,True,2,17,19.044627946367797,`ftol` termination condition is satisfied.
+confirmatory-260208-235,fit,,0,True,2,7,85.51022550014356,`ftol` termination condition is satisfied.
+confirmatory-260208-235,fit,,1,True,2,14,85.51022550014524,`ftol` termination condition is satisfied.
+confirmatory-260208-236,fit,,0,True,2,48,28.536968307721992,`ftol` termination condition is satisfied.
+confirmatory-260208-236,fit,,1,True,2,62,28.536968306095194,`ftol` termination condition is satisfied.
+confirmatory-260208-237,fit,,0,True,2,22,101.66866573363019,`ftol` termination condition is satisfied.
+confirmatory-260208-237,fit,,1,True,2,34,101.66866573314675,`ftol` termination condition is satisfied.
+confirmatory-260208-238,fit,,0,True,2,8,7.964255809509837,`ftol` termination condition is satisfied.
+confirmatory-260208-238,fit,,1,True,2,9,7.964255809506075,`ftol` termination condition is satisfied.
+confirmatory-260208-239,fit,,0,True,2,10,117.19396337582505,`ftol` termination condition is satisfied.
+confirmatory-260208-239,fit,,1,True,2,8,117.19396337600261,`ftol` termination condition is satisfied.
+confirmatory-260208-240,fit,,0,True,2,6,6.526211198638309,`ftol` termination condition is satisfied.
+confirmatory-260208-240,fit,,1,True,2,16,41683.99862949206,`ftol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,0,True,2,60,41699.970131762624,`ftol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-7.298179868358115,1,True,2,94,41699.9702726854,`ftol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-3.2984541318312335,0,True,1,11,41721.835704558966,`gtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-3.2984541318312335,1,True,1,11,41721.83570455895,`gtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-2.498454131831233,0,True,1,11,41717.739011421916,`gtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-2.498454131831233,1,True,2,11,41717.73901142237,`ftol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-1.8984541318312331,0,True,1,6,29957.73265131448,`gtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-1.8984541318312331,1,True,1,7,29957.73265131448,`gtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-1.5984541318312333,0,True,2,4,8435.95519702212,`ftol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-1.5984541318312333,1,True,1,6,8435.955197022153,`gtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-1.4584541318312332,0,True,1,4,2038.4316727680286,`gtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-1.4584541318312332,1,True,1,6,2038.4316727680264,`gtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-1.3784541318312333,0,True,3,4,447.0386909761997,`xtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-1.3784541318312333,1,True,1,6,447.03869097621055,`gtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-1.3384541318312333,0,True,3,4,108.1932547112555,`xtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-1.3384541318312333,1,True,1,6,108.19325471126567,`gtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-1.2984541318312333,0,True,1,2,6.526211198638229,`gtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-1.2984541318312333,1,True,1,6,6.526211198638217,`gtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-1.2584541318312332,0,True,3,4,92.20623411684531,`xtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-1.2584541318312332,1,True,1,6,92.20623411685041,`gtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-1.2184541318312332,0,True,3,4,320.0391183392241,`xtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-1.2184541318312332,1,True,3,6,320.0391183392345,`xtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-1.1384541318312333,0,True,2,4,1052.7931030269394,`ftol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-1.1384541318312333,1,True,3,6,1052.7931030269472,`xtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-0.9984541318312332,0,True,3,5,2689.6719992376306,`xtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-0.9984541318312332,1,True,2,5,2689.6719992376497,`ftol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-0.6984541318312333,0,True,2,5,5753.07870010402,`ftol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-0.6984541318312333,1,True,2,5,5753.078700104004,`ftol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-0.0984541318312333,0,True,2,6,8535.489404767364,`ftol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,-0.0984541318312333,1,True,2,7,8535.489404767337,`ftol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,0.7015458681687667,0,True,2,6,9368.246722994232,`ftol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,0.7015458681687667,1,True,3,8,9368.24672299421,`xtol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,0,True,2,6,9368.3466416901,`ftol` termination condition is satisfied.
+confirmatory-260208-240,profile-log10_tau_peak-bounds-2.0,0.7018201316418848,1,True,1,8,9368.34664169005,`gtol` termination condition is satisfied.
+confirmatory-260208-241,fit,,0,True,2,47,80.24336474460279,`ftol` termination condition is satisfied.
+confirmatory-260208-241,fit,,1,True,2,52,80.24336474422854,`ftol` termination condition is satisfied.
+confirmatory-260208-242,fit,,0,True,2,8,65.25752961149234,`ftol` termination condition is satisfied.
+confirmatory-260208-242,fit,,1,True,2,8,65.25752961150273,`ftol` termination condition is satisfied.
+confirmatory-260208-243,fit,,0,True,2,29,96.947793875726,`ftol` termination condition is satisfied.
+confirmatory-260208-243,fit,,1,True,2,28,96.94779387572544,`ftol` termination condition is satisfied.
+confirmatory-260208-244,fit,,0,True,2,11,20.074339912164135,`ftol` termination condition is satisfied.
+confirmatory-260208-244,fit,,1,True,2,26,20.074339911172792,`ftol` termination condition is satisfied.
+confirmatory-260208-245,fit,,0,True,2,72,58.254691817046506,`ftol` termination condition is satisfied.
+confirmatory-260208-245,fit,,1,True,2,42,58.25469181975703,`ftol` termination condition is satisfied.
+confirmatory-260208-246,fit,,0,True,2,9,5.913723895732741,`ftol` termination condition is satisfied.
+confirmatory-260208-246,fit,,1,True,2,10,5.913723895713596,`ftol` termination condition is satisfied.
+confirmatory-260208-247,fit,,0,True,2,11,181.13266363618484,`ftol` termination condition is satisfied.
+confirmatory-260208-247,fit,,1,True,2,8,181.1326636362461,`ftol` termination condition is satisfied.
+confirmatory-260208-248,fit,,0,True,4,17,48.66899424676456,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-248,fit,,1,True,2,19,48.668994246762665,`ftol` termination condition is satisfied.
+confirmatory-260208-249,fit,,0,True,2,16,99.68635527701481,`ftol` termination condition is satisfied.
+confirmatory-260208-249,fit,,1,True,2,10,99.68635525360764,`ftol` termination condition is satisfied.
+confirmatory-260208-250,fit,,0,True,2,7,9.21264593289979,`ftol` termination condition is satisfied.
+confirmatory-260208-250,fit,,1,True,2,13,23674.521523644395,`ftol` termination condition is satisfied.
+confirmatory-260208-251,fit,,0,True,2,29,217.76328503756378,`ftol` termination condition is satisfied.
+confirmatory-260208-251,fit,,1,True,2,37,217.76328502378692,`ftol` termination condition is satisfied.
+confirmatory-260208-252,fit,,0,True,2,7,6.227053396739158,`ftol` termination condition is satisfied.
+confirmatory-260208-252,fit,,1,True,2,12,6.227053396739183,`ftol` termination condition is satisfied.
+confirmatory-260208-253,fit,,0,False,0,160,180.8253813984188,The maximum number of function evaluations is exceeded.
+confirmatory-260208-253,fit,,1,True,2,30,180.55965548469203,`ftol` termination condition is satisfied.
+confirmatory-260208-254,fit,,0,True,2,13,17.73552257811449,`ftol` termination condition is satisfied.
+confirmatory-260208-254,fit,,1,True,1,20,17.735522578114235,`gtol` termination condition is satisfied.
+confirmatory-260208-255,fit,,0,True,2,23,69.94746673711478,`ftol` termination condition is satisfied.
+confirmatory-260208-255,fit,,1,True,4,27,69.94746673710483,Both `ftol` and `xtol` termination conditions are satisfied.

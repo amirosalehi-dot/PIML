@@ -1,0 +1,1485 @@
+case_id,side,iteration,start,success,status,nfev,cost,message
+confirmatory-260208-0,-1,0,0,True,3,4,11.513432942890724,`xtol` termination condition is satisfied.
+confirmatory-260208-0,-1,0,1,True,1,6,11.51343294289085,`gtol` termination condition is satisfied.
+confirmatory-260208-0,-1,1,0,True,3,4,9.944215377238471,`xtol` termination condition is satisfied.
+confirmatory-260208-0,-1,1,1,True,3,6,9.944215377238569,`xtol` termination condition is satisfied.
+confirmatory-260208-0,-1,2,0,True,3,4,10.698143883620359,`xtol` termination condition is satisfied.
+confirmatory-260208-0,-1,2,1,True,1,6,10.698143883620467,`gtol` termination condition is satisfied.
+confirmatory-260208-0,-1,3,0,True,3,4,10.31339523168106,`xtol` termination condition is satisfied.
+confirmatory-260208-0,-1,3,1,True,3,6,10.31339523168099,`xtol` termination condition is satisfied.
+confirmatory-260208-0,-1,4,0,True,3,4,10.126844903096226,`xtol` termination condition is satisfied.
+confirmatory-260208-0,-1,4,1,True,1,6,10.12684490309625,`gtol` termination condition is satisfied.
+confirmatory-260208-0,-1,5,0,True,1,4,10.035038251645975,`gtol` termination condition is satisfied.
+confirmatory-260208-0,-1,5,1,True,3,6,10.035038251645956,`xtol` termination condition is satisfied.
+confirmatory-260208-0,-1,6,0,True,3,4,9.989503618765854,`xtol` termination condition is satisfied.
+confirmatory-260208-0,-1,6,1,True,3,6,9.989503618765825,`xtol` termination condition is satisfied.
+confirmatory-260208-0,1,0,0,True,1,4,12.48594192520468,`gtol` termination condition is satisfied.
+confirmatory-260208-0,1,0,1,True,3,6,12.485941925204646,`xtol` termination condition is satisfied.
+confirmatory-260208-0,1,1,0,True,1,4,10.509327137097026,`gtol` termination condition is satisfied.
+confirmatory-260208-0,1,1,1,True,3,6,10.509327137096994,`xtol` termination condition is satisfied.
+confirmatory-260208-0,1,2,0,True,1,4,9.666175907444435,`gtol` termination condition is satisfied.
+confirmatory-260208-0,1,2,1,True,3,6,9.666175907444474,`xtol` termination condition is satisfied.
+confirmatory-260208-0,1,3,0,True,1,4,10.075787339602302,`gtol` termination condition is satisfied.
+confirmatory-260208-0,1,3,1,True,1,6,10.075787339602304,`gtol` termination condition is satisfied.
+confirmatory-260208-0,1,4,0,True,3,4,9.868000813608946,`xtol` termination condition is satisfied.
+confirmatory-260208-0,1,4,1,True,3,6,9.868000813608996,`xtol` termination condition is satisfied.
+confirmatory-260208-0,1,5,0,True,3,4,9.971147585739454,`xtol` termination condition is satisfied.
+confirmatory-260208-0,1,5,1,True,3,6,9.971147585739503,`xtol` termination condition is satisfied.
+confirmatory-260208-0,1,6,0,True,1,4,10.023280679681148,`gtol` termination condition is satisfied.
+confirmatory-260208-0,1,6,1,True,1,6,10.023280679681196,`gtol` termination condition is satisfied.
+confirmatory-260208-16,-1,0,0,True,3,14,19.961214887957468,`xtol` termination condition is satisfied.
+confirmatory-260208-16,-1,0,1,True,3,18,19.961214887950533,`xtol` termination condition is satisfied.
+confirmatory-260208-16,-1,1,0,True,4,15,14.633510147645685,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-16,-1,1,1,True,4,22,14.633510147639887,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-16,-1,2,0,True,3,15,16.582839258716675,`xtol` termination condition is satisfied.
+confirmatory-260208-16,-1,2,1,True,3,19,16.582839258734854,`xtol` termination condition is satisfied.
+confirmatory-260208-16,-1,3,0,True,4,14,15.463707500594545,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-16,-1,3,1,True,4,20,15.463707500578467,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-16,-1,4,0,True,4,14,15.016180104621002,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-16,-1,4,1,True,4,21,15.016180104610184,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-16,-1,5,0,True,4,14,15.231399432216815,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-16,-1,5,1,True,3,20,15.23139943227085,`xtol` termination condition is satisfied.
+confirmatory-260208-16,-1,6,0,True,4,14,15.345360703832748,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-16,-1,6,1,True,3,20,15.34536070383347,`xtol` termination condition is satisfied.
+confirmatory-260208-32,-1,0,0,True,2,6,67.20310686188576,`ftol` termination condition is satisfied.
+confirmatory-260208-32,-1,0,1,True,2,18,67.20310686188486,`ftol` termination condition is satisfied.
+confirmatory-260208-32,-1,1,0,True,2,5,63.29447294211583,`ftol` termination condition is satisfied.
+confirmatory-260208-32,-1,1,1,True,2,17,63.29447294212615,`ftol` termination condition is satisfied.
+confirmatory-260208-32,-1,2,0,True,2,5,64.9331480901005,`ftol` termination condition is satisfied.
+confirmatory-260208-32,-1,2,1,True,2,17,64.93314809004539,`ftol` termination condition is satisfied.
+confirmatory-260208-32,-1,3,0,True,2,5,65.99012852927774,`ftol` termination condition is satisfied.
+confirmatory-260208-32,-1,3,1,True,2,19,65.99012852922004,`ftol` termination condition is satisfied.
+confirmatory-260208-32,-1,4,0,True,2,5,65.44202319816907,`ftol` termination condition is satisfied.
+confirmatory-260208-32,-1,4,1,True,2,19,65.44202319813814,`ftol` termination condition is satisfied.
+confirmatory-260208-32,-1,5,0,True,2,5,65.71118641693965,`ftol` termination condition is satisfied.
+confirmatory-260208-32,-1,5,1,True,2,19,65.71118641692547,`ftol` termination condition is satisfied.
+confirmatory-260208-32,-1,6,0,True,2,5,65.84943691071922,`ftol` termination condition is satisfied.
+confirmatory-260208-32,-1,6,1,True,2,19,65.84943691070958,`ftol` termination condition is satisfied.
+confirmatory-260208-32,1,0,0,True,2,5,67.47784738359492,`ftol` termination condition is satisfied.
+confirmatory-260208-32,1,0,1,True,2,20,67.47784738361736,`ftol` termination condition is satisfied.
+confirmatory-260208-32,1,1,0,True,2,5,63.32878110972512,`ftol` termination condition is satisfied.
+confirmatory-260208-32,1,1,1,True,2,20,63.3287811097671,`ftol` termination condition is satisfied.
+confirmatory-260208-32,1,2,0,True,2,5,65.0489838861374,`ftol` termination condition is satisfied.
+confirmatory-260208-32,1,2,1,True,2,20,65.04898388616019,`ftol` termination condition is satisfied.
+confirmatory-260208-32,1,3,0,True,2,5,66.17412291311464,`ftol` termination condition is satisfied.
+confirmatory-260208-32,1,3,1,True,2,20,66.17412291310173,`ftol` termination condition is satisfied.
+confirmatory-260208-32,1,4,0,True,2,5,65.58931789941457,`ftol` termination condition is satisfied.
+confirmatory-260208-32,1,4,1,True,2,20,65.58931789947601,`ftol` termination condition is satisfied.
+confirmatory-260208-32,1,5,0,True,2,5,65.8761505041817,`ftol` termination condition is satisfied.
+confirmatory-260208-32,1,5,1,True,2,20,65.87615050414715,`ftol` termination condition is satisfied.
+confirmatory-260208-32,1,6,0,True,2,5,65.73134310047156,`ftol` termination condition is satisfied.
+confirmatory-260208-32,1,6,1,True,2,20,65.73134310043628,`ftol` termination condition is satisfied.
+confirmatory-260208-48,-1,0,0,True,2,6,11.969426790494348,`ftol` termination condition is satisfied.
+confirmatory-260208-48,-1,0,1,True,2,8,11.969426790869626,`ftol` termination condition is satisfied.
+confirmatory-260208-48,-1,1,0,True,2,6,11.160112073136041,`ftol` termination condition is satisfied.
+confirmatory-260208-48,-1,1,1,True,2,8,11.160112073139924,`ftol` termination condition is satisfied.
+confirmatory-260208-48,-1,2,0,True,2,6,11.56691125388065,`ftol` termination condition is satisfied.
+confirmatory-260208-48,-1,2,1,True,2,8,11.566911253930531,`ftol` termination condition is satisfied.
+confirmatory-260208-48,-1,3,0,True,2,6,11.768816862220314,`ftol` termination condition is satisfied.
+confirmatory-260208-48,-1,3,1,True,2,8,11.768816862365545,`ftol` termination condition is satisfied.
+confirmatory-260208-48,-1,4,0,True,2,6,11.86929604756147,`ftol` termination condition is satisfied.
+confirmatory-260208-48,-1,4,1,True,2,8,11.869296047798146,`ftol` termination condition is satisfied.
+confirmatory-260208-48,-1,5,0,True,2,6,11.819098550460735,`ftol` termination condition is satisfied.
+confirmatory-260208-48,-1,5,1,True,2,8,11.81909855064673,`ftol` termination condition is satisfied.
+confirmatory-260208-48,-1,6,0,True,2,6,11.84420800976041,`ftol` termination condition is satisfied.
+confirmatory-260208-48,-1,6,1,True,2,8,11.844208009970355,`ftol` termination condition is satisfied.
+confirmatory-260208-48,1,0,0,True,2,7,13.963110478638574,`ftol` termination condition is satisfied.
+confirmatory-260208-48,1,0,1,True,2,8,13.963110477556883,`ftol` termination condition is satisfied.
+confirmatory-260208-48,1,1,0,True,2,7,11.813168139585732,`ftol` termination condition is satisfied.
+confirmatory-260208-48,1,1,1,True,2,8,11.813168138915584,`ftol` termination condition is satisfied.
+confirmatory-260208-48,1,2,0,True,2,7,12.80208943840174,`ftol` termination condition is satisfied.
+confirmatory-260208-48,1,2,1,True,2,8,12.802089437331745,`ftol` termination condition is satisfied.
+confirmatory-260208-48,1,3,0,True,2,7,12.287193703116111,`ftol` termination condition is satisfied.
+confirmatory-260208-48,1,3,1,True,2,8,12.287193702209892,`ftol` termination condition is satisfied.
+confirmatory-260208-48,1,4,0,True,2,7,12.04520697658818,`ftol` termination condition is satisfied.
+confirmatory-260208-48,1,4,1,True,2,8,12.045206975793102,`ftol` termination condition is satisfied.
+confirmatory-260208-48,1,5,0,True,2,7,11.927960884793915,`ftol` termination condition is satisfied.
+confirmatory-260208-48,1,5,1,True,2,8,11.92796088406003,`ftol` termination condition is satisfied.
+confirmatory-260208-48,1,6,0,True,2,7,11.870259941499867,`ftol` termination condition is satisfied.
+confirmatory-260208-48,1,6,1,True,2,8,11.870259940797506,`ftol` termination condition is satisfied.
+confirmatory-260208-64,-1,0,0,True,2,21,17.432641327965783,`ftol` termination condition is satisfied.
+confirmatory-260208-64,-1,0,1,True,2,34,17.43264132783765,`ftol` termination condition is satisfied.
+confirmatory-260208-64,-1,1,0,True,2,23,18.236665215346434,`ftol` termination condition is satisfied.
+confirmatory-260208-64,-1,1,1,True,2,36,18.236665215341926,`ftol` termination condition is satisfied.
+confirmatory-260208-64,-1,2,0,True,2,24,17.833744555774118,`ftol` termination condition is satisfied.
+confirmatory-260208-64,-1,2,1,True,2,35,17.83374455576736,`ftol` termination condition is satisfied.
+confirmatory-260208-64,-1,3,0,True,2,23,18.035087074418502,`ftol` termination condition is satisfied.
+confirmatory-260208-64,-1,3,1,True,2,35,18.035087074420836,`ftol` termination condition is satisfied.
+confirmatory-260208-64,-1,4,0,True,2,20,17.934373472720555,`ftol` termination condition is satisfied.
+confirmatory-260208-64,-1,4,1,True,2,35,17.934373472646165,`ftol` termination condition is satisfied.
+confirmatory-260208-64,-1,5,0,True,2,24,17.884046751703437,`ftol` termination condition is satisfied.
+confirmatory-260208-64,-1,5,1,True,2,35,17.884046751702904,`ftol` termination condition is satisfied.
+confirmatory-260208-64,-1,6,0,True,2,23,17.909207259174625,`ftol` termination condition is satisfied.
+confirmatory-260208-64,-1,6,1,True,2,35,17.90920725917496,`ftol` termination condition is satisfied.
+confirmatory-260208-64,1,0,0,True,2,12,16.288752872839705,`ftol` termination condition is satisfied.
+confirmatory-260208-64,1,0,1,True,2,21,16.288752872803173,`ftol` termination condition is satisfied.
+confirmatory-260208-64,1,1,0,True,2,14,17.250840616644126,`ftol` termination condition is satisfied.
+confirmatory-260208-64,1,1,1,True,2,21,17.250840615848137,`ftol` termination condition is satisfied.
+confirmatory-260208-64,1,2,0,True,2,14,17.814360806630336,`ftol` termination condition is satisfied.
+confirmatory-260208-64,1,2,1,True,2,19,17.814360806722554,`ftol` termination condition is satisfied.
+confirmatory-260208-64,1,3,0,True,2,13,18.11786032393252,`ftol` termination condition is satisfied.
+confirmatory-260208-64,1,3,1,True,2,19,18.117860323976654,`ftol` termination condition is satisfied.
+confirmatory-260208-64,1,4,0,True,2,14,17.964265866570834,`ftol` termination condition is satisfied.
+confirmatory-260208-64,1,4,1,True,2,19,17.96426586665234,`ftol` termination condition is satisfied.
+confirmatory-260208-64,1,5,0,True,2,14,17.888854635283245,`ftol` termination condition is satisfied.
+confirmatory-260208-64,1,5,1,True,2,19,17.88885463537747,`ftol` termination condition is satisfied.
+confirmatory-260208-64,1,6,0,True,2,14,17.926445266152772,`ftol` termination condition is satisfied.
+confirmatory-260208-64,1,6,1,True,2,19,17.926445266242506,`ftol` termination condition is satisfied.
+confirmatory-260208-80,-1,0,0,True,1,4,109.47095793779755,`gtol` termination condition is satisfied.
+confirmatory-260208-80,-1,0,1,True,3,5,109.47095793779668,`xtol` termination condition is satisfied.
+confirmatory-260208-80,-1,1,0,True,3,4,31.3883277961267,`xtol` termination condition is satisfied.
+confirmatory-260208-80,-1,1,1,True,3,5,31.388327796126614,`xtol` termination condition is satisfied.
+confirmatory-260208-80,-1,2,0,True,1,4,11.759460367460372,`gtol` termination condition is satisfied.
+confirmatory-260208-80,-1,2,1,True,1,5,11.759460367460324,`gtol` termination condition is satisfied.
+confirmatory-260208-80,-1,3,0,True,1,4,6.839470511932204,`gtol` termination condition is satisfied.
+confirmatory-260208-80,-1,3,1,True,3,5,6.839470511932158,`xtol` termination condition is satisfied.
+confirmatory-260208-80,-1,4,0,True,1,4,8.890432587521595,`gtol` termination condition is satisfied.
+confirmatory-260208-80,-1,4,1,True,1,5,8.890432587521548,`gtol` termination condition is satisfied.
+confirmatory-260208-80,-1,5,0,True,3,4,10.222773668874872,`xtol` termination condition is satisfied.
+confirmatory-260208-80,-1,5,1,True,3,5,10.22277366887542,`xtol` termination condition is satisfied.
+confirmatory-260208-80,-1,6,0,True,3,4,9.531049188095428,`xtol` termination condition is satisfied.
+confirmatory-260208-80,-1,6,1,True,3,5,9.531049188095846,`xtol` termination condition is satisfied.
+confirmatory-260208-80,1,0,0,True,1,4,111.22342069685787,`gtol` termination condition is satisfied.
+confirmatory-260208-80,1,0,1,True,1,5,111.22342069685791,`gtol` termination condition is satisfied.
+confirmatory-260208-80,1,1,0,True,1,4,31.60767448000368,`gtol` termination condition is satisfied.
+confirmatory-260208-80,1,1,1,True,1,5,31.60767448000368,`gtol` termination condition is satisfied.
+confirmatory-260208-80,1,2,0,True,1,4,11.786890164082442,`gtol` termination condition is satisfied.
+confirmatory-260208-80,1,2,1,True,1,5,11.786890164082223,`gtol` termination condition is satisfied.
+confirmatory-260208-80,1,3,0,True,2,3,6.8429008057821346,`ftol` termination condition is satisfied.
+confirmatory-260208-80,1,3,1,True,1,5,6.842900805782024,`gtol` termination condition is satisfied.
+confirmatory-260208-80,1,4,0,True,1,4,8.902006209614104,`gtol` termination condition is satisfied.
+confirmatory-260208-80,1,4,1,True,3,5,8.902006209613928,`xtol` termination condition is satisfied.
+confirmatory-260208-80,1,5,0,True,1,4,10.241150660863337,`gtol` termination condition is satisfied.
+confirmatory-260208-80,1,5,1,True,1,5,10.241150660863388,`gtol` termination condition is satisfied.
+confirmatory-260208-80,1,6,0,True,1,4,9.545763389573684,`gtol` termination condition is satisfied.
+confirmatory-260208-80,1,6,1,True,1,5,9.54576338957388,`gtol` termination condition is satisfied.
+confirmatory-260208-96,-1,0,0,True,2,7,20.439371553805234,`ftol` termination condition is satisfied.
+confirmatory-260208-96,-1,0,1,True,2,8,20.43937155380212,`ftol` termination condition is satisfied.
+confirmatory-260208-96,-1,1,0,True,2,8,24.390709516655978,`ftol` termination condition is satisfied.
+confirmatory-260208-96,-1,1,1,True,2,8,24.390709516675255,`ftol` termination condition is satisfied.
+confirmatory-260208-96,-1,2,0,True,2,7,22.025705273381618,`ftol` termination condition is satisfied.
+confirmatory-260208-96,-1,2,1,True,2,8,22.02570527333057,`ftol` termination condition is satisfied.
+confirmatory-260208-96,-1,3,0,True,2,7,21.153765212383068,`ftol` termination condition is satisfied.
+confirmatory-260208-96,-1,3,1,True,2,8,21.153765212372512,`ftol` termination condition is satisfied.
+confirmatory-260208-96,-1,4,0,True,2,7,21.568020286365556,`ftol` termination condition is satisfied.
+confirmatory-260208-96,-1,4,1,True,2,8,21.568020286339397,`ftol` termination condition is satisfied.
+confirmatory-260208-96,-1,5,0,True,2,7,21.355733158669636,`ftol` termination condition is satisfied.
+confirmatory-260208-96,-1,5,1,True,2,8,21.35573315865134,`ftol` termination condition is satisfied.
+confirmatory-260208-96,-1,6,0,True,2,7,21.253491422335497,`ftol` termination condition is satisfied.
+confirmatory-260208-96,-1,6,1,True,2,8,21.253491422320064,`ftol` termination condition is satisfied.
+confirmatory-260208-112,-1,0,0,True,2,5,68.52971752950471,`ftol` termination condition is satisfied.
+confirmatory-260208-112,-1,0,1,True,2,8,68.52971752950384,`ftol` termination condition is satisfied.
+confirmatory-260208-112,-1,1,0,True,2,5,70.59355056307132,`ftol` termination condition is satisfied.
+confirmatory-260208-112,-1,1,1,True,2,8,70.59355056307011,`ftol` termination condition is satisfied.
+confirmatory-260208-112,-1,2,0,True,2,5,71.97079495096023,`ftol` termination condition is satisfied.
+confirmatory-260208-112,-1,2,1,True,2,8,71.97079495095744,`ftol` termination condition is satisfied.
+confirmatory-260208-112,-1,3,0,True,2,5,71.2525679045904,`ftol` termination condition is satisfied.
+confirmatory-260208-112,-1,3,1,True,2,8,71.25256790459076,`ftol` termination condition is satisfied.
+confirmatory-260208-112,-1,4,0,True,2,5,70.91572079640275,`ftol` termination condition is satisfied.
+confirmatory-260208-112,-1,4,1,True,2,8,70.91572079640457,`ftol` termination condition is satisfied.
+confirmatory-260208-112,-1,5,0,True,2,5,70.7528088828648,`ftol` termination condition is satisfied.
+confirmatory-260208-112,-1,5,1,True,2,8,70.75280888286437,`ftol` termination condition is satisfied.
+confirmatory-260208-112,-1,6,0,True,2,5,70.83380716539487,`ftol` termination condition is satisfied.
+confirmatory-260208-112,-1,6,1,True,2,8,70.83380716539456,`ftol` termination condition is satisfied.
+confirmatory-260208-112,1,0,0,True,2,4,68.38063310624278,`ftol` termination condition is satisfied.
+confirmatory-260208-112,1,0,1,True,2,7,68.38063310624298,`ftol` termination condition is satisfied.
+confirmatory-260208-112,1,1,0,True,2,4,70.09040168789964,`ftol` termination condition is satisfied.
+confirmatory-260208-112,1,1,1,True,2,7,70.0904016878993,`ftol` termination condition is satisfied.
+confirmatory-260208-112,1,2,0,True,2,4,71.17179215144614,`ftol` termination condition is satisfied.
+confirmatory-260208-112,1,2,1,True,2,7,71.17179215144336,`ftol` termination condition is satisfied.
+confirmatory-260208-112,1,3,0,True,2,4,70.6128512101534,`ftol` termination condition is satisfied.
+confirmatory-260208-112,1,3,1,True,2,7,70.61285121015307,`ftol` termination condition is satisfied.
+confirmatory-260208-112,1,4,0,True,2,4,70.88780664961644,`ftol` termination condition is satisfied.
+confirmatory-260208-112,1,4,1,True,2,7,70.88780664961922,`ftol` termination condition is satisfied.
+confirmatory-260208-112,1,5,0,True,2,4,70.7491943962818,`ftol` termination condition is satisfied.
+confirmatory-260208-112,1,5,1,True,2,7,70.7491943962786,`ftol` termination condition is satisfied.
+confirmatory-260208-112,1,6,0,True,2,4,70.81821761300588,`ftol` termination condition is satisfied.
+confirmatory-260208-112,1,6,1,True,2,7,70.81821761300374,`ftol` termination condition is satisfied.
+confirmatory-260208-128,-1,0,0,True,2,12,83.26793165936066,`ftol` termination condition is satisfied.
+confirmatory-260208-128,-1,0,1,True,2,10,83.26793153502108,`ftol` termination condition is satisfied.
+confirmatory-260208-128,-1,1,0,True,2,8,84.44890340197712,`ftol` termination condition is satisfied.
+confirmatory-260208-128,-1,1,1,True,2,14,84.44890340343657,`ftol` termination condition is satisfied.
+confirmatory-260208-128,-1,2,0,True,2,12,85.12807167250077,`ftol` termination condition is satisfied.
+confirmatory-260208-128,-1,2,1,True,2,13,85.12807168796827,`ftol` termination condition is satisfied.
+confirmatory-260208-128,-1,3,0,True,2,7,84.78112707849999,`ftol` termination condition is satisfied.
+confirmatory-260208-128,-1,3,1,True,2,14,84.78112702382495,`ftol` termination condition is satisfied.
+confirmatory-260208-128,-1,4,0,True,2,7,84.61317273687143,`ftol` termination condition is satisfied.
+confirmatory-260208-128,-1,4,1,True,2,13,84.6131727307533,`ftol` termination condition is satisfied.
+confirmatory-260208-128,-1,5,0,True,2,8,84.53057715696698,`ftol` termination condition is satisfied.
+confirmatory-260208-128,-1,5,1,True,2,14,84.53057715743402,`ftol` termination condition is satisfied.
+confirmatory-260208-128,-1,6,0,True,2,8,84.57175975249594,`ftol` termination condition is satisfied.
+confirmatory-260208-128,-1,6,1,True,2,13,84.57175975258659,`ftol` termination condition is satisfied.
+confirmatory-260208-128,1,0,0,True,2,14,85.2131471692672,`ftol` termination condition is satisfied.
+confirmatory-260208-128,1,0,1,True,2,12,85.21314717215843,`ftol` termination condition is satisfied.
+confirmatory-260208-128,1,1,0,True,2,13,84.39800773274783,`ftol` termination condition is satisfied.
+confirmatory-260208-128,1,1,1,True,2,11,84.3980077388747,`ftol` termination condition is satisfied.
+confirmatory-260208-128,1,2,0,True,2,13,84.81419026851492,`ftol` termination condition is satisfied.
+confirmatory-260208-128,1,2,1,True,2,12,84.81419026605543,`ftol` termination condition is satisfied.
+confirmatory-260208-128,1,3,0,True,2,13,84.60819488459772,`ftol` termination condition is satisfied.
+confirmatory-260208-128,1,3,1,True,2,12,84.60819488389664,`ftol` termination condition is satisfied.
+confirmatory-260208-128,1,4,0,True,2,13,84.50361572444245,`ftol` termination condition is satisfied.
+confirmatory-260208-128,1,4,1,True,2,11,84.50361573282052,`ftol` termination condition is satisfied.
+confirmatory-260208-128,1,5,0,True,2,13,84.55603522298628,`ftol` termination condition is satisfied.
+confirmatory-260208-128,1,5,1,True,2,11,84.55603523293546,`ftol` termination condition is satisfied.
+confirmatory-260208-128,1,6,0,True,2,13,84.52985779693496,`ftol` termination condition is satisfied.
+confirmatory-260208-128,1,6,1,True,2,11,84.52985780605817,`ftol` termination condition is satisfied.
+confirmatory-260208-144,-1,0,0,True,2,4,125.97951295254286,`ftol` termination condition is satisfied.
+confirmatory-260208-144,-1,0,1,True,2,8,125.97951295253401,`ftol` termination condition is satisfied.
+confirmatory-260208-144,-1,1,0,True,2,4,42.630174605975014,`ftol` termination condition is satisfied.
+confirmatory-260208-144,-1,1,1,True,2,8,42.63017460598452,`ftol` termination condition is satisfied.
+confirmatory-260208-144,-1,2,0,True,4,4,21.762245784832157,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-144,-1,2,1,True,2,8,21.762245784836782,`ftol` termination condition is satisfied.
+confirmatory-260208-144,-1,3,0,True,2,3,16.542319936262288,`ftol` termination condition is satisfied.
+confirmatory-260208-144,-1,3,1,True,2,8,16.542319936266246,`ftol` termination condition is satisfied.
+confirmatory-260208-144,-1,4,0,True,4,4,18.71749168182174,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-144,-1,4,1,True,2,8,18.717491681825706,`ftol` termination condition is satisfied.
+confirmatory-260208-144,-1,5,0,True,4,4,17.52118892531167,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-144,-1,5,1,True,2,8,17.521188925315034,`ftol` termination condition is satisfied.
+confirmatory-260208-144,-1,6,0,True,3,4,18.09216339773193,`xtol` termination condition is satisfied.
+confirmatory-260208-144,-1,6,1,True,2,8,18.092163397734993,`ftol` termination condition is satisfied.
+confirmatory-260208-144,1,0,0,True,4,4,126.2843658305822,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-144,1,0,1,True,2,8,126.28436583057011,`ftol` termination condition is satisfied.
+confirmatory-260208-144,1,1,0,True,4,4,42.668134185058314,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-144,1,1,1,True,2,8,42.668134185059856,`ftol` termination condition is satisfied.
+confirmatory-260208-144,1,2,0,True,2,3,21.766986079202738,`ftol` termination condition is satisfied.
+confirmatory-260208-144,1,2,1,True,2,8,21.766986079202976,`ftol` termination condition is satisfied.
+confirmatory-260208-144,1,3,0,True,2,3,16.542912295062415,`ftol` termination condition is satisfied.
+confirmatory-260208-144,1,3,1,True,2,8,16.542912295061623,`ftol` termination condition is satisfied.
+confirmatory-260208-144,1,4,0,True,2,3,18.71949118115599,`ftol` termination condition is satisfied.
+confirmatory-260208-144,1,4,1,True,2,8,18.719491181155814,`ftol` termination condition is satisfied.
+confirmatory-260208-144,1,5,0,True,2,3,17.522345961166565,`ftol` termination condition is satisfied.
+confirmatory-260208-144,1,5,1,True,2,8,17.522345961168927,`ftol` termination condition is satisfied.
+confirmatory-260208-144,1,6,0,True,2,3,18.093703466572794,`ftol` termination condition is satisfied.
+confirmatory-260208-144,1,6,1,True,2,8,18.093703466567188,`ftol` termination condition is satisfied.
+confirmatory-260208-160,1,0,0,True,2,12,5.553599189113453,`ftol` termination condition is satisfied.
+confirmatory-260208-160,1,0,1,True,2,12,5.553599189113562,`ftol` termination condition is satisfied.
+confirmatory-260208-160,1,1,0,True,2,12,3.398999457395992,`ftol` termination condition is satisfied.
+confirmatory-260208-160,1,1,1,True,2,13,3.3989994573926623,`ftol` termination condition is satisfied.
+confirmatory-260208-160,1,2,0,True,2,12,4.308719146864587,`ftol` termination condition is satisfied.
+confirmatory-260208-160,1,2,1,True,2,12,4.308719146865727,`ftol` termination condition is satisfied.
+confirmatory-260208-160,1,3,0,True,2,12,4.882145096508385,`ftol` termination condition is satisfied.
+confirmatory-260208-160,1,3,1,True,2,12,4.88214509651041,`ftol` termination condition is satisfied.
+confirmatory-260208-160,1,4,0,True,2,12,5.204573400060997,`ftol` termination condition is satisfied.
+confirmatory-260208-160,1,4,1,True,2,12,5.204573400058944,`ftol` termination condition is satisfied.
+confirmatory-260208-160,1,5,0,True,2,12,5.0401732052741535,`ftol` termination condition is satisfied.
+confirmatory-260208-160,1,5,1,True,2,12,5.04017320527378,`ftol` termination condition is satisfied.
+confirmatory-260208-160,1,6,0,True,2,12,4.960379234898437,`ftol` termination condition is satisfied.
+confirmatory-260208-160,1,6,1,True,2,12,4.960379234897322,`ftol` termination condition is satisfied.
+confirmatory-260208-176,-1,0,0,True,2,8,23.795130904775757,`ftol` termination condition is satisfied.
+confirmatory-260208-176,-1,0,1,True,2,9,23.795130904775206,`ftol` termination condition is satisfied.
+confirmatory-260208-176,-1,1,0,True,2,8,25.759003351188102,`ftol` termination condition is satisfied.
+confirmatory-260208-176,-1,1,1,True,2,8,25.75900335119359,`ftol` termination condition is satisfied.
+confirmatory-260208-176,-1,2,0,True,2,8,24.709939133507568,`ftol` termination condition is satisfied.
+confirmatory-260208-176,-1,2,1,True,2,8,24.709939133518034,`ftol` termination condition is satisfied.
+confirmatory-260208-176,-1,3,0,True,2,8,24.235622372201316,`ftol` termination condition is satisfied.
+confirmatory-260208-176,-1,3,1,True,2,9,24.235622372201043,`ftol` termination condition is satisfied.
+confirmatory-260208-176,-1,4,0,True,2,8,24.46856840540195,`ftol` termination condition is satisfied.
+confirmatory-260208-176,-1,4,1,True,2,8,24.468568405414846,`ftol` termination condition is satisfied.
+confirmatory-260208-176,-1,5,0,True,2,8,24.351040293115297,`ftol` termination condition is satisfied.
+confirmatory-260208-176,-1,5,1,True,2,9,24.351040293115055,`ftol` termination condition is satisfied.
+confirmatory-260208-176,-1,6,0,True,2,8,24.293067310446272,`ftol` termination condition is satisfied.
+confirmatory-260208-176,-1,6,1,True,2,9,24.29306731044595,`ftol` termination condition is satisfied.
+confirmatory-260208-176,1,0,0,True,4,13,22.768520962113563,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-176,1,0,1,True,4,15,22.768520962113925,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-176,1,1,0,True,2,10,23.77998606922851,`ftol` termination condition is satisfied.
+confirmatory-260208-176,1,1,1,True,2,12,23.779986069228528,`ftol` termination condition is satisfied.
+confirmatory-260208-176,1,2,0,True,4,10,24.435874337391574,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-176,1,2,1,True,4,12,24.43587433739185,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-176,1,3,0,True,2,10,24.095577114095153,`ftol` termination condition is satisfied.
+confirmatory-260208-176,1,3,1,True,2,12,24.095577114095203,`ftol` termination condition is satisfied.
+confirmatory-260208-176,1,4,0,True,4,10,24.26264980224331,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-176,1,4,1,True,4,12,24.26264980224333,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-176,1,5,0,True,4,10,24.348494646507866,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-176,1,5,1,True,4,12,24.348494646508332,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-176,1,6,0,True,4,10,24.305380173232596,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-176,1,6,1,True,4,12,24.305380173232393,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-192,-1,0,0,True,2,5,9.115728900917778,`ftol` termination condition is satisfied.
+confirmatory-260208-192,-1,0,1,True,2,8,9.115728900864326,`ftol` termination condition is satisfied.
+confirmatory-260208-192,-1,1,0,True,2,5,7.992055331010395,`ftol` termination condition is satisfied.
+confirmatory-260208-192,-1,1,1,True,2,8,7.99205533099991,`ftol` termination condition is satisfied.
+confirmatory-260208-192,-1,2,0,True,2,5,8.53780852191973,`ftol` termination condition is satisfied.
+confirmatory-260208-192,-1,2,1,True,2,8,8.53780852189469,`ftol` termination condition is satisfied.
+confirmatory-260208-192,-1,3,0,True,2,5,8.822903380073825,`ftol` termination condition is satisfied.
+confirmatory-260208-192,-1,3,1,True,2,8,8.82290338003601,`ftol` termination condition is satisfied.
+confirmatory-260208-192,-1,4,0,True,2,5,8.968368615918518,`ftol` termination condition is satisfied.
+confirmatory-260208-192,-1,4,1,True,2,8,8.96836861587365,`ftol` termination condition is satisfied.
+confirmatory-260208-192,-1,5,0,True,2,5,8.895396793446881,`ftol` termination condition is satisfied.
+confirmatory-260208-192,-1,5,1,True,2,8,8.895396793406373,`ftol` termination condition is satisfied.
+confirmatory-260208-192,-1,6,0,True,2,5,8.859089992804945,`ftol` termination condition is satisfied.
+confirmatory-260208-192,-1,6,1,True,2,8,8.85908999276614,`ftol` termination condition is satisfied.
+confirmatory-260208-192,1,0,0,True,2,7,13.159271950092753,`ftol` termination condition is satisfied.
+confirmatory-260208-192,1,0,1,True,2,7,13.159271949583715,`ftol` termination condition is satisfied.
+confirmatory-260208-192,1,1,0,True,2,7,10.2615131736908,`ftol` termination condition is satisfied.
+confirmatory-260208-192,1,1,1,True,2,8,10.261513173710728,`ftol` termination condition is satisfied.
+confirmatory-260208-192,1,2,0,True,2,7,9.114539947861688,`ftol` termination condition is satisfied.
+confirmatory-260208-192,1,2,1,True,2,8,9.114539947891018,`ftol` termination condition is satisfied.
+confirmatory-260208-192,1,3,0,True,2,7,8.607628089072318,`ftol` termination condition is satisfied.
+confirmatory-260208-192,1,3,1,True,2,8,8.607628089098892,`ftol` termination condition is satisfied.
+confirmatory-260208-192,1,4,0,True,2,7,8.85577116961744,`ftol` termination condition is satisfied.
+confirmatory-260208-192,1,4,1,True,2,8,8.855771169645728,`ftol` termination condition is satisfied.
+confirmatory-260208-192,1,5,0,True,2,7,8.730388217573424,`ftol` termination condition is satisfied.
+confirmatory-260208-192,1,5,1,True,2,8,8.730388217599302,`ftol` termination condition is satisfied.
+confirmatory-260208-192,1,6,0,True,2,7,8.792749762967139,`ftol` termination condition is satisfied.
+confirmatory-260208-192,1,6,1,True,2,8,8.792749762994903,`ftol` termination condition is satisfied.
+confirmatory-260208-208,1,0,0,True,2,17,78.00141461746574,`ftol` termination condition is satisfied.
+confirmatory-260208-208,1,0,1,True,2,24,78.0014148330511,`ftol` termination condition is satisfied.
+confirmatory-260208-208,1,1,0,True,2,22,73.82375862271154,`ftol` termination condition is satisfied.
+confirmatory-260208-208,1,1,1,True,2,25,73.82375866135636,`ftol` termination condition is satisfied.
+confirmatory-260208-208,1,2,0,True,2,22,71.7050743961601,`ftol` termination condition is satisfied.
+confirmatory-260208-208,1,2,1,True,2,21,71.70507441373552,`ftol` termination condition is satisfied.
+confirmatory-260208-208,1,3,0,True,2,28,70.75376040359508,`ftol` termination condition is satisfied.
+confirmatory-260208-208,1,3,1,True,2,25,70.75376038279464,`ftol` termination condition is satisfied.
+confirmatory-260208-208,1,4,0,True,2,27,70.31568822949693,`ftol` termination condition is satisfied.
+confirmatory-260208-208,1,4,1,True,2,27,70.31568817833428,`ftol` termination condition is satisfied.
+confirmatory-260208-208,1,5,0,True,2,28,70.53133337922391,`ftol` termination condition is satisfied.
+confirmatory-260208-208,1,5,1,True,2,27,70.53133338349207,`ftol` termination condition is satisfied.
+confirmatory-260208-208,1,6,0,True,2,28,70.64171704792524,`ftol` termination condition is satisfied.
+confirmatory-260208-208,1,6,1,True,2,25,70.64171708541305,`ftol` termination condition is satisfied.
+confirmatory-260208-224,-1,0,0,True,2,16,23.55445969537428,`ftol` termination condition is satisfied.
+confirmatory-260208-224,-1,0,1,True,2,20,23.55445968005601,`ftol` termination condition is satisfied.
+confirmatory-260208-224,-1,1,0,True,2,13,21.355344599127484,`ftol` termination condition is satisfied.
+confirmatory-260208-224,-1,1,1,True,2,18,21.35534459502349,`ftol` termination condition is satisfied.
+confirmatory-260208-224,-1,2,0,True,2,12,20.442808915925514,`ftol` termination condition is satisfied.
+confirmatory-260208-224,-1,2,1,True,2,16,20.44280897009325,`ftol` termination condition is satisfied.
+confirmatory-260208-224,-1,3,0,True,2,7,20.883776317229184,`ftol` termination condition is satisfied.
+confirmatory-260208-224,-1,3,1,True,2,17,20.883776348007487,`ftol` termination condition is satisfied.
+confirmatory-260208-224,-1,4,0,True,2,11,20.65949352960318,`ftol` termination condition is satisfied.
+confirmatory-260208-224,-1,4,1,True,2,17,20.6594935314596,`ftol` termination condition is satisfied.
+confirmatory-260208-224,-1,5,0,True,2,9,20.77068178282813,`ftol` termination condition is satisfied.
+confirmatory-260208-224,-1,5,1,True,2,17,20.770681774016392,`ftol` termination condition is satisfied.
+confirmatory-260208-224,-1,6,0,True,2,10,20.714849795101227,`ftol` termination condition is satisfied.
+confirmatory-260208-224,-1,6,1,True,2,17,20.71484977650139,`ftol` termination condition is satisfied.
+confirmatory-260208-224,1,0,0,True,2,12,24.041294115136623,`ftol` termination condition is satisfied.
+confirmatory-260208-224,1,0,1,True,4,18,24.041294115132114,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-224,1,1,0,True,4,12,21.92235146576217,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-224,1,1,1,True,2,17,21.922351465781865,`ftol` termination condition is satisfied.
+confirmatory-260208-224,1,2,0,True,4,12,20.93801174573733,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-224,1,2,1,True,3,18,20.938011745788575,`xtol` termination condition is satisfied.
+confirmatory-260208-224,1,3,0,True,2,11,20.4718246435161,`ftol` termination condition is satisfied.
+confirmatory-260208-224,1,3,1,True,2,19,20.471824643519167,`ftol` termination condition is satisfied.
+confirmatory-260208-224,1,4,0,True,2,11,20.70250520683428,`ftol` termination condition is satisfied.
+confirmatory-260208-224,1,4,1,True,4,20,20.70250520683241,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-224,1,5,0,True,4,12,20.819674768562443,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-224,1,5,1,True,4,20,20.819674768566372,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-224,1,6,0,True,4,12,20.760941652838227,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-224,1,6,1,True,4,20,20.760941652835484,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260208-240,-1,0,0,True,1,4,30.907761874348132,`gtol` termination condition is satisfied.
+confirmatory-260208-240,-1,0,1,True,1,6,30.907761874347674,`gtol` termination condition is satisfied.
+confirmatory-260208-240,-1,1,0,True,1,4,12.49415570481355,`gtol` termination condition is satisfied.
+confirmatory-260208-240,-1,1,1,True,1,6,12.49415570481355,`gtol` termination condition is satisfied.
+confirmatory-260208-240,-1,2,0,True,2,3,8.002403758101611,`ftol` termination condition is satisfied.
+confirmatory-260208-240,-1,2,1,True,1,6,8.002403758100927,`gtol` termination condition is satisfied.
+confirmatory-260208-240,-1,3,0,True,2,3,9.865385678547153,`ftol` termination condition is satisfied.
+confirmatory-260208-240,-1,3,1,True,1,6,9.865385678543586,`gtol` termination condition is satisfied.
+confirmatory-260208-240,-1,4,0,True,2,3,11.083299754373087,`ftol` termination condition is satisfied.
+confirmatory-260208-240,-1,4,1,True,1,6,11.08329975436976,`gtol` termination condition is satisfied.
+confirmatory-260208-240,-1,5,0,True,2,3,10.450318575302207,`ftol` termination condition is satisfied.
+confirmatory-260208-240,-1,5,1,True,1,6,10.450318575303807,`gtol` termination condition is satisfied.
+confirmatory-260208-240,-1,6,0,True,2,3,10.151857776445393,`ftol` termination condition is satisfied.
+confirmatory-260208-240,-1,6,1,True,1,6,10.151857776443709,`gtol` termination condition is satisfied.
+confirmatory-260208-240,1,0,0,True,1,4,28.905938762769754,`gtol` termination condition is satisfied.
+confirmatory-260208-240,1,0,1,True,1,6,28.905938762769754,`gtol` termination condition is satisfied.
+confirmatory-260208-240,1,1,0,True,2,3,12.243820580888649,`ftol` termination condition is satisfied.
+confirmatory-260208-240,1,1,1,True,1,6,12.243820580886798,`gtol` termination condition is satisfied.
+confirmatory-260208-240,1,2,0,True,1,3,7.971108511357987,`gtol` termination condition is satisfied.
+confirmatory-260208-240,1,2,1,True,1,6,7.971108511354849,`gtol` termination condition is satisfied.
+confirmatory-260208-240,1,3,0,True,2,3,9.759768950125236,`ftol` termination condition is satisfied.
+confirmatory-260208-240,1,3,1,True,1,6,9.759768950126533,`gtol` termination condition is satisfied.
+confirmatory-260208-240,1,4,0,True,2,3,10.915589167395213,`ftol` termination condition is satisfied.
+confirmatory-260208-240,1,4,1,True,1,6,10.915589167394176,`gtol` termination condition is satisfied.
+confirmatory-260208-240,1,5,0,True,2,3,10.31603806898767,`ftol` termination condition is satisfied.
+confirmatory-260208-240,1,5,1,True,1,6,10.316038068990618,`gtol` termination condition is satisfied.
+confirmatory-260208-240,1,6,0,True,2,3,10.610414581939654,`ftol` termination condition is satisfied.
+confirmatory-260208-240,1,6,1,True,1,6,10.610414581942216,`gtol` termination condition is satisfied.
+confirmatory-260209-0,-1,0,0,True,3,4,6.096030110016819,`xtol` termination condition is satisfied.
+confirmatory-260209-0,-1,0,1,True,2,5,6.096030110017044,`ftol` termination condition is satisfied.
+confirmatory-260209-0,-1,1,0,True,1,4,7.987327008787973,`gtol` termination condition is satisfied.
+confirmatory-260209-0,-1,1,1,True,1,5,7.987327008787668,`gtol` termination condition is satisfied.
+confirmatory-260209-0,-1,2,0,True,1,4,9.21228596988192,`gtol` termination condition is satisfied.
+confirmatory-260209-0,-1,2,1,True,1,5,9.21228596988145,`gtol` termination condition is satisfied.
+confirmatory-260209-0,-1,3,0,True,1,4,8.576658519964802,`gtol` termination condition is satisfied.
+confirmatory-260209-0,-1,3,1,True,1,5,8.576658519965292,`gtol` termination condition is satisfied.
+confirmatory-260209-0,-1,4,0,True,1,4,8.276195565212227,`gtol` termination condition is satisfied.
+confirmatory-260209-0,-1,4,1,True,1,5,8.276195565211934,`gtol` termination condition is satisfied.
+confirmatory-260209-0,-1,5,0,True,1,4,8.424978997484736,`gtol` termination condition is satisfied.
+confirmatory-260209-0,-1,5,1,True,1,5,8.42497899748484,`gtol` termination condition is satisfied.
+confirmatory-260209-0,-1,6,0,True,1,4,8.350225111910605,`gtol` termination condition is satisfied.
+confirmatory-260209-0,-1,6,1,True,1,5,8.350225111911021,`gtol` termination condition is satisfied.
+confirmatory-260209-0,1,0,0,True,1,4,6.104128331869512,`gtol` termination condition is satisfied.
+confirmatory-260209-0,1,0,1,True,2,5,6.104128331869628,`ftol` termination condition is satisfied.
+confirmatory-260209-0,1,1,0,True,1,4,8.014578324232454,`gtol` termination condition is satisfied.
+confirmatory-260209-0,1,1,1,True,2,5,8.014578324232568,`ftol` termination condition is satisfied.
+confirmatory-260209-0,1,2,0,True,1,4,9.25549966920931,`gtol` termination condition is satisfied.
+confirmatory-260209-0,1,2,1,True,2,5,9.255499669209264,`ftol` termination condition is satisfied.
+confirmatory-260209-0,1,3,0,True,1,4,8.611282256156437,`gtol` termination condition is satisfied.
+confirmatory-260209-0,1,3,1,True,2,5,8.61128225615629,`ftol` termination condition is satisfied.
+confirmatory-260209-0,1,4,0,True,1,4,8.306986610042749,`gtol` termination condition is satisfied.
+confirmatory-260209-0,1,4,1,True,2,5,8.306986610042577,`ftol` termination condition is satisfied.
+confirmatory-260209-0,1,5,0,True,1,4,8.457649052480168,`gtol` termination condition is satisfied.
+confirmatory-260209-0,1,5,1,True,2,5,8.457649052480008,`ftol` termination condition is satisfied.
+confirmatory-260209-0,1,6,0,True,1,4,8.381946417274515,`gtol` termination condition is satisfied.
+confirmatory-260209-0,1,6,1,True,2,5,8.381946417274706,`ftol` termination condition is satisfied.
+confirmatory-260209-16,-1,0,0,True,2,45,34.77162658728117,`ftol` termination condition is satisfied.
+confirmatory-260209-16,-1,0,1,True,2,43,34.77162658743889,`ftol` termination condition is satisfied.
+confirmatory-260209-16,-1,1,0,True,2,45,34.06939118579895,`ftol` termination condition is satisfied.
+confirmatory-260209-16,-1,1,1,True,2,38,34.06939118579579,`ftol` termination condition is satisfied.
+confirmatory-260209-16,-1,2,0,True,2,54,33.724108132158,`ftol` termination condition is satisfied.
+confirmatory-260209-16,-1,2,1,True,2,56,33.724108132159515,`ftol` termination condition is satisfied.
+confirmatory-260209-16,-1,3,0,True,2,39,33.555079556672176,`ftol` termination condition is satisfied.
+confirmatory-260209-16,-1,3,1,True,2,36,33.55507955667389,`ftol` termination condition is satisfied.
+confirmatory-260209-16,-1,4,0,True,2,55,33.47181118420338,`ftol` termination condition is satisfied.
+confirmatory-260209-16,-1,4,1,True,2,36,33.47181118412746,`ftol` termination condition is satisfied.
+confirmatory-260209-16,-1,5,0,True,2,55,33.51333020840646,`ftol` termination condition is satisfied.
+confirmatory-260209-16,-1,5,1,True,2,37,33.513330208362014,`ftol` termination condition is satisfied.
+confirmatory-260209-16,-1,6,0,True,2,56,33.53417697419111,`ftol` termination condition is satisfied.
+confirmatory-260209-16,-1,6,1,True,2,40,33.534176974192285,`ftol` termination condition is satisfied.
+confirmatory-260209-16,1,0,0,True,2,10,35.96056204080074,`ftol` termination condition is satisfied.
+confirmatory-260209-16,1,0,1,True,2,13,35.96056203140985,`ftol` termination condition is satisfied.
+confirmatory-260209-16,1,1,0,True,2,10,33.53918688504542,`ftol` termination condition is satisfied.
+confirmatory-260209-16,1,1,1,True,2,12,33.53918689410052,`ftol` termination condition is satisfied.
+confirmatory-260209-16,1,2,0,True,2,10,34.63340683926831,`ftol` termination condition is satisfied.
+confirmatory-260209-16,1,2,1,True,2,12,34.63340685812846,`ftol` termination condition is satisfied.
+confirmatory-260209-16,1,3,0,True,2,10,34.05932899627297,`ftol` termination condition is satisfied.
+confirmatory-260209-16,1,3,1,True,2,12,34.05932900978666,`ftol` termination condition is satisfied.
+confirmatory-260209-16,1,4,0,True,2,10,33.79277657827979,`ftol` termination condition is satisfied.
+confirmatory-260209-16,1,4,1,True,2,12,33.79277658942781,`ftol` termination condition is satisfied.
+confirmatory-260209-16,1,5,0,True,2,10,33.66439335153781,`ftol` termination condition is satisfied.
+confirmatory-260209-16,1,5,1,True,2,12,33.66439336160569,`ftol` termination condition is satisfied.
+confirmatory-260209-16,1,6,0,True,2,10,33.60139697706205,`ftol` termination condition is satisfied.
+confirmatory-260209-16,1,6,1,True,2,12,33.60139698661623,`ftol` termination condition is satisfied.
+confirmatory-260209-32,-1,0,0,True,2,15,72.0189268950704,`ftol` termination condition is satisfied.
+confirmatory-260209-32,-1,0,1,True,4,24,72.01892689505245,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-32,-1,1,0,True,4,16,58.92797442255046,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-32,-1,1,1,True,4,23,58.927974422561384,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-32,-1,2,0,True,4,16,55.251909522259545,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-32,-1,2,1,True,4,22,55.251909522273905,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-32,-1,3,0,True,4,17,53.96356496515741,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-32,-1,3,1,True,3,24,53.96356496518329,`xtol` termination condition is satisfied.
+confirmatory-260209-32,-1,4,0,True,1,18,53.437585804668466,`gtol` termination condition is satisfied.
+confirmatory-260209-32,-1,4,1,True,4,24,53.43758580467064,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-32,-1,5,0,True,4,17,53.69126980077596,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-32,-1,5,1,True,4,24,53.69126980074413,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-32,-1,6,0,True,4,17,53.82505098548935,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-32,-1,6,1,True,4,24,53.825050985418244,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-32,1,0,0,True,2,9,52.953082200823076,`ftol` termination condition is satisfied.
+confirmatory-260209-32,1,0,1,True,2,25,52.95308220082356,`ftol` termination condition is satisfied.
+confirmatory-260209-32,1,1,0,True,2,11,53.55290923917419,`ftol` termination condition is satisfied.
+confirmatory-260209-32,1,1,1,True,2,27,53.55290923911436,`ftol` termination condition is satisfied.
+confirmatory-260209-32,1,2,0,True,2,11,53.83822048679918,`ftol` termination condition is satisfied.
+confirmatory-260209-32,1,2,1,True,2,31,53.83822048592426,`ftol` termination condition is satisfied.
+confirmatory-260209-32,1,3,0,True,2,11,53.69690581526476,`ftol` termination condition is satisfied.
+confirmatory-260209-32,1,3,1,True,2,28,53.696905815114405,`ftol` termination condition is satisfied.
+confirmatory-260209-32,1,4,0,True,2,11,53.76790615779282,`ftol` termination condition is satisfied.
+confirmatory-260209-32,1,4,1,True,2,29,53.76790615748683,`ftol` termination condition is satisfied.
+confirmatory-260209-32,1,5,0,True,2,11,53.803149990313536,`ftol` termination condition is satisfied.
+confirmatory-260209-32,1,5,1,True,2,31,53.80314998969266,`ftol` termination condition is satisfied.
+confirmatory-260209-32,1,6,0,True,2,11,53.78554962889207,`ftol` termination condition is satisfied.
+confirmatory-260209-32,1,6,1,True,2,29,53.78554962850839,`ftol` termination condition is satisfied.
+confirmatory-260209-48,-1,0,0,True,2,5,23.541203523843578,`ftol` termination condition is satisfied.
+confirmatory-260209-48,-1,0,1,True,2,7,23.541203523855934,`ftol` termination condition is satisfied.
+confirmatory-260209-48,-1,1,0,True,2,5,26.123169466196273,`ftol` termination condition is satisfied.
+confirmatory-260209-48,-1,1,1,True,2,7,26.123169466226443,`ftol` termination condition is satisfied.
+confirmatory-260209-48,-1,2,0,True,2,5,24.69389106499906,`ftol` termination condition is satisfied.
+confirmatory-260209-48,-1,2,1,True,2,7,24.693891065022672,`ftol` termination condition is satisfied.
+confirmatory-260209-48,-1,3,0,True,2,5,25.37351592226681,`ftol` termination condition is satisfied.
+confirmatory-260209-48,-1,3,1,True,2,7,25.37351592229537,`ftol` termination condition is satisfied.
+confirmatory-260209-48,-1,4,0,True,2,5,25.73953493938825,`ftol` termination condition is satisfied.
+confirmatory-260209-48,-1,4,1,True,2,7,25.739534939417023,`ftol` termination condition is satisfied.
+confirmatory-260209-48,-1,5,0,True,2,5,25.55433022239164,`ftol` termination condition is satisfied.
+confirmatory-260209-48,-1,5,1,True,2,7,25.55433022242031,`ftol` termination condition is satisfied.
+confirmatory-260209-48,-1,6,0,True,2,5,25.46337511511305,`ftol` termination condition is satisfied.
+confirmatory-260209-48,-1,6,1,True,2,7,25.46337511514155,`ftol` termination condition is satisfied.
+confirmatory-260209-48,1,0,0,True,2,4,23.369359772576317,`ftol` termination condition is satisfied.
+confirmatory-260209-48,1,0,1,True,4,7,23.36935977257668,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-48,1,1,0,True,2,4,25.544976718945144,`ftol` termination condition is satisfied.
+confirmatory-260209-48,1,1,1,True,2,7,25.54497671894617,`ftol` termination condition is satisfied.
+confirmatory-260209-48,1,2,0,True,2,4,24.35872499748566,`ftol` termination condition is satisfied.
+confirmatory-260209-48,1,2,1,True,4,7,24.358724997490253,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-48,1,3,0,True,2,4,24.927768773710202,`ftol` termination condition is satisfied.
+confirmatory-260209-48,1,3,1,True,3,7,24.927768773712682,`xtol` termination condition is satisfied.
+confirmatory-260209-48,1,4,0,True,2,4,25.23041834917991,`ftol` termination condition is satisfied.
+confirmatory-260209-48,1,4,1,True,4,7,25.230418349180063,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-48,1,5,0,True,2,4,25.386217200437105,`ftol` termination condition is satisfied.
+confirmatory-260209-48,1,5,1,True,3,8,25.386217200439596,`xtol` termination condition is satisfied.
+confirmatory-260209-48,1,6,0,True,2,4,25.465227909446682,`ftol` termination condition is satisfied.
+confirmatory-260209-48,1,6,1,True,2,7,25.465227909448007,`ftol` termination condition is satisfied.
+confirmatory-260209-64,-1,0,0,True,4,5,28.668515314567163,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-64,-1,0,1,True,2,8,28.668515314565415,`ftol` termination condition is satisfied.
+confirmatory-260209-64,-1,1,0,True,2,4,23.570612898852996,`ftol` termination condition is satisfied.
+confirmatory-260209-64,-1,1,1,True,4,8,23.570612898855305,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-64,-1,2,0,True,2,4,25.663582358120557,`ftol` termination condition is satisfied.
+confirmatory-260209-64,-1,2,1,True,4,8,25.663582358118415,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-64,-1,3,0,True,4,5,27.049244546453856,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-64,-1,3,1,True,2,8,27.049244546450797,`ftol` termination condition is satisfied.
+confirmatory-260209-64,-1,4,0,True,4,5,26.327567537507147,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-64,-1,4,1,True,2,8,26.327567537512756,`ftol` termination condition is satisfied.
+confirmatory-260209-64,-1,5,0,True,2,4,25.988407507572262,`ftol` termination condition is satisfied.
+confirmatory-260209-64,-1,5,1,True,4,8,25.98840750756403,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-64,-1,6,0,True,2,4,25.82420855541252,`ftol` termination condition is satisfied.
+confirmatory-260209-64,-1,6,1,True,4,8,25.824208555413684,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-64,1,0,0,True,4,5,27.81567101055449,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-64,1,0,1,True,2,8,27.815671010558866,`ftol` termination condition is satisfied.
+confirmatory-260209-64,1,1,0,True,2,4,23.46406633404355,`ftol` termination condition is satisfied.
+confirmatory-260209-64,1,1,1,True,2,8,23.46406633404086,`ftol` termination condition is satisfied.
+confirmatory-260209-64,1,2,0,True,2,4,25.30391018683046,`ftol` termination condition is satisfied.
+confirmatory-260209-64,1,2,1,True,2,8,25.303910186822076,`ftol` termination condition is satisfied.
+confirmatory-260209-64,1,3,0,True,4,5,26.478009819374943,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-64,1,3,1,True,2,8,26.478009819369248,`ftol` termination condition is satisfied.
+confirmatory-260209-64,1,4,0,True,4,5,25.87024214242472,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-64,1,4,1,True,2,8,25.870242142423916,`ftol` termination condition is satisfied.
+confirmatory-260209-64,1,5,0,True,2,4,25.581862317259116,`ftol` termination condition is satisfied.
+confirmatory-260209-64,1,5,1,True,2,8,25.581862317250792,`ftol` termination condition is satisfied.
+confirmatory-260209-64,1,6,0,True,2,4,25.7247530791923,`ftol` termination condition is satisfied.
+confirmatory-260209-64,1,6,1,True,2,8,25.724753079184335,`ftol` termination condition is satisfied.
+confirmatory-260209-80,-1,0,0,True,1,4,6.919208725580462,`gtol` termination condition is satisfied.
+confirmatory-260209-80,-1,0,1,True,1,7,6.919208725580484,`gtol` termination condition is satisfied.
+confirmatory-260209-80,-1,1,0,True,1,4,8.395731684354176,`gtol` termination condition is satisfied.
+confirmatory-260209-80,-1,1,1,True,1,7,8.395731684354189,`gtol` termination condition is satisfied.
+confirmatory-260209-80,-1,2,0,True,1,4,7.624853334616677,`gtol` termination condition is satisfied.
+confirmatory-260209-80,-1,2,1,True,1,7,7.624853334616626,`gtol` termination condition is satisfied.
+confirmatory-260209-80,-1,3,0,True,1,4,7.263914679174369,`gtol` termination condition is satisfied.
+confirmatory-260209-80,-1,3,1,True,1,7,7.263914679174403,`gtol` termination condition is satisfied.
+confirmatory-260209-80,-1,4,0,True,1,4,7.0895380492222815,`gtol` termination condition is satisfied.
+confirmatory-260209-80,-1,4,1,True,1,7,7.089538049222164,`gtol` termination condition is satisfied.
+confirmatory-260209-80,-1,5,0,True,1,4,7.0038681964496625,`gtol` termination condition is satisfied.
+confirmatory-260209-80,-1,5,1,True,1,7,7.0038681964496226,`gtol` termination condition is satisfied.
+confirmatory-260209-80,-1,6,0,True,1,4,6.961412256231104,`gtol` termination condition is satisfied.
+confirmatory-260209-80,-1,6,1,True,1,7,6.961412256231033,`gtol` termination condition is satisfied.
+confirmatory-260209-80,1,0,0,True,1,4,5.74247359597674,`gtol` termination condition is satisfied.
+confirmatory-260209-80,1,0,1,True,3,7,5.742473595976692,`xtol` termination condition is satisfied.
+confirmatory-260209-80,1,1,0,True,1,4,6.5563029972665205,`gtol` termination condition is satisfied.
+confirmatory-260209-80,1,1,1,True,2,6,6.556302997266755,`ftol` termination condition is satisfied.
+confirmatory-260209-80,1,2,0,True,1,4,6.989653964912684,`gtol` termination condition is satisfied.
+confirmatory-260209-80,1,2,1,True,2,6,6.989653964912778,`ftol` termination condition is satisfied.
+confirmatory-260209-80,1,3,0,True,1,4,6.7709462882150016,`gtol` termination condition is satisfied.
+confirmatory-260209-80,1,3,1,True,2,6,6.770946288215032,`ftol` termination condition is satisfied.
+confirmatory-260209-80,1,4,0,True,1,4,6.87980452319758,`gtol` termination condition is satisfied.
+confirmatory-260209-80,1,4,1,True,2,6,6.879804523197463,`ftol` termination condition is satisfied.
+confirmatory-260209-80,1,5,0,True,1,4,6.93460688407855,`gtol` termination condition is satisfied.
+confirmatory-260209-80,1,5,1,True,2,6,6.934606884078623,`ftol` termination condition is satisfied.
+confirmatory-260209-80,1,6,0,True,1,4,6.962100026186295,`gtol` termination condition is satisfied.
+confirmatory-260209-80,1,6,1,True,2,6,6.962100026186239,`ftol` termination condition is satisfied.
+confirmatory-260209-96,1,0,0,True,2,7,15.067992500555617,`ftol` termination condition is satisfied.
+confirmatory-260209-96,1,0,1,True,2,8,15.067992500555754,`ftol` termination condition is satisfied.
+confirmatory-260209-96,1,1,0,True,2,6,11.033062145315482,`ftol` termination condition is satisfied.
+confirmatory-260209-96,1,1,1,True,2,7,11.033062145315611,`ftol` termination condition is satisfied.
+confirmatory-260209-96,1,2,0,True,2,6,9.471455212642793,`ftol` termination condition is satisfied.
+confirmatory-260209-96,1,2,1,True,2,7,9.471455212642764,`ftol` termination condition is satisfied.
+confirmatory-260209-96,1,3,0,True,2,6,8.804899960744304,`ftol` termination condition is satisfied.
+confirmatory-260209-96,1,3,1,True,2,7,8.804899960744295,`ftol` termination condition is satisfied.
+confirmatory-260209-96,1,4,0,True,2,6,9.128845791649638,`ftol` termination condition is satisfied.
+confirmatory-260209-96,1,4,1,True,2,7,9.128845791649661,`ftol` termination condition is satisfied.
+confirmatory-260209-96,1,5,0,True,2,6,8.964559751749013,`ftol` termination condition is satisfied.
+confirmatory-260209-96,1,5,1,True,2,7,8.964559751749034,`ftol` termination condition is satisfied.
+confirmatory-260209-96,1,6,0,True,2,6,8.884154261489599,`ftol` termination condition is satisfied.
+confirmatory-260209-96,1,6,1,True,2,7,8.884154261489478,`ftol` termination condition is satisfied.
+confirmatory-260209-112,-1,0,0,True,2,9,21.884539454984793,`ftol` termination condition is satisfied.
+confirmatory-260209-112,-1,0,1,True,2,11,21.884539453878563,`ftol` termination condition is satisfied.
+confirmatory-260209-112,-1,1,0,True,2,7,17.228504687842943,`ftol` termination condition is satisfied.
+confirmatory-260209-112,-1,1,1,True,2,10,17.228504687595144,`ftol` termination condition is satisfied.
+confirmatory-260209-112,-1,2,0,True,2,8,19.17445850549252,`ftol` termination condition is satisfied.
+confirmatory-260209-112,-1,2,1,True,2,8,19.174458505087387,`ftol` termination condition is satisfied.
+confirmatory-260209-112,-1,3,0,True,2,9,20.434686984176558,`ftol` termination condition is satisfied.
+confirmatory-260209-112,-1,3,1,True,2,10,20.434686985735134,`ftol` termination condition is satisfied.
+confirmatory-260209-112,-1,4,0,True,2,9,19.780773473620332,`ftol` termination condition is satisfied.
+confirmatory-260209-112,-1,4,1,True,2,10,19.78077347369127,`ftol` termination condition is satisfied.
+confirmatory-260209-112,-1,5,0,True,2,8,19.471654913397956,`ftol` termination condition is satisfied.
+confirmatory-260209-112,-1,5,1,True,2,9,19.471654912136774,`ftol` termination condition is satisfied.
+confirmatory-260209-112,-1,6,0,True,2,8,19.62472530097446,`ftol` termination condition is satisfied.
+confirmatory-260209-112,-1,6,1,True,2,9,19.624725301078524,`ftol` termination condition is satisfied.
+confirmatory-260209-112,1,0,0,True,2,10,21.978706161991713,`ftol` termination condition is satisfied.
+confirmatory-260209-112,1,0,1,True,2,14,21.97870616219869,`ftol` termination condition is satisfied.
+confirmatory-260209-112,1,1,0,True,2,6,17.239713772533243,`ftol` termination condition is satisfied.
+confirmatory-260209-112,1,1,1,True,2,13,17.239713772200886,`ftol` termination condition is satisfied.
+confirmatory-260209-112,1,2,0,True,2,9,19.213063595614344,`ftol` termination condition is satisfied.
+confirmatory-260209-112,1,2,1,True,2,14,19.21306359543754,`ftol` termination condition is satisfied.
+confirmatory-260209-112,1,3,0,True,2,9,20.4968080438569,`ftol` termination condition is satisfied.
+confirmatory-260209-112,1,3,1,True,2,14,20.496808042413278,`ftol` termination condition is satisfied.
+confirmatory-260209-112,1,4,0,True,2,9,19.830169618462328,`ftol` termination condition is satisfied.
+confirmatory-260209-112,1,4,1,True,2,14,19.830169617898335,`ftol` termination condition is satisfied.
+confirmatory-260209-112,1,5,0,True,2,9,19.51542560308425,`ftol` termination condition is satisfied.
+confirmatory-260209-112,1,5,1,True,2,14,19.51542560274478,`ftol` termination condition is satisfied.
+confirmatory-260209-112,1,6,0,True,2,9,19.36269692762231,`ftol` termination condition is satisfied.
+confirmatory-260209-112,1,6,1,True,2,14,19.3626969273803,`ftol` termination condition is satisfied.
+confirmatory-260209-144,-1,0,0,True,2,4,224.57784035618795,`ftol` termination condition is satisfied.
+confirmatory-260209-144,-1,0,1,True,2,7,224.5778403561773,`ftol` termination condition is satisfied.
+confirmatory-260209-144,-1,1,0,True,2,4,60.50494417235782,`ftol` termination condition is satisfied.
+confirmatory-260209-144,-1,1,1,True,4,7,60.50494417235682,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-144,-1,2,0,True,4,4,19.543802664600786,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-144,-1,2,1,True,4,7,19.54380266460308,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-144,-1,3,0,True,4,4,9.313797551703978,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-144,-1,3,1,True,4,7,9.313797551704441,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-144,-1,4,0,True,4,4,13.575415172672994,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-144,-1,4,1,True,4,7,13.575415172672535,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-144,-1,5,0,True,4,4,11.231331193889392,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-144,-1,5,1,True,4,7,11.231331193889739,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-144,-1,6,0,True,3,4,10.21925481532081,`xtol` termination condition is satisfied.
+confirmatory-260209-144,-1,6,1,True,4,7,10.21925481532244,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-144,1,0,0,True,2,4,222.63640143147478,`ftol` termination condition is satisfied.
+confirmatory-260209-144,1,0,1,True,2,6,222.63640143148453,`ftol` termination condition is satisfied.
+confirmatory-260209-144,1,1,0,True,4,4,60.261208318423606,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-144,1,1,1,True,4,7,60.26120831842586,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-144,1,2,0,True,3,4,19.51330269574172,`xtol` termination condition is satisfied.
+confirmatory-260209-144,1,2,1,True,4,7,19.51330269573846,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-144,1,3,0,True,3,4,9.309984038679143,`xtol` termination condition is satisfied.
+confirmatory-260209-144,1,3,1,True,1,7,9.309984038679572,`gtol` termination condition is satisfied.
+confirmatory-260209-144,1,4,0,True,3,4,13.562545979879406,`xtol` termination condition is satisfied.
+confirmatory-260209-144,1,4,1,True,3,7,13.562545979877715,`xtol` termination condition is satisfied.
+confirmatory-260209-144,1,5,0,True,3,4,11.22388329011235,`xtol` termination condition is satisfied.
+confirmatory-260209-144,1,5,1,True,3,7,11.223883290111113,`xtol` termination condition is satisfied.
+confirmatory-260209-144,1,6,0,True,3,4,10.21382515234388,`xtol` termination condition is satisfied.
+confirmatory-260209-144,1,6,1,True,3,7,10.213825152343041,`xtol` termination condition is satisfied.
+confirmatory-260209-160,-1,0,0,True,2,4,16.171666938014663,`ftol` termination condition is satisfied.
+confirmatory-260209-160,-1,0,1,True,4,7,16.171666938013868,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-160,-1,1,0,True,2,4,9.76768656793016,`ftol` termination condition is satisfied.
+confirmatory-260209-160,-1,1,1,True,3,7,9.76768656792992,`xtol` termination condition is satisfied.
+confirmatory-260209-160,-1,2,0,True,2,4,12.403697238949977,`ftol` termination condition is satisfied.
+confirmatory-260209-160,-1,2,1,True,3,7,12.403697238949437,`xtol` termination condition is satisfied.
+confirmatory-260209-160,-1,3,0,True,2,4,10.947043797972183,`ftol` termination condition is satisfied.
+confirmatory-260209-160,-1,3,1,True,4,7,10.947043797972135,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-160,-1,4,0,True,2,4,11.640354867229133,`ftol` termination condition is satisfied.
+confirmatory-260209-160,-1,4,1,True,3,7,11.640354867229366,`xtol` termination condition is satisfied.
+confirmatory-260209-160,-1,5,0,True,2,4,11.284989763785765,`ftol` termination condition is satisfied.
+confirmatory-260209-160,-1,5,1,True,4,7,11.28498976378639,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-160,-1,6,0,True,2,4,11.460489389047757,`ftol` termination condition is satisfied.
+confirmatory-260209-160,-1,6,1,True,4,7,11.460489389047373,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-160,1,0,0,True,2,4,15.260000797818606,`ftol` termination condition is satisfied.
+confirmatory-260209-160,1,0,1,True,4,7,15.260000797812776,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-160,1,1,0,True,2,4,9.653677121484955,`ftol` termination condition is satisfied.
+confirmatory-260209-160,1,1,1,True,4,7,9.653677121484787,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-160,1,2,0,True,2,4,12.018987277608211,`ftol` termination condition is satisfied.
+confirmatory-260209-160,1,2,1,True,4,7,12.018987277607552,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-160,1,3,0,True,2,4,10.724387824664134,`ftol` termination condition is satisfied.
+confirmatory-260209-160,1,3,1,True,4,7,10.72438782466428,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-160,1,4,0,True,2,4,11.344014308221466,`ftol` termination condition is satisfied.
+confirmatory-260209-160,1,4,1,True,4,7,11.34401430822125,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-160,1,5,0,True,2,4,11.674621355801655,`ftol` termination condition is satisfied.
+confirmatory-260209-160,1,5,1,True,4,7,11.674621355800362,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-160,1,6,0,True,2,4,11.50759312394893,`ftol` termination condition is satisfied.
+confirmatory-260209-160,1,6,1,True,4,7,11.507593123947577,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-176,-1,0,0,True,2,23,26.06303684112981,`ftol` termination condition is satisfied.
+confirmatory-260209-176,-1,0,1,True,2,48,26.063036851748596,`ftol` termination condition is satisfied.
+confirmatory-260209-176,-1,1,0,True,2,26,28.03868838268268,`ftol` termination condition is satisfied.
+confirmatory-260209-176,-1,1,1,True,2,43,28.03868833055722,`ftol` termination condition is satisfied.
+confirmatory-260209-176,-1,2,0,True,2,28,26.977655161582817,`ftol` termination condition is satisfied.
+confirmatory-260209-176,-1,2,1,True,2,44,26.977655161322044,`ftol` termination condition is satisfied.
+confirmatory-260209-176,-1,3,0,True,2,26,26.502489004238942,`ftol` termination condition is satisfied.
+confirmatory-260209-176,-1,3,1,True,2,50,26.5024890172115,`ftol` termination condition is satisfied.
+confirmatory-260209-176,-1,4,0,True,2,27,26.278360676502903,`ftol` termination condition is satisfied.
+confirmatory-260209-176,-1,4,1,True,2,48,26.278360662486428,`ftol` termination condition is satisfied.
+confirmatory-260209-176,-1,5,0,True,2,28,26.389316204551363,`ftol` termination condition is satisfied.
+confirmatory-260209-176,-1,5,1,True,2,49,26.38931622075123,`ftol` termination condition is satisfied.
+confirmatory-260209-176,-1,6,0,True,2,27,26.445624482230894,`ftol` termination condition is satisfied.
+confirmatory-260209-176,-1,6,1,True,2,46,26.445624468297144,`ftol` termination condition is satisfied.
+confirmatory-260209-176,1,0,0,True,2,72,26.355106468281342,`ftol` termination condition is satisfied.
+confirmatory-260209-176,1,0,1,True,2,48,26.35510647732547,`ftol` termination condition is satisfied.
+confirmatory-260209-176,1,1,0,True,1,69,27.12243973886751,`gtol` termination condition is satisfied.
+confirmatory-260209-176,1,1,1,True,2,42,27.122439738872142,`ftol` termination condition is satisfied.
+confirmatory-260209-176,1,2,0,True,1,63,26.69953336050997,`gtol` termination condition is satisfied.
+confirmatory-260209-176,1,2,1,True,4,43,26.699533360509765,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-176,1,3,0,True,2,66,26.516863323150513,`ftol` termination condition is satisfied.
+confirmatory-260209-176,1,3,1,True,1,46,26.516863323145987,`gtol` termination condition is satisfied.
+confirmatory-260209-176,1,4,0,True,1,71,26.433391179207163,`gtol` termination condition is satisfied.
+confirmatory-260209-176,1,4,1,True,4,47,26.43339117920598,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-176,1,5,0,True,2,73,26.393709690437763,`ftol` termination condition is satisfied.
+confirmatory-260209-176,1,5,1,True,2,49,26.393709690534507,`ftol` termination condition is satisfied.
+confirmatory-260209-176,1,6,0,True,2,77,26.374378688594533,`ftol` termination condition is satisfied.
+confirmatory-260209-176,1,6,1,True,2,52,26.374378666723487,`ftol` termination condition is satisfied.
+confirmatory-260209-192,-1,0,0,True,4,5,18.512287526801522,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-192,-1,0,1,True,2,7,18.512287526814568,`ftol` termination condition is satisfied.
+confirmatory-260209-192,-1,1,0,True,2,5,21.228837762923664,`ftol` termination condition is satisfied.
+confirmatory-260209-192,-1,1,1,True,2,7,21.228837762916047,`ftol` termination condition is satisfied.
+confirmatory-260209-192,-1,2,0,True,4,5,19.723569966694114,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-192,-1,2,1,True,2,7,19.723569966704673,`ftol` termination condition is satisfied.
+confirmatory-260209-192,-1,3,0,True,4,5,20.43885698288597,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-192,-1,3,1,True,2,7,20.43885698288817,`ftol` termination condition is satisfied.
+confirmatory-260209-192,-1,4,0,True,4,5,20.071952350099274,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-192,-1,4,1,True,2,7,20.0719523501017,`ftol` termination condition is satisfied.
+confirmatory-260209-192,-1,5,0,True,4,5,20.25307998362292,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-192,-1,5,1,True,2,7,20.25307998362824,`ftol` termination condition is satisfied.
+confirmatory-260209-192,-1,6,0,True,4,5,20.345386133167494,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-192,-1,6,1,True,2,7,20.34538613317217,`ftol` termination condition is satisfied.
+confirmatory-260209-192,1,0,0,True,2,4,18.33866646631481,`ftol` termination condition is satisfied.
+confirmatory-260209-192,1,0,1,True,2,7,18.338666466313008,`ftol` termination condition is satisfied.
+confirmatory-260209-192,1,1,0,True,2,4,20.642202739919203,`ftol` termination condition is satisfied.
+confirmatory-260209-192,1,1,1,True,2,7,20.642202739918005,`ftol` termination condition is satisfied.
+confirmatory-260209-192,1,2,0,True,2,4,19.384293475153417,`ftol` termination condition is satisfied.
+confirmatory-260209-192,1,2,1,True,2,7,19.384293475144386,`ftol` termination condition is satisfied.
+confirmatory-260209-192,1,3,0,True,2,4,19.987145726701502,`ftol` termination condition is satisfied.
+confirmatory-260209-192,1,3,1,True,2,7,19.98714572670294,`ftol` termination condition is satisfied.
+confirmatory-260209-192,1,4,0,True,2,4,20.30820202033381,`ftol` termination condition is satisfied.
+confirmatory-260209-192,1,4,1,True,2,7,20.308202020328938,`ftol` termination condition is satisfied.
+confirmatory-260209-192,1,5,0,True,2,4,20.146049179733357,`ftol` termination condition is satisfied.
+confirmatory-260209-192,1,5,1,True,2,7,20.146049179735012,`ftol` termination condition is satisfied.
+confirmatory-260209-192,1,6,0,True,2,4,20.226720258657952,`ftol` termination condition is satisfied.
+confirmatory-260209-192,1,6,1,True,2,7,20.226720258660468,`ftol` termination condition is satisfied.
+confirmatory-260209-208,-1,0,0,True,2,12,74.36147714335182,`ftol` termination condition is satisfied.
+confirmatory-260209-208,-1,0,1,True,2,14,74.36147714373818,`ftol` termination condition is satisfied.
+confirmatory-260209-208,-1,1,0,True,2,10,75.50829714255931,`ftol` termination condition is satisfied.
+confirmatory-260209-208,-1,1,1,True,2,12,75.50829714257075,`ftol` termination condition is satisfied.
+confirmatory-260209-208,-1,2,0,True,2,10,76.38307776245452,`ftol` termination condition is satisfied.
+confirmatory-260209-208,-1,2,1,True,2,12,76.38307776245175,`ftol` termination condition is satisfied.
+confirmatory-260209-208,-1,3,0,True,2,11,76.89334819012451,`ftol` termination condition is satisfied.
+confirmatory-260209-208,-1,3,1,True,2,12,76.89334825486249,`ftol` termination condition is satisfied.
+confirmatory-260209-208,-1,4,0,True,2,10,77.16674618805649,`ftol` termination condition is satisfied.
+confirmatory-260209-208,-1,4,1,True,2,12,77.16674618804868,`ftol` termination condition is satisfied.
+confirmatory-260209-208,-1,5,0,True,2,10,77.30817805923887,`ftol` termination condition is satisfied.
+confirmatory-260209-208,-1,5,1,True,2,12,77.30817805923817,`ftol` termination condition is satisfied.
+confirmatory-260209-208,-1,6,0,True,2,10,77.38007273962067,`ftol` termination condition is satisfied.
+confirmatory-260209-208,-1,6,1,True,2,12,77.38007273962069,`ftol` termination condition is satisfied.
+confirmatory-260209-208,1,0,0,True,2,8,80.72349969765234,`ftol` termination condition is satisfied.
+confirmatory-260209-208,1,0,1,True,2,9,80.72349969776592,`ftol` termination condition is satisfied.
+confirmatory-260209-208,1,1,0,True,2,7,78.5250262003,`ftol` termination condition is satisfied.
+confirmatory-260209-208,1,1,1,True,2,9,78.52502620023999,`ftol` termination condition is satisfied.
+confirmatory-260209-208,1,2,0,True,2,7,77.5801340834917,`ftol` termination condition is satisfied.
+confirmatory-260209-208,1,2,1,True,2,8,77.58013408360235,`ftol` termination condition is satisfied.
+confirmatory-260209-208,1,3,0,True,2,7,77.14601677782099,`ftol` termination condition is satisfied.
+confirmatory-260209-208,1,3,1,True,2,8,77.14601677783358,`ftol` termination condition is satisfied.
+confirmatory-260209-208,1,4,0,True,2,7,77.35988916352503,`ftol` termination condition is satisfied.
+confirmatory-260209-208,1,4,1,True,2,8,77.35988916357097,`ftol` termination condition is satisfied.
+confirmatory-260209-208,1,5,0,True,2,7,77.46921446881936,`ftol` termination condition is satisfied.
+confirmatory-260209-208,1,5,1,True,2,8,77.46921446889465,`ftol` termination condition is satisfied.
+confirmatory-260209-208,1,6,0,True,2,7,77.41435260088086,`ftol` termination condition is satisfied.
+confirmatory-260209-208,1,6,1,True,2,8,77.41435260093745,`ftol` termination condition is satisfied.
+confirmatory-260209-224,-1,0,0,True,2,8,34.049324212227305,`ftol` termination condition is satisfied.
+confirmatory-260209-224,-1,0,1,True,2,11,34.049324212228996,`ftol` termination condition is satisfied.
+confirmatory-260209-224,-1,1,0,True,2,8,32.75853847418781,`ftol` termination condition is satisfied.
+confirmatory-260209-224,-1,1,1,True,2,12,32.75853847418986,`ftol` termination condition is satisfied.
+confirmatory-260209-224,-1,2,0,True,2,8,32.129081445964,`ftol` termination condition is satisfied.
+confirmatory-260209-224,-1,2,1,True,2,11,32.129081446051686,`ftol` termination condition is satisfied.
+confirmatory-260209-224,-1,3,0,True,2,8,32.441992047495745,`ftol` termination condition is satisfied.
+confirmatory-260209-224,-1,3,1,True,2,11,32.44199204758151,`ftol` termination condition is satisfied.
+confirmatory-260209-224,-1,4,0,True,2,8,32.2850404922929,`ftol` termination condition is satisfied.
+confirmatory-260209-224,-1,4,1,True,2,11,32.285040492380176,`ftol` termination condition is satisfied.
+confirmatory-260209-224,-1,5,0,True,2,8,32.20693146009802,`ftol` termination condition is satisfied.
+confirmatory-260209-224,-1,5,1,True,2,11,32.20693146018657,`ftol` termination condition is satisfied.
+confirmatory-260209-224,-1,6,0,True,2,8,32.245954289911175,`ftol` termination condition is satisfied.
+confirmatory-260209-224,-1,6,1,True,2,11,32.245954289997606,`ftol` termination condition is satisfied.
+confirmatory-260209-224,1,0,0,True,2,8,32.95932942588459,`ftol` termination condition is satisfied.
+confirmatory-260209-224,1,0,1,True,2,10,32.95932942586629,`ftol` termination condition is satisfied.
+confirmatory-260209-224,1,1,0,True,2,8,31.333846243390425,`ftol` termination condition is satisfied.
+confirmatory-260209-224,1,1,1,True,2,10,31.33384624347483,`ftol` termination condition is satisfied.
+confirmatory-260209-224,1,2,0,True,2,8,32.08765309458241,`ftol` termination condition is satisfied.
+confirmatory-260209-224,1,2,1,True,2,10,32.087653094599645,`ftol` termination condition is satisfied.
+confirmatory-260209-224,1,3,0,True,2,8,32.508131278146784,`ftol` termination condition is satisfied.
+confirmatory-260209-224,1,3,1,True,2,10,32.50813127814115,`ftol` termination condition is satisfied.
+confirmatory-260209-224,1,4,0,True,2,8,32.29413157315107,`ftol` termination condition is satisfied.
+confirmatory-260209-224,1,4,1,True,2,10,32.29413157315494,`ftol` termination condition is satisfied.
+confirmatory-260209-224,1,5,0,True,2,8,32.18996201048563,`ftol` termination condition is satisfied.
+confirmatory-260209-224,1,5,1,True,2,10,32.18996201049691,`ftol` termination condition is satisfied.
+confirmatory-260209-224,1,6,0,True,2,8,32.24181298647883,`ftol` termination condition is satisfied.
+confirmatory-260209-224,1,6,1,True,2,10,32.24181298648593,`ftol` termination condition is satisfied.
+confirmatory-260209-240,-1,0,0,True,3,5,54.0702908402236,`xtol` termination condition is satisfied.
+confirmatory-260209-240,-1,0,1,True,3,10,54.070290840225276,`xtol` termination condition is satisfied.
+confirmatory-260209-240,-1,1,0,True,2,4,15.41547887229265,`ftol` termination condition is satisfied.
+confirmatory-260209-240,-1,1,1,True,4,7,15.415478872289953,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-240,-1,2,0,True,1,4,5.529760196978268,`gtol` termination condition is satisfied.
+confirmatory-260209-240,-1,2,1,True,1,7,5.529760196978001,`gtol` termination condition is satisfied.
+confirmatory-260209-240,-1,3,0,True,2,4,9.666149476722635,`ftol` termination condition is satisfied.
+confirmatory-260209-240,-1,3,1,True,4,7,9.666149476716518,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-240,-1,4,0,True,2,4,7.394846623586026,`ftol` termination condition is satisfied.
+confirmatory-260209-240,-1,4,1,True,1,7,7.394846623585564,`gtol` termination condition is satisfied.
+confirmatory-260209-240,-1,5,0,True,1,4,6.411339387258017,`gtol` termination condition is satisfied.
+confirmatory-260209-240,-1,5,1,True,1,7,6.41133938725517,`gtol` termination condition is satisfied.
+confirmatory-260209-240,-1,6,0,True,1,4,5.9577853757047174,`gtol` termination condition is satisfied.
+confirmatory-260209-240,-1,6,1,True,1,7,5.957785375707481,`gtol` termination condition is satisfied.
+confirmatory-260209-240,1,0,0,True,1,5,58.230364028318704,`gtol` termination condition is satisfied.
+confirmatory-260209-240,1,0,1,True,3,7,58.230364028322555,`xtol` termination condition is satisfied.
+confirmatory-260209-240,1,1,0,True,2,4,15.935548491479022,`ftol` termination condition is satisfied.
+confirmatory-260209-240,1,1,1,True,3,7,15.935548491482324,`xtol` termination condition is satisfied.
+confirmatory-260209-240,1,2,0,True,1,4,5.594770787376908,`gtol` termination condition is satisfied.
+confirmatory-260209-240,1,2,1,True,4,7,5.594770787376617,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-240,1,3,0,True,2,4,9.885557563094762,`ftol` termination condition is satisfied.
+confirmatory-260209-240,1,3,1,True,1,7,9.885557563095093,`gtol` termination condition is satisfied.
+confirmatory-260209-240,1,4,0,True,2,4,7.521819740822705,`ftol` termination condition is satisfied.
+confirmatory-260209-240,1,4,1,True,1,7,7.521819740824146,`gtol` termination condition is satisfied.
+confirmatory-260209-240,1,5,0,True,4,4,6.503903055909273,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260209-240,1,5,1,True,1,7,6.503903055911841,`gtol` termination condition is satisfied.
+confirmatory-260209-240,1,6,0,True,1,4,6.035763068895778,`gtol` termination condition is satisfied.
+confirmatory-260209-240,1,6,1,True,1,7,6.035763068895949,`gtol` termination condition is satisfied.
+confirmatory-260210-0,-1,0,0,True,2,7,95.83999610212494,`ftol` termination condition is satisfied.
+confirmatory-260210-0,-1,0,1,True,2,13,95.839996102119,`ftol` termination condition is satisfied.
+confirmatory-260210-0,-1,1,0,True,2,9,98.04886036376186,`ftol` termination condition is satisfied.
+confirmatory-260210-0,-1,1,1,True,2,14,98.04886036376024,`ftol` termination condition is satisfied.
+confirmatory-260210-0,-1,2,0,True,2,9,99.63505737739116,`ftol` termination condition is satisfied.
+confirmatory-260210-0,-1,2,1,True,2,14,99.63505737734049,`ftol` termination condition is satisfied.
+confirmatory-260210-0,-1,3,0,True,2,9,98.79770747924044,`ftol` termination condition is satisfied.
+confirmatory-260210-0,-1,3,1,True,2,14,98.79770747922976,`ftol` termination condition is satisfied.
+confirmatory-260210-0,-1,4,0,True,2,9,98.41254442481353,`ftol` termination condition is satisfied.
+confirmatory-260210-0,-1,4,1,True,2,14,98.41254442481527,`ftol` termination condition is satisfied.
+confirmatory-260210-0,-1,5,0,True,2,9,98.22805720661471,`ftol` termination condition is satisfied.
+confirmatory-260210-0,-1,5,1,True,2,14,98.2280572066153,`ftol` termination condition is satisfied.
+confirmatory-260210-0,-1,6,0,True,2,9,98.13780240248404,`ftol` termination condition is satisfied.
+confirmatory-260210-0,-1,6,1,True,2,14,98.13780240248306,`ftol` termination condition is satisfied.
+confirmatory-260210-0,1,0,0,True,2,10,101.64257665614119,`ftol` termination condition is satisfied.
+confirmatory-260210-0,1,0,1,True,2,9,101.64257665685454,`ftol` termination condition is satisfied.
+confirmatory-260210-0,1,1,0,True,2,9,99.75222758072843,`ftol` termination condition is satisfied.
+confirmatory-260210-0,1,1,1,True,2,8,99.75222758066796,`ftol` termination condition is satisfied.
+confirmatory-260210-0,1,2,0,True,2,9,98.87367123262294,`ftol` termination condition is satisfied.
+confirmatory-260210-0,1,2,1,True,2,8,98.87367123264575,`ftol` termination condition is satisfied.
+confirmatory-260210-0,1,3,0,True,2,8,98.45353325802215,`ftol` termination condition is satisfied.
+confirmatory-260210-0,1,3,1,True,2,8,98.45353325833653,`ftol` termination condition is satisfied.
+confirmatory-260210-0,1,4,0,True,2,8,98.24859625758033,`ftol` termination condition is satisfied.
+confirmatory-260210-0,1,4,1,True,2,8,98.24859625833538,`ftol` termination condition is satisfied.
+confirmatory-260210-0,1,5,0,True,2,8,98.14745663416704,`ftol` termination condition is satisfied.
+confirmatory-260210-0,1,5,1,True,2,8,98.14745663495454,`ftol` termination condition is satisfied.
+confirmatory-260210-0,1,6,0,True,2,8,98.1979143066173,`ftol` termination condition is satisfied.
+confirmatory-260210-0,1,6,1,True,2,8,98.1979143074033,`ftol` termination condition is satisfied.
+confirmatory-260210-16,-1,0,0,True,1,4,82.59825636874912,`gtol` termination condition is satisfied.
+confirmatory-260210-16,-1,0,1,True,1,5,82.59825636874724,`gtol` termination condition is satisfied.
+confirmatory-260210-16,-1,1,0,True,3,4,71.57213024307069,`xtol` termination condition is satisfied.
+confirmatory-260210-16,-1,1,1,True,3,5,71.57213024307576,`xtol` termination condition is satisfied.
+confirmatory-260210-16,-1,2,0,True,1,4,76.16756459215122,`gtol` termination condition is satisfied.
+confirmatory-260210-16,-1,2,1,True,1,5,76.16756459215264,`gtol` termination condition is satisfied.
+confirmatory-260210-16,-1,3,0,True,3,4,73.64029212327813,`xtol` termination condition is satisfied.
+confirmatory-260210-16,-1,3,1,True,1,5,73.64029212329515,`gtol` termination condition is satisfied.
+confirmatory-260210-16,-1,4,0,True,3,4,72.5488065786107,`xtol` termination condition is satisfied.
+confirmatory-260210-16,-1,4,1,True,3,5,72.54880657860885,`xtol` termination condition is satisfied.
+confirmatory-260210-16,-1,5,0,True,3,4,72.04611545845182,`xtol` termination condition is satisfied.
+confirmatory-260210-16,-1,5,1,True,3,5,72.04611545844111,`xtol` termination condition is satisfied.
+confirmatory-260210-16,-1,6,0,True,1,4,71.80553439821212,`gtol` termination condition is satisfied.
+confirmatory-260210-16,-1,6,1,True,1,5,71.80553439821955,`gtol` termination condition is satisfied.
+confirmatory-260210-16,1,0,0,True,1,4,82.59919765717481,`gtol` termination condition is satisfied.
+confirmatory-260210-16,1,0,1,True,1,5,82.59919765716104,`gtol` termination condition is satisfied.
+confirmatory-260210-16,1,1,0,True,3,4,71.57225345926051,`xtol` termination condition is satisfied.
+confirmatory-260210-16,1,1,1,True,3,5,71.57225345926717,`xtol` termination condition is satisfied.
+confirmatory-260210-16,1,2,0,True,3,4,76.16797490648491,`xtol` termination condition is satisfied.
+confirmatory-260210-16,1,2,1,True,3,5,76.16797490648001,`xtol` termination condition is satisfied.
+confirmatory-260210-16,1,3,0,True,1,4,73.6405319329609,`gtol` termination condition is satisfied.
+confirmatory-260210-16,1,3,1,True,1,5,73.64053193294217,`gtol` termination condition is satisfied.
+confirmatory-260210-16,1,4,0,True,1,4,72.5489818832651,`gtol` termination condition is satisfied.
+confirmatory-260210-16,1,4,1,True,1,5,72.5489818832596,`gtol` termination condition is satisfied.
+confirmatory-260210-16,1,5,0,True,1,4,72.04626323794275,`gtol` termination condition is satisfied.
+confirmatory-260210-16,1,5,1,True,1,5,72.04626323794575,`gtol` termination condition is satisfied.
+confirmatory-260210-16,1,6,0,True,1,4,71.80566953501653,`gtol` termination condition is satisfied.
+confirmatory-260210-16,1,6,1,True,1,5,71.80566953501824,`gtol` termination condition is satisfied.
+confirmatory-260210-32,-1,0,0,True,2,6,220.57322550834084,`ftol` termination condition is satisfied.
+confirmatory-260210-32,-1,0,1,True,2,11,220.5732255122601,`ftol` termination condition is satisfied.
+confirmatory-260210-32,-1,1,0,True,2,5,207.72899179553474,`ftol` termination condition is satisfied.
+confirmatory-260210-32,-1,1,1,True,2,11,207.72899179529017,`ftol` termination condition is satisfied.
+confirmatory-260210-32,-1,2,0,True,2,5,204.33721547011618,`ftol` termination condition is satisfied.
+confirmatory-260210-32,-1,2,1,True,2,11,204.33721547012274,`ftol` termination condition is satisfied.
+confirmatory-260210-32,-1,3,0,True,2,5,205.76395001352168,`ftol` termination condition is satisfied.
+confirmatory-260210-32,-1,3,1,True,2,11,205.76395001351958,`ftol` termination condition is satisfied.
+confirmatory-260210-32,-1,4,0,True,2,5,206.68039301369822,`ftol` termination condition is satisfied.
+confirmatory-260210-32,-1,4,1,True,2,11,206.68039301364485,`ftol` termination condition is satisfied.
+confirmatory-260210-32,-1,5,0,True,2,5,207.18832620027263,`ftol` termination condition is satisfied.
+confirmatory-260210-32,-1,5,1,True,2,11,207.18832620015837,`ftol` termination condition is satisfied.
+confirmatory-260210-32,-1,6,0,True,2,5,206.9302488130054,`ftol` termination condition is satisfied.
+confirmatory-260210-32,-1,6,1,True,2,11,206.9302488129125,`ftol` termination condition is satisfied.
+confirmatory-260210-32,1,0,0,True,2,6,223.51403930138824,`ftol` termination condition is satisfied.
+confirmatory-260210-32,1,0,1,True,2,10,223.51403930183278,`ftol` termination condition is satisfied.
+confirmatory-260210-32,1,1,0,True,2,5,208.09816980262352,`ftol` termination condition is satisfied.
+confirmatory-260210-32,1,1,1,True,2,10,208.09816980293724,`ftol` termination condition is satisfied.
+confirmatory-260210-32,1,2,0,True,2,5,204.38341099375816,`ftol` termination condition is satisfied.
+confirmatory-260210-32,1,2,1,True,2,10,204.38341099487545,`ftol` termination condition is satisfied.
+confirmatory-260210-32,1,3,0,True,2,5,205.91979230931636,`ftol` termination condition is satisfied.
+confirmatory-260210-32,1,3,1,True,2,10,205.91979231084872,`ftol` termination condition is satisfied.
+confirmatory-260210-32,1,4,0,True,2,5,206.9277946361405,`ftol` termination condition is satisfied.
+confirmatory-260210-32,1,4,1,True,2,10,206.9277946373597,`ftol` termination condition is satisfied.
+confirmatory-260210-32,1,5,0,True,2,5,207.4925711400843,`ftol` termination condition is satisfied.
+confirmatory-260210-32,1,5,1,True,2,10,207.49257114091805,`ftol` termination condition is satisfied.
+confirmatory-260210-32,1,6,0,True,2,5,207.205094309495,`ftol` termination condition is satisfied.
+confirmatory-260210-32,1,6,1,True,2,10,207.20509431054955,`ftol` termination condition is satisfied.
+confirmatory-260210-48,1,0,0,True,4,19,53.61686654504122,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-48,1,0,1,True,4,12,53.616866545071574,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-48,1,1,0,True,2,19,59.47874158503329,`ftol` termination condition is satisfied.
+confirmatory-260210-48,1,1,1,True,2,13,59.478741585035145,`ftol` termination condition is satisfied.
+confirmatory-260210-48,1,2,0,True,2,19,56.04391059939562,`ftol` termination condition is satisfied.
+confirmatory-260210-48,1,2,1,True,4,13,56.04391059939412,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-48,1,3,0,True,2,19,54.71361812391936,`ftol` termination condition is satisfied.
+confirmatory-260210-48,1,3,1,True,1,14,54.713618123919126,`gtol` termination condition is satisfied.
+confirmatory-260210-48,1,4,0,True,4,19,54.13742144488154,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-48,1,4,1,True,1,13,54.137421444881376,`gtol` termination condition is satisfied.
+confirmatory-260210-48,1,5,0,True,4,19,53.870370424104586,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-48,1,5,1,True,4,12,53.87037042410569,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-48,1,6,0,True,4,19,54.00217945361747,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-48,1,6,1,True,4,12,54.0021794536179,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-64,-1,0,0,True,2,4,752.0750356770366,`ftol` termination condition is satisfied.
+confirmatory-260210-64,-1,0,1,True,4,6,752.0750356770436,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-64,-1,1,0,True,4,4,321.6450467687942,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-64,-1,1,1,True,4,6,321.64504676879517,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-64,-1,2,0,True,4,4,210.8363780386067,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-64,-1,2,1,True,4,6,210.8363780386067,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-64,-1,3,0,True,3,4,182.72594179606793,`xtol` termination condition is satisfied.
+confirmatory-260210-64,-1,3,1,True,4,6,182.72594179606833,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-64,-1,4,0,True,3,4,175.64678780704406,`xtol` termination condition is satisfied.
+confirmatory-260210-64,-1,4,1,True,4,6,175.64678780705555,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-64,-1,5,0,True,3,4,178.6004386480875,`xtol` termination condition is satisfied.
+confirmatory-260210-64,-1,5,1,True,4,6,178.60043864809725,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-64,-1,6,0,True,3,4,176.97678616041352,`xtol` termination condition is satisfied.
+confirmatory-260210-64,-1,6,1,True,4,6,176.97678616042182,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-64,1,0,0,True,4,5,813.0092099715016,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-64,1,0,1,True,4,6,813.0092099715016,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-64,1,1,0,True,2,4,329.2608207813652,`ftol` termination condition is satisfied.
+confirmatory-260210-64,1,1,1,True,3,6,329.2608207813423,`xtol` termination condition is satisfied.
+confirmatory-260210-64,1,2,0,True,1,4,211.78831928942787,`gtol` termination condition is satisfied.
+confirmatory-260210-64,1,2,1,True,4,6,211.78831928943157,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-64,1,3,0,True,4,4,182.84493387297425,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-64,1,3,1,True,4,6,182.84493387297425,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-64,1,4,0,True,4,4,175.6616619856705,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-64,1,4,1,True,3,6,175.66166198567564,`xtol` termination condition is satisfied.
+confirmatory-260210-64,1,5,0,True,4,4,178.65063854496236,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-64,1,5,1,True,3,6,178.65063854496236,`xtol` termination condition is satisfied.
+confirmatory-260210-64,1,6,0,True,3,4,177.00583711462474,`xtol` termination condition is satisfied.
+confirmatory-260210-64,1,6,1,True,4,6,177.00583711463187,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-80,-1,0,0,True,2,12,96.47518106899342,`ftol` termination condition is satisfied.
+confirmatory-260210-80,-1,0,1,True,2,9,96.47518106898139,`ftol` termination condition is satisfied.
+confirmatory-260210-80,-1,1,0,True,2,10,95.06839698851574,`ftol` termination condition is satisfied.
+confirmatory-260210-80,-1,1,1,True,2,9,95.0683969884434,`ftol` termination condition is satisfied.
+confirmatory-260210-80,-1,2,0,True,2,10,94.40708907778424,`ftol` termination condition is satisfied.
+confirmatory-260210-80,-1,2,1,True,2,8,94.40708907844459,`ftol` termination condition is satisfied.
+confirmatory-260210-80,-1,3,0,True,2,10,94.73369398622299,`ftol` termination condition is satisfied.
+confirmatory-260210-80,-1,3,1,True,2,8,94.73369398758337,`ftol` termination condition is satisfied.
+confirmatory-260210-80,-1,4,0,True,2,10,94.90007655605334,`ftol` termination condition is satisfied.
+confirmatory-260210-80,-1,4,1,True,2,9,94.90007655598566,`ftol` termination condition is satisfied.
+confirmatory-260210-80,-1,5,0,True,2,10,94.81663771851477,`ftol` termination condition is satisfied.
+confirmatory-260210-80,-1,5,1,True,2,8,94.8166377201023,`ftol` termination condition is satisfied.
+confirmatory-260210-80,-1,6,0,True,2,10,94.7751032908664,`ftol` termination condition is satisfied.
+confirmatory-260210-80,-1,6,1,True,2,8,94.77510329233709,`ftol` termination condition is satisfied.
+confirmatory-260210-80,1,0,0,True,2,8,92.02754016178189,`ftol` termination condition is satisfied.
+confirmatory-260210-80,1,0,1,True,2,12,92.02754016191324,`ftol` termination condition is satisfied.
+confirmatory-260210-80,1,1,0,True,2,10,93.53776174988795,`ftol` termination condition is satisfied.
+confirmatory-260210-80,1,1,1,True,2,15,93.53776174878602,`ftol` termination condition is satisfied.
+confirmatory-260210-80,1,2,0,True,1,12,94.5985652403295,`gtol` termination condition is satisfied.
+confirmatory-260210-80,1,2,1,True,1,16,94.59856524032888,`gtol` termination condition is satisfied.
+confirmatory-260210-80,1,3,0,True,1,11,95.23685459873334,`gtol` termination condition is satisfied.
+confirmatory-260210-80,1,3,1,True,4,15,95.2368545987335,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-80,1,4,0,True,4,11,94.9083413623006,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-80,1,4,1,True,2,15,94.90834136233136,`ftol` termination condition is satisfied.
+confirmatory-260210-80,1,5,0,True,2,11,94.75111245709553,`ftol` termination condition is satisfied.
+confirmatory-260210-80,1,5,1,True,1,16,94.75111245709074,`gtol` termination condition is satisfied.
+confirmatory-260210-80,1,6,0,True,2,11,94.82914153629974,`ftol` termination condition is satisfied.
+confirmatory-260210-80,1,6,1,True,1,16,94.82914153629827,`gtol` termination condition is satisfied.
+confirmatory-260210-112,-1,0,0,True,2,5,252.76584132707302,`ftol` termination condition is satisfied.
+confirmatory-260210-112,-1,0,1,True,2,8,252.7658413270866,`ftol` termination condition is satisfied.
+confirmatory-260210-112,-1,1,0,True,2,4,231.59239014514154,`ftol` termination condition is satisfied.
+confirmatory-260210-112,-1,1,1,True,2,8,231.59239014513992,`ftol` termination condition is satisfied.
+confirmatory-260210-112,-1,2,0,True,2,4,226.48156862423969,`ftol` termination condition is satisfied.
+confirmatory-260210-112,-1,2,1,True,2,8,226.4815686242256,`ftol` termination condition is satisfied.
+confirmatory-260210-112,-1,3,0,True,2,4,228.59731610051497,`ftol` termination condition is satisfied.
+confirmatory-260210-112,-1,3,1,True,2,8,228.59731610052313,`ftol` termination condition is satisfied.
+confirmatory-260210-112,-1,4,0,True,2,4,229.98371786420836,`ftol` termination condition is satisfied.
+confirmatory-260210-112,-1,4,1,True,2,8,229.98371786421282,`ftol` termination condition is satisfied.
+confirmatory-260210-112,-1,5,0,True,2,4,229.26288662395615,`ftol` termination condition is satisfied.
+confirmatory-260210-112,-1,5,1,True,2,8,229.2628866239551,`ftol` termination condition is satisfied.
+confirmatory-260210-112,-1,6,0,True,2,4,228.92321286437655,`ftol` termination condition is satisfied.
+confirmatory-260210-112,-1,6,1,True,2,8,228.92321286437877,`ftol` termination condition is satisfied.
+confirmatory-260210-112,1,0,0,True,2,4,249.64753164176443,`ftol` termination condition is satisfied.
+confirmatory-260210-112,1,0,1,True,2,8,249.64753164175247,`ftol` termination condition is satisfied.
+confirmatory-260210-112,1,1,0,True,2,4,231.20305740051953,`ftol` termination condition is satisfied.
+confirmatory-260210-112,1,1,1,True,2,8,231.2030574005127,`ftol` termination condition is satisfied.
+confirmatory-260210-112,1,2,0,True,4,4,226.43291639769862,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-112,1,2,1,True,2,8,226.43291639770197,`ftol` termination condition is satisfied.
+confirmatory-260210-112,1,3,0,True,2,4,228.43309448492477,`ftol` termination condition is satisfied.
+confirmatory-260210-112,1,3,1,True,2,8,228.43309448491138,`ftol` termination condition is satisfied.
+confirmatory-260210-112,1,4,0,True,2,4,229.72291925101803,`ftol` termination condition is satisfied.
+confirmatory-260210-112,1,4,1,True,2,8,229.72291925102826,`ftol` termination condition is satisfied.
+confirmatory-260210-112,1,5,0,True,2,4,229.05408528322138,`ftol` termination condition is satisfied.
+confirmatory-260210-112,1,5,1,True,2,8,229.0540852832317,`ftol` termination condition is satisfied.
+confirmatory-260210-112,1,6,0,True,2,4,228.73759285895477,`ftol` termination condition is satisfied.
+confirmatory-260210-112,1,6,1,True,2,8,228.737592858973,`ftol` termination condition is satisfied.
+confirmatory-260210-128,-1,0,0,True,2,5,179.7559399148455,`ftol` termination condition is satisfied.
+confirmatory-260210-128,-1,0,1,True,2,10,179.75593991497385,`ftol` termination condition is satisfied.
+confirmatory-260210-128,-1,1,0,True,2,5,182.079896631981,`ftol` termination condition is satisfied.
+confirmatory-260210-128,-1,1,1,True,2,10,182.0798966322621,`ftol` termination condition is satisfied.
+confirmatory-260210-128,-1,2,0,True,2,5,180.79807486985575,`ftol` termination condition is satisfied.
+confirmatory-260210-128,-1,2,1,True,2,10,180.79807487008017,`ftol` termination condition is satisfied.
+confirmatory-260210-128,-1,3,0,True,2,5,181.40884918871635,`ftol` termination condition is satisfied.
+confirmatory-260210-128,-1,3,1,True,2,10,181.40884918897942,`ftol` termination condition is satisfied.
+confirmatory-260210-128,-1,4,0,True,2,5,181.73681707915716,`ftol` termination condition is satisfied.
+confirmatory-260210-128,-1,4,1,True,2,10,181.73681707943567,`ftol` termination condition is satisfied.
+confirmatory-260210-128,-1,5,0,True,2,5,181.90646520344737,`ftol` termination condition is satisfied.
+confirmatory-260210-128,-1,5,1,True,2,10,181.90646520373062,`ftol` termination condition is satisfied.
+confirmatory-260210-128,-1,6,0,True,2,5,181.8211685643056,`ftol` termination condition is satisfied.
+confirmatory-260210-128,-1,6,1,True,2,10,181.8211685645847,`ftol` termination condition is satisfied.
+confirmatory-260210-128,1,0,0,True,2,5,179.686967981285,`ftol` termination condition is satisfied.
+confirmatory-260210-128,1,0,1,True,2,10,179.68696798128428,`ftol` termination condition is satisfied.
+confirmatory-260210-128,1,1,0,True,2,5,181.84707305950002,`ftol` termination condition is satisfied.
+confirmatory-260210-128,1,1,1,True,2,10,181.84707305950025,`ftol` termination condition is satisfied.
+confirmatory-260210-128,1,2,0,True,2,5,180.66335283527843,`ftol` termination condition is satisfied.
+confirmatory-260210-128,1,2,1,True,2,10,180.6633528352781,`ftol` termination condition is satisfied.
+confirmatory-260210-128,1,3,0,True,2,5,181.2295253731289,`ftol` termination condition is satisfied.
+confirmatory-260210-128,1,3,1,True,2,10,181.22952537312779,`ftol` termination condition is satisfied.
+confirmatory-260210-128,1,4,0,True,2,5,181.53190628480576,`ftol` termination condition is satisfied.
+confirmatory-260210-128,1,4,1,True,2,10,181.53190628480468,`ftol` termination condition is satisfied.
+confirmatory-260210-128,1,5,0,True,2,5,181.68789507788193,`ftol` termination condition is satisfied.
+confirmatory-260210-128,1,5,1,True,2,10,181.6878950778858,`ftol` termination condition is satisfied.
+confirmatory-260210-128,1,6,0,True,2,5,181.7670858760991,`ftol` termination condition is satisfied.
+confirmatory-260210-128,1,6,1,True,2,10,181.76708587609676,`ftol` termination condition is satisfied.
+confirmatory-260210-176,-1,0,0,True,1,4,334.872612765192,`gtol` termination condition is satisfied.
+confirmatory-260210-176,-1,0,1,True,1,7,334.872612765192,`gtol` termination condition is satisfied.
+confirmatory-260210-176,-1,1,0,True,1,4,247.11892953656516,`gtol` termination condition is satisfied.
+confirmatory-260210-176,-1,1,1,True,1,7,247.11892953656363,`gtol` termination condition is satisfied.
+confirmatory-260210-176,-1,2,0,True,3,4,225.04884485209521,`xtol` termination condition is satisfied.
+confirmatory-260210-176,-1,2,1,True,3,7,225.04884485209413,`xtol` termination condition is satisfied.
+confirmatory-260210-176,-1,3,0,True,2,3,219.51545744567719,`ftol` termination condition is satisfied.
+confirmatory-260210-176,-1,3,1,True,1,7,219.51545744567508,`gtol` termination condition is satisfied.
+confirmatory-260210-176,-1,4,0,True,1,4,221.8222461251724,`gtol` termination condition is satisfied.
+confirmatory-260210-176,-1,4,1,True,1,7,221.822246125172,`gtol` termination condition is satisfied.
+confirmatory-260210-176,-1,5,0,True,2,3,220.55376970306983,`ftol` termination condition is satisfied.
+confirmatory-260210-176,-1,5,1,True,3,7,220.55376970306395,`xtol` termination condition is satisfied.
+confirmatory-260210-176,-1,6,0,True,3,4,221.15925057317304,`xtol` termination condition is satisfied.
+confirmatory-260210-176,-1,6,1,True,3,7,221.15925057317216,`xtol` termination condition is satisfied.
+confirmatory-260210-176,1,0,0,True,1,4,337.10473032011873,`gtol` termination condition is satisfied.
+confirmatory-260210-176,1,0,1,True,3,7,337.1047303201175,`xtol` termination condition is satisfied.
+confirmatory-260210-176,1,1,0,True,1,4,247.398042267773,`gtol` termination condition is satisfied.
+confirmatory-260210-176,1,1,1,True,1,7,247.39804226777025,`gtol` termination condition is satisfied.
+confirmatory-260210-176,1,2,0,True,1,4,225.0837350722593,`gtol` termination condition is satisfied.
+confirmatory-260210-176,1,2,1,True,3,7,225.08373507225738,`xtol` termination condition is satisfied.
+confirmatory-260210-176,1,3,0,True,2,3,219.51981779068728,`ftol` termination condition is satisfied.
+confirmatory-260210-176,1,3,1,True,3,7,219.51981779068825,`xtol` termination condition is satisfied.
+confirmatory-260210-176,1,4,0,True,3,4,221.83696473000882,`xtol` termination condition is satisfied.
+confirmatory-260210-176,1,4,1,True,3,7,221.83696473001123,`xtol` termination condition is satisfied.
+confirmatory-260210-176,1,5,0,True,2,3,220.56228693316552,`ftol` termination condition is satisfied.
+confirmatory-260210-176,1,5,1,True,1,7,220.56228693316126,`gtol` termination condition is satisfied.
+confirmatory-260210-176,1,6,0,True,1,4,221.17058737548695,`gtol` termination condition is satisfied.
+confirmatory-260210-176,1,6,1,True,1,7,221.17058737548695,`gtol` termination condition is satisfied.
+confirmatory-260210-192,-1,0,0,True,2,7,80.7803575945967,`ftol` termination condition is satisfied.
+confirmatory-260210-192,-1,0,1,True,2,13,80.7803575915622,`ftol` termination condition is satisfied.
+confirmatory-260210-192,-1,1,0,True,2,7,84.68481900373268,`ftol` termination condition is satisfied.
+confirmatory-260210-192,-1,1,1,True,2,14,84.68481899634388,`ftol` termination condition is satisfied.
+confirmatory-260210-192,-1,2,0,True,2,7,82.56259652092137,`ftol` termination condition is satisfied.
+confirmatory-260210-192,-1,2,1,True,2,13,82.56259651248861,`ftol` termination condition is satisfied.
+confirmatory-260210-192,-1,3,0,True,2,7,81.62727040664574,`ftol` termination condition is satisfied.
+confirmatory-260210-192,-1,3,1,True,2,13,81.62727039983899,`ftol` termination condition is satisfied.
+confirmatory-260210-192,-1,4,0,True,2,7,81.19256853456567,`ftol` termination condition is satisfied.
+confirmatory-260210-192,-1,4,1,True,2,13,81.19256852973687,`ftol` termination condition is satisfied.
+confirmatory-260210-192,-1,5,0,True,2,7,81.4071315163282,`ftol` termination condition is satisfied.
+confirmatory-260210-192,-1,5,1,True,2,13,81.40713151052836,`ftol` termination condition is satisfied.
+confirmatory-260210-192,-1,6,0,True,2,7,81.29915006130098,`ftol` termination condition is satisfied.
+confirmatory-260210-192,-1,6,1,True,2,13,81.29915005597775,`ftol` termination condition is satisfied.
+confirmatory-260210-192,1,0,0,True,2,7,81.01583216354342,`ftol` termination condition is satisfied.
+confirmatory-260210-192,1,0,1,True,2,13,81.01583216136981,`ftol` termination condition is satisfied.
+confirmatory-260210-192,1,1,0,True,2,8,85.51195526626601,`ftol` termination condition is satisfied.
+confirmatory-260210-192,1,1,1,True,2,13,85.51195524547947,`ftol` termination condition is satisfied.
+confirmatory-260210-192,1,2,0,True,2,8,83.0307718410075,`ftol` termination condition is satisfied.
+confirmatory-260210-192,1,2,1,True,2,13,83.03077184393973,`ftol` termination condition is satisfied.
+confirmatory-260210-192,1,3,0,True,2,7,81.96536407534458,`ftol` termination condition is satisfied.
+confirmatory-260210-192,1,3,1,True,2,13,81.96536405123703,`ftol` termination condition is satisfied.
+confirmatory-260210-192,1,4,0,True,2,7,81.4761587236818,`ftol` termination condition is satisfied.
+confirmatory-260210-192,1,4,1,True,2,13,81.47615871505604,`ftol` termination condition is satisfied.
+confirmatory-260210-192,1,5,0,True,2,7,81.24239138377253,`ftol` termination condition is satisfied.
+confirmatory-260210-192,1,5,1,True,2,13,81.2423913791591,`ftol` termination condition is satisfied.
+confirmatory-260210-192,1,6,0,True,2,7,81.35837330817522,`ftol` termination condition is satisfied.
+confirmatory-260210-192,1,6,1,True,2,13,81.35837330177291,`ftol` termination condition is satisfied.
+confirmatory-260210-208,-1,0,0,True,2,6,242.99192634416698,`ftol` termination condition is satisfied.
+confirmatory-260210-208,-1,0,1,True,2,8,242.99192637724101,`ftol` termination condition is satisfied.
+confirmatory-260210-208,-1,1,0,True,2,6,243.6381577675567,`ftol` termination condition is satisfied.
+confirmatory-260210-208,-1,1,1,True,2,9,243.63815777116528,`ftol` termination condition is satisfied.
+confirmatory-260210-208,-1,2,0,True,2,6,243.95972965141036,`ftol` termination condition is satisfied.
+confirmatory-260210-208,-1,2,1,True,2,9,243.95972963818232,`ftol` termination condition is satisfied.
+confirmatory-260210-208,-1,3,0,True,2,6,243.79916555153062,`ftol` termination condition is satisfied.
+confirmatory-260210-208,-1,3,1,True,2,9,243.7991655495595,`ftol` termination condition is satisfied.
+confirmatory-260210-208,-1,4,0,True,2,6,243.71871089696575,`ftol` termination condition is satisfied.
+confirmatory-260210-208,-1,4,1,True,2,9,243.7187108984827,`ftol` termination condition is satisfied.
+confirmatory-260210-208,-1,5,0,True,2,6,243.678445829333,`ftol` termination condition is satisfied.
+confirmatory-260210-208,-1,5,1,True,2,9,243.67844583208392,`ftol` termination condition is satisfied.
+confirmatory-260210-208,-1,6,0,True,2,6,243.69858134052302,`ftol` termination condition is satisfied.
+confirmatory-260210-208,-1,6,1,True,2,9,243.69858134270766,`ftol` termination condition is satisfied.
+confirmatory-260210-208,1,0,0,True,2,6,242.92934098125838,`ftol` termination condition is satisfied.
+confirmatory-260210-208,1,0,1,True,2,8,242.9293409968497,`ftol` termination condition is satisfied.
+confirmatory-260210-208,1,1,0,True,2,6,244.44818604878392,`ftol` termination condition is satisfied.
+confirmatory-260210-208,1,1,1,True,2,9,244.44818604793142,`ftol` termination condition is satisfied.
+confirmatory-260210-208,1,2,0,True,2,5,243.62754140013357,`ftol` termination condition is satisfied.
+confirmatory-260210-208,1,2,1,True,2,7,243.6275414007483,`ftol` termination condition is satisfied.
+confirmatory-260210-208,1,3,0,True,2,6,244.01932454387796,`ftol` termination condition is satisfied.
+confirmatory-260210-208,1,3,1,True,1,10,244.01932454249584,`gtol` termination condition is satisfied.
+confirmatory-260210-208,1,4,0,True,2,6,243.81884146321,`ftol` termination condition is satisfied.
+confirmatory-260210-208,1,4,1,True,2,10,243.81884146223564,`ftol` termination condition is satisfied.
+confirmatory-260210-208,1,5,0,True,2,7,243.7220655299956,`ftol` termination condition is satisfied.
+confirmatory-260210-208,1,5,1,True,2,10,243.72206553143366,`ftol` termination condition is satisfied.
+confirmatory-260210-208,1,6,0,True,2,7,243.67454156268312,`ftol` termination condition is satisfied.
+confirmatory-260210-208,1,6,1,True,2,10,243.67454131684542,`ftol` termination condition is satisfied.
+confirmatory-260210-240,-1,0,0,True,2,5,116.95529134876935,`ftol` termination condition is satisfied.
+confirmatory-260210-240,-1,0,1,True,2,8,116.9552913487559,`ftol` termination condition is satisfied.
+confirmatory-260210-240,-1,1,0,True,2,5,95.62833182977751,`ftol` termination condition is satisfied.
+confirmatory-260210-240,-1,1,1,True,2,8,95.6283318297553,`ftol` termination condition is satisfied.
+confirmatory-260210-240,-1,2,0,True,2,4,90.43838965112445,`ftol` termination condition is satisfied.
+confirmatory-260210-240,-1,2,1,True,4,8,90.4383896510859,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-240,-1,3,0,True,2,4,92.58992774248783,`ftol` termination condition is satisfied.
+confirmatory-260210-240,-1,3,1,True,4,8,92.58992774245897,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-240,-1,4,0,True,2,4,91.40424941063266,`ftol` termination condition is satisfied.
+confirmatory-260210-240,-1,4,1,True,3,8,91.40424941055969,`xtol` termination condition is satisfied.
+confirmatory-260210-240,-1,5,0,True,2,4,91.96949273709465,`ftol` termination condition is satisfied.
+confirmatory-260210-240,-1,5,1,True,3,8,91.96949273706359,`xtol` termination condition is satisfied.
+confirmatory-260210-240,-1,6,0,True,2,4,92.27279645601315,`ftol` termination condition is satisfied.
+confirmatory-260210-240,-1,6,1,True,4,8,92.27279645602545,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260210-240,1,0,0,True,2,5,114.39032534511277,`ftol` termination condition is satisfied.
+confirmatory-260210-240,1,0,1,True,2,8,114.39032534513191,`ftol` termination condition is satisfied.
+confirmatory-260210-240,1,1,0,True,2,4,95.30747653050187,`ftol` termination condition is satisfied.
+confirmatory-260210-240,1,1,1,True,2,8,95.30747653046933,`ftol` termination condition is satisfied.
+confirmatory-260210-240,1,2,0,True,2,4,90.39827521191427,`ftol` termination condition is satisfied.
+confirmatory-260210-240,1,2,1,True,2,8,90.39827521191701,`ftol` termination condition is satisfied.
+confirmatory-260210-240,1,3,0,True,2,4,92.45455231676307,`ftol` termination condition is satisfied.
+confirmatory-260210-240,1,3,1,True,2,8,92.45455231680165,`ftol` termination condition is satisfied.
+confirmatory-260210-240,1,4,0,True,2,4,93.78236156819179,`ftol` termination condition is satisfied.
+confirmatory-260210-240,1,4,1,True,2,8,93.78236156820954,`ftol` termination condition is satisfied.
+confirmatory-260210-240,1,5,0,True,2,4,93.09367789386252,`ftol` termination condition is satisfied.
+confirmatory-260210-240,1,5,1,True,2,8,93.09367789383639,`ftol` termination condition is satisfied.
+confirmatory-260210-240,1,6,0,True,2,4,92.76790584878974,`ftol` termination condition is satisfied.
+confirmatory-260210-240,1,6,1,True,2,8,92.76790584878547,`ftol` termination condition is satisfied.
+confirmatory-260211-0,-1,0,0,True,2,4,198.19185510088394,`ftol` termination condition is satisfied.
+confirmatory-260211-0,-1,0,1,True,1,7,198.19185510088982,`gtol` termination condition is satisfied.
+confirmatory-260211-0,-1,1,0,True,2,4,196.58423155472704,`ftol` termination condition is satisfied.
+confirmatory-260211-0,-1,1,1,True,1,7,196.58423155471644,`gtol` termination condition is satisfied.
+confirmatory-260211-0,-1,2,0,True,2,4,197.35278436457563,`ftol` termination condition is satisfied.
+confirmatory-260211-0,-1,2,1,True,1,7,197.35278436457503,`gtol` termination condition is satisfied.
+confirmatory-260211-0,-1,3,0,True,2,4,196.95964392706273,`ftol` termination condition is satisfied.
+confirmatory-260211-0,-1,3,1,True,4,8,196.959643927055,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-0,-1,4,0,True,2,4,196.76971584564745,`ftol` termination condition is satisfied.
+confirmatory-260211-0,-1,4,1,True,1,7,196.76971584565283,`gtol` termination condition is satisfied.
+confirmatory-260211-0,-1,5,0,True,2,4,196.67641750797463,`ftol` termination condition is satisfied.
+confirmatory-260211-0,-1,5,1,True,1,7,196.67641750796395,`gtol` termination condition is satisfied.
+confirmatory-260211-0,-1,6,0,True,2,4,196.72292771776569,`ftol` termination condition is satisfied.
+confirmatory-260211-0,-1,6,1,True,1,7,196.72292771776236,`gtol` termination condition is satisfied.
+confirmatory-260211-0,1,0,0,True,1,4,198.00247346199043,`gtol` termination condition is satisfied.
+confirmatory-260211-0,1,0,1,True,2,6,198.0024734619867,`ftol` termination condition is satisfied.
+confirmatory-260211-0,1,1,0,True,1,4,196.47634540997092,`gtol` termination condition is satisfied.
+confirmatory-260211-0,1,1,1,True,2,6,196.47634540997848,`ftol` termination condition is satisfied.
+confirmatory-260211-0,1,2,0,True,1,4,197.2080580433816,`gtol` termination condition is satisfied.
+confirmatory-260211-0,1,2,1,True,2,6,197.20805804338798,`ftol` termination condition is satisfied.
+confirmatory-260211-0,1,3,0,True,1,4,196.8342619270965,`gtol` termination condition is satisfied.
+confirmatory-260211-0,1,3,1,True,2,6,196.8342619271047,`ftol` termination condition is satisfied.
+confirmatory-260211-0,1,4,0,True,1,4,196.65330635036793,`gtol` termination condition is satisfied.
+confirmatory-260211-0,1,4,1,True,2,6,196.65330635036923,`ftol` termination condition is satisfied.
+confirmatory-260211-0,1,5,0,True,1,4,196.74328633823052,`gtol` termination condition is satisfied.
+confirmatory-260211-0,1,5,1,True,2,6,196.74328633823467,`ftol` termination condition is satisfied.
+confirmatory-260211-0,1,6,0,True,1,4,196.6981717019774,`gtol` termination condition is satisfied.
+confirmatory-260211-0,1,6,1,True,2,6,196.69817170197302,`ftol` termination condition is satisfied.
+confirmatory-260211-16,-1,0,0,True,1,19,89.93266370473387,`gtol` termination condition is satisfied.
+confirmatory-260211-16,-1,0,1,True,4,23,89.93266370475983,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-16,-1,1,0,True,4,19,88.05781552723836,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-16,-1,1,1,True,4,23,88.05781552722019,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-16,-1,2,0,True,4,19,88.89639230341834,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-16,-1,2,1,True,4,25,88.89639230343128,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-16,-1,3,0,True,4,19,89.388475392789,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-16,-1,3,1,True,4,23,89.38847539279871,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-16,-1,4,0,True,1,19,89.13609257812088,`gtol` termination condition is satisfied.
+confirmatory-260211-16,-1,4,1,True,4,22,89.13609257803273,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-16,-1,5,0,True,1,19,89.2606774549808,`gtol` termination condition is satisfied.
+confirmatory-260211-16,-1,5,1,True,4,23,89.26067745498756,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-16,-1,6,0,True,1,19,89.19798605250865,`gtol` termination condition is satisfied.
+confirmatory-260211-16,-1,6,1,True,4,23,89.19798605244351,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-16,1,0,0,True,4,13,92.03545878877009,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-16,1,0,1,True,2,15,92.0354587887821,`ftol` termination condition is satisfied.
+confirmatory-260211-16,1,1,0,True,2,13,90.30366524246189,`ftol` termination condition is satisfied.
+confirmatory-260211-16,1,1,1,True,2,13,90.30366524251667,`ftol` termination condition is satisfied.
+confirmatory-260211-16,1,2,0,True,2,13,89.49614072946909,`ftol` termination condition is satisfied.
+confirmatory-260211-16,1,2,1,True,2,16,89.49614072945829,`ftol` termination condition is satisfied.
+confirmatory-260211-16,1,3,0,True,2,13,89.10946647448839,`ftol` termination condition is satisfied.
+confirmatory-260211-16,1,3,1,True,2,18,89.10946647450129,`ftol` termination condition is satisfied.
+confirmatory-260211-16,1,4,0,True,2,13,89.30129822619048,`ftol` termination condition is satisfied.
+confirmatory-260211-16,1,4,1,True,2,17,89.30129822620944,`ftol` termination condition is satisfied.
+confirmatory-260211-16,1,5,0,True,2,13,89.20499966026605,`ftol` termination condition is satisfied.
+confirmatory-260211-16,1,5,1,True,2,15,89.20499966024893,`ftol` termination condition is satisfied.
+confirmatory-260211-16,1,6,0,True,2,13,89.15713659158253,`ftol` termination condition is satisfied.
+confirmatory-260211-16,1,6,1,True,2,16,89.15713659162216,`ftol` termination condition is satisfied.
+confirmatory-260211-48,-1,0,0,True,2,4,188.25548079905087,`ftol` termination condition is satisfied.
+confirmatory-260211-48,-1,0,1,True,2,6,188.25548079910368,`ftol` termination condition is satisfied.
+confirmatory-260211-48,-1,1,0,True,2,5,192.48723560303208,`ftol` termination condition is satisfied.
+confirmatory-260211-48,-1,1,1,True,2,6,192.48723560327176,`ftol` termination condition is satisfied.
+confirmatory-260211-48,-1,2,0,True,2,4,190.18511712415946,`ftol` termination condition is satisfied.
+confirmatory-260211-48,-1,2,1,True,2,6,190.18511712400564,`ftol` termination condition is satisfied.
+confirmatory-260211-48,-1,3,0,True,2,4,189.17252119697645,`ftol` termination condition is satisfied.
+confirmatory-260211-48,-1,3,1,True,2,6,189.17252119694624,`ftol` termination condition is satisfied.
+confirmatory-260211-48,-1,4,0,True,2,4,188.70190198329297,`ftol` termination condition is satisfied.
+confirmatory-260211-48,-1,4,1,True,2,6,188.70190198331625,`ftol` termination condition is satisfied.
+confirmatory-260211-48,-1,5,0,True,2,4,188.47564716631973,`ftol` termination condition is satisfied.
+confirmatory-260211-48,-1,5,1,True,2,6,188.47564716636418,`ftol` termination condition is satisfied.
+confirmatory-260211-48,-1,6,0,True,2,4,188.58801595915986,`ftol` termination condition is satisfied.
+confirmatory-260211-48,-1,6,1,True,2,6,188.58801595919905,`ftol` termination condition is satisfied.
+confirmatory-260211-48,1,0,0,True,2,4,188.74345722787743,`ftol` termination condition is satisfied.
+confirmatory-260211-48,1,0,1,True,2,6,188.74345722786765,`ftol` termination condition is satisfied.
+confirmatory-260211-48,1,1,0,True,2,4,185.65433631654335,`ftol` termination condition is satisfied.
+confirmatory-260211-48,1,1,1,True,2,6,185.65433631652468,`ftol` termination condition is satisfied.
+confirmatory-260211-48,1,2,0,True,2,4,186.9239660645469,`ftol` termination condition is satisfied.
+confirmatory-260211-48,1,2,1,True,2,6,186.92396606452613,`ftol` termination condition is satisfied.
+confirmatory-260211-48,1,3,0,True,2,4,187.7634192692326,`ftol` termination condition is satisfied.
+confirmatory-260211-48,1,3,1,True,2,6,187.76341926923502,`ftol` termination condition is satisfied.
+confirmatory-260211-48,1,4,0,True,2,4,188.23566803288452,`ftol` termination condition is satisfied.
+confirmatory-260211-48,1,4,1,True,2,6,188.23566803288927,`ftol` termination condition is satisfied.
+confirmatory-260211-48,1,5,0,True,2,4,188.48509530326848,`ftol` termination condition is satisfied.
+confirmatory-260211-48,1,5,1,True,2,6,188.4850953032659,`ftol` termination condition is satisfied.
+confirmatory-260211-48,1,6,0,True,2,4,188.61315632888713,`ftol` termination condition is satisfied.
+confirmatory-260211-48,1,6,1,True,2,6,188.6131563288962,`ftol` termination condition is satisfied.
+confirmatory-260211-80,-1,0,0,True,2,10,201.61914768203343,`ftol` termination condition is satisfied.
+confirmatory-260211-80,-1,0,1,True,2,11,201.6191476749234,`ftol` termination condition is satisfied.
+confirmatory-260211-80,-1,1,0,True,2,8,200.31621887290453,`ftol` termination condition is satisfied.
+confirmatory-260211-80,-1,1,1,True,2,9,200.31621889420384,`ftol` termination condition is satisfied.
+confirmatory-260211-80,-1,2,0,True,2,8,199.68669784340244,`ftol` termination condition is satisfied.
+confirmatory-260211-80,-1,2,1,True,2,9,199.68669784536286,`ftol` termination condition is satisfied.
+confirmatory-260211-80,-1,3,0,True,2,8,199.99908436542503,`ftol` termination condition is satisfied.
+confirmatory-260211-80,-1,3,1,True,2,9,199.99908437084386,`ftol` termination condition is satisfied.
+confirmatory-260211-80,-1,4,0,True,2,8,199.8422521554406,`ftol` termination condition is satisfied.
+confirmatory-260211-80,-1,4,1,True,2,9,199.84225215849054,`ftol` termination condition is satisfied.
+confirmatory-260211-80,-1,5,0,True,2,8,199.9205143436481,`ftol` termination condition is satisfied.
+confirmatory-260211-80,-1,5,1,True,2,9,199.9205143476564,`ftol` termination condition is satisfied.
+confirmatory-260211-80,-1,6,0,True,2,8,199.95976159052864,`ftol` termination condition is satisfied.
+confirmatory-260211-80,-1,6,1,True,2,9,199.95976159517372,`ftol` termination condition is satisfied.
+confirmatory-260211-80,1,0,0,True,2,6,200.03833391135223,`ftol` termination condition is satisfied.
+confirmatory-260211-80,1,0,1,True,2,7,200.03833391129857,`ftol` termination condition is satisfied.
+confirmatory-260211-80,1,1,0,True,2,6,198.76309774429126,`ftol` termination condition is satisfied.
+confirmatory-260211-80,1,1,1,True,2,7,198.76309774450058,`ftol` termination condition is satisfied.
+confirmatory-260211-80,1,2,0,True,2,6,199.35967764668297,`ftol` termination condition is satisfied.
+confirmatory-260211-80,1,2,1,True,2,7,199.35967764693748,`ftol` termination condition is satisfied.
+confirmatory-260211-80,1,3,0,True,2,6,199.68832452032103,`ftol` termination condition is satisfied.
+confirmatory-260211-80,1,3,1,True,2,7,199.68832452049662,`ftol` termination condition is satisfied.
+confirmatory-260211-80,1,4,0,True,2,6,199.86060415227374,`ftol` termination condition is satisfied.
+confirmatory-260211-80,1,4,1,True,2,7,199.86060415235946,`ftol` termination condition is satisfied.
+confirmatory-260211-80,1,5,0,True,2,6,199.94878079057,`ftol` termination condition is satisfied.
+confirmatory-260211-80,1,5,1,True,2,7,199.94878079059185,`ftol` termination condition is satisfied.
+confirmatory-260211-80,1,6,0,True,2,6,199.9933844103512,`ftol` termination condition is satisfied.
+confirmatory-260211-80,1,6,1,True,2,7,199.99338441033677,`ftol` termination condition is satisfied.
+confirmatory-260211-96,-1,0,0,True,2,7,254.43215431548703,`ftol` termination condition is satisfied.
+confirmatory-260211-96,-1,0,1,True,2,10,254.43215431545158,`ftol` termination condition is satisfied.
+confirmatory-260211-96,-1,1,0,True,2,7,255.9365922273394,`ftol` termination condition is satisfied.
+confirmatory-260211-96,-1,1,1,True,2,10,255.9365922265393,`ftol` termination condition is satisfied.
+confirmatory-260211-96,-1,2,0,True,2,7,255.1482885057408,`ftol` termination condition is satisfied.
+confirmatory-260211-96,-1,2,1,True,2,10,255.14828850555674,`ftol` termination condition is satisfied.
+confirmatory-260211-96,-1,3,0,True,2,7,254.78134559269097,`ftol` termination condition is satisfied.
+confirmatory-260211-96,-1,3,1,True,2,10,254.78134559260647,`ftol` termination condition is satisfied.
+confirmatory-260211-96,-1,4,0,True,2,7,254.60454909709495,`ftol` termination condition is satisfied.
+confirmatory-260211-96,-1,4,1,True,2,10,254.60454909704046,`ftol` termination condition is satisfied.
+confirmatory-260211-96,-1,5,0,True,2,7,254.5178037493812,`ftol` termination condition is satisfied.
+confirmatory-260211-96,-1,5,1,True,2,10,254.51780374933549,`ftol` termination condition is satisfied.
+confirmatory-260211-96,-1,6,0,True,2,7,254.4748423250637,`ftol` termination condition is satisfied.
+confirmatory-260211-96,-1,6,1,True,2,10,254.47484232502472,`ftol` termination condition is satisfied.
+confirmatory-260211-96,1,0,0,True,2,5,253.3499903015727,`ftol` termination condition is satisfied.
+confirmatory-260211-96,1,0,1,True,2,8,253.34999030157277,`ftol` termination condition is satisfied.
+confirmatory-260211-96,1,1,0,True,2,5,254.21996640058026,`ftol` termination condition is satisfied.
+confirmatory-260211-96,1,1,1,True,2,7,254.2199664006756,`ftol` termination condition is satisfied.
+confirmatory-260211-96,1,2,0,True,2,5,254.68928744331274,`ftol` termination condition is satisfied.
+confirmatory-260211-96,1,2,1,True,2,7,254.68928744331163,`ftol` termination condition is satisfied.
+confirmatory-260211-96,1,3,0,True,2,5,254.45189795679676,`ftol` termination condition is satisfied.
+confirmatory-260211-96,1,3,1,True,2,7,254.4518979568294,`ftol` termination condition is satisfied.
+confirmatory-260211-96,1,4,0,True,2,5,254.5699201390739,`ftol` termination condition is satisfied.
+confirmatory-260211-96,1,4,1,True,2,7,254.56992013908572,`ftol` termination condition is satisfied.
+confirmatory-260211-96,1,5,0,True,2,5,254.51073970409547,`ftol` termination condition is satisfied.
+confirmatory-260211-96,1,5,1,True,2,7,254.5107397041166,`ftol` termination condition is satisfied.
+confirmatory-260211-96,1,6,0,True,2,5,254.48127634347279,`ftol` termination condition is satisfied.
+confirmatory-260211-96,1,6,1,True,2,7,254.48127634350138,`ftol` termination condition is satisfied.
+confirmatory-260211-112,-1,0,0,True,2,5,98.92709035769265,`ftol` termination condition is satisfied.
+confirmatory-260211-112,-1,0,1,True,2,8,98.92709035772214,`ftol` termination condition is satisfied.
+confirmatory-260211-112,-1,1,0,True,2,5,64.90690192675886,`ftol` termination condition is satisfied.
+confirmatory-260211-112,-1,1,1,True,2,8,64.90690192676745,`ftol` termination condition is satisfied.
+confirmatory-260211-112,-1,2,0,True,2,4,56.44127836955012,`ftol` termination condition is satisfied.
+confirmatory-260211-112,-1,2,1,True,2,8,56.44127836955227,`ftol` termination condition is satisfied.
+confirmatory-260211-112,-1,3,0,True,4,5,59.965317794544504,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-112,-1,3,1,True,2,8,59.965317794551005,`ftol` termination condition is satisfied.
+confirmatory-260211-112,-1,4,0,True,4,5,58.02637499469546,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-112,-1,4,1,True,2,8,58.02637499469889,`ftol` termination condition is satisfied.
+confirmatory-260211-112,-1,5,0,True,2,4,57.18963066953632,`ftol` termination condition is satisfied.
+confirmatory-260211-112,-1,5,1,True,2,8,57.189630669540406,`ftol` termination condition is satisfied.
+confirmatory-260211-112,-1,6,0,True,2,4,57.59694943883729,`ftol` termination condition is satisfied.
+confirmatory-260211-112,-1,6,1,True,2,8,57.59694943882476,`ftol` termination condition is satisfied.
+confirmatory-260211-112,1,0,0,True,2,5,98.04087999919155,`ftol` termination condition is satisfied.
+confirmatory-260211-112,1,0,1,True,2,8,98.04087999921605,`ftol` termination condition is satisfied.
+confirmatory-260211-112,1,1,0,True,4,5,64.7962881872685,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-112,1,1,1,True,2,8,64.79628818726182,`ftol` termination condition is satisfied.
+confirmatory-260211-112,1,2,0,True,2,4,56.427455252706366,`ftol` termination condition is satisfied.
+confirmatory-260211-112,1,2,1,True,2,8,56.427455252696674,`ftol` termination condition is satisfied.
+confirmatory-260211-112,1,3,0,True,2,4,59.918661454727726,`ftol` termination condition is satisfied.
+confirmatory-260211-112,1,3,1,True,2,8,59.918661454726255,`ftol` termination condition is satisfied.
+confirmatory-260211-112,1,4,0,True,2,4,57.999376311811346,`ftol` termination condition is satisfied.
+confirmatory-260211-112,1,4,1,True,2,8,57.999376311808064,`ftol` termination condition is satisfied.
+confirmatory-260211-112,1,5,0,True,2,4,57.169948907399295,`ftol` termination condition is satisfied.
+confirmatory-260211-112,1,5,1,True,2,8,57.16994890740382,`ftol` termination condition is satisfied.
+confirmatory-260211-112,1,6,0,True,2,4,57.5738016387958,`ftol` termination condition is satisfied.
+confirmatory-260211-112,1,6,1,True,2,8,57.573801638804774,`ftol` termination condition is satisfied.
+confirmatory-260211-128,-1,0,0,True,2,21,117.20904286736103,`ftol` termination condition is satisfied.
+confirmatory-260211-128,-1,0,1,True,2,7,117.20904286732576,`ftol` termination condition is satisfied.
+confirmatory-260211-128,-1,1,0,True,2,22,118.11481278944656,`ftol` termination condition is satisfied.
+confirmatory-260211-128,-1,1,1,True,2,14,118.11481278945405,`ftol` termination condition is satisfied.
+confirmatory-260211-128,-1,2,0,True,2,26,118.7071229010884,`ftol` termination condition is satisfied.
+confirmatory-260211-128,-1,2,1,True,2,15,118.70712290108237,`ftol` termination condition is satisfied.
+confirmatory-260211-128,-1,3,0,True,2,25,119.04742936109022,`ftol` termination condition is satisfied.
+confirmatory-260211-128,-1,3,1,True,2,15,119.04742936208824,`ftol` termination condition is satisfied.
+confirmatory-260211-128,-1,4,0,True,2,29,119.23010335483808,`ftol` termination condition is satisfied.
+confirmatory-260211-128,-1,4,1,True,2,16,119.23010335483917,`ftol` termination condition is satisfied.
+confirmatory-260211-128,-1,5,0,True,2,25,119.13767358995008,`ftol` termination condition is satisfied.
+confirmatory-260211-128,-1,5,1,True,2,15,119.1376735923371,`ftol` termination condition is satisfied.
+confirmatory-260211-128,-1,6,0,True,2,29,119.18361139077801,`ftol` termination condition is satisfied.
+confirmatory-260211-128,-1,6,1,True,2,16,119.18361139077808,`ftol` termination condition is satisfied.
+confirmatory-260211-128,1,0,0,True,4,9,118.76205889974105,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-128,1,0,1,True,4,27,118.76205889973889,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-128,1,1,0,True,4,9,119.71249798116712,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-128,1,1,1,True,4,27,119.71249798116489,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-128,1,2,0,True,4,9,119.22678959437937,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-128,1,2,1,True,4,28,119.22678959437717,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-128,1,3,0,True,4,9,119.46710639911616,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-128,1,3,1,True,2,27,119.46710639911775,`ftol` termination condition is satisfied.
+confirmatory-260211-128,1,4,0,True,4,9,119.34630322157751,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-128,1,4,1,True,4,26,119.34630322157737,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-128,1,5,0,True,4,9,119.28638389558004,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-128,1,5,1,True,4,29,119.28638389557705,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-128,1,6,0,True,4,9,119.25654595109754,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-128,1,6,1,True,4,26,119.25654595110116,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-144,-1,0,0,True,2,5,91.62827687388273,`ftol` termination condition is satisfied.
+confirmatory-260211-144,-1,0,1,True,2,8,91.62827687387266,`ftol` termination condition is satisfied.
+confirmatory-260211-144,-1,1,0,True,2,5,90.3110466746572,`ftol` termination condition is satisfied.
+confirmatory-260211-144,-1,1,1,True,2,8,90.3110466746549,`ftol` termination condition is satisfied.
+confirmatory-260211-144,-1,2,0,True,2,5,90.93516854345346,`ftol` termination condition is satisfied.
+confirmatory-260211-144,-1,2,1,True,2,8,90.93516854344784,`ftol` termination condition is satisfied.
+confirmatory-260211-144,-1,3,0,True,2,5,91.2729873979805,`ftol` termination condition is satisfied.
+confirmatory-260211-144,-1,3,1,True,2,8,91.27298739797597,`ftol` termination condition is satisfied.
+confirmatory-260211-144,-1,4,0,True,2,5,91.44843418616985,`ftol` termination condition is satisfied.
+confirmatory-260211-144,-1,4,1,True,2,8,91.44843418615984,`ftol` termination condition is satisfied.
+confirmatory-260211-144,-1,5,0,True,2,5,91.36016307534594,`ftol` termination condition is satisfied.
+confirmatory-260211-144,-1,5,1,True,2,8,91.36016307533991,`ftol` termination condition is satisfied.
+confirmatory-260211-144,-1,6,0,True,2,5,91.31643852834222,`ftol` termination condition is satisfied.
+confirmatory-260211-144,-1,6,1,True,2,8,91.31643852833425,`ftol` termination condition is satisfied.
+confirmatory-260211-144,1,0,0,True,2,5,90.80797412956869,`ftol` termination condition is satisfied.
+confirmatory-260211-144,1,0,1,True,2,7,90.8079741295718,`ftol` termination condition is satisfied.
+confirmatory-260211-144,1,1,0,True,2,5,91.92503151078495,`ftol` termination condition is satisfied.
+confirmatory-260211-144,1,1,1,True,2,7,91.9250315107879,`ftol` termination condition is satisfied.
+confirmatory-260211-144,1,2,0,True,2,5,91.34882265882712,`ftol` termination condition is satisfied.
+confirmatory-260211-144,1,2,1,True,2,7,91.34882265882631,`ftol` termination condition is satisfied.
+confirmatory-260211-144,1,3,0,True,2,5,91.07391204865704,`ftol` termination condition is satisfied.
+confirmatory-260211-144,1,3,1,True,2,7,91.07391204865515,`ftol` termination condition is satisfied.
+confirmatory-260211-144,1,4,0,True,2,5,91.21025411642145,`ftol` termination condition is satisfied.
+confirmatory-260211-144,1,4,1,True,2,7,91.21025411642233,`ftol` termination condition is satisfied.
+confirmatory-260211-144,1,5,0,True,2,5,91.27926111657506,`ftol` termination condition is satisfied.
+confirmatory-260211-144,1,5,1,True,2,7,91.27926111657395,`ftol` termination condition is satisfied.
+confirmatory-260211-144,1,6,0,True,2,5,91.3139726993869,`ftol` termination condition is satisfied.
+confirmatory-260211-144,1,6,1,True,2,7,91.313972699392,`ftol` termination condition is satisfied.
+confirmatory-260211-160,-1,0,0,True,4,5,2675.791797565475,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-160,-1,0,1,True,2,8,2675.791797565498,`ftol` termination condition is satisfied.
+confirmatory-260211-160,-1,1,0,True,4,5,848.6346822196485,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-160,-1,1,1,True,2,8,848.6346822196583,`ftol` termination condition is satisfied.
+confirmatory-260211-160,-1,2,0,True,2,4,392.1235320595937,`ftol` termination condition is satisfied.
+confirmatory-260211-160,-1,2,1,True,2,8,392.12353205958965,`ftol` termination condition is satisfied.
+confirmatory-260211-160,-1,3,0,True,4,4,278.0316459982991,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-160,-1,3,1,True,4,8,278.03164599829626,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-160,-1,4,0,True,3,4,249.51321783670835,`xtol` termination condition is satisfied.
+confirmatory-260211-160,-1,4,1,True,4,8,249.51321783671807,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-160,-1,5,0,True,3,4,242.38418178878374,`xtol` termination condition is satisfied.
+confirmatory-260211-160,-1,5,1,True,4,8,242.38418178878536,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-160,-1,6,0,True,4,4,245.35456920277244,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-160,-1,6,1,True,4,8,245.35456920277477,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-160,1,0,0,True,1,5,2670.4676935194343,`gtol` termination condition is satisfied.
+confirmatory-260211-160,1,0,1,True,4,8,2670.467693519421,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-160,1,1,0,True,4,5,847.964849234148,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-160,1,1,1,True,4,8,847.9648492341767,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-160,1,2,0,True,2,4,392.03966984349415,`ftol` termination condition is satisfied.
+confirmatory-260211-160,1,2,1,True,4,8,392.0396698435322,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-160,1,3,0,True,4,4,278.02116007275686,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-160,1,3,1,True,4,8,278.0211600727411,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-160,1,4,0,True,1,4,249.5119075033898,`gtol` termination condition is satisfied.
+confirmatory-260211-160,1,4,1,True,4,8,249.51190750338452,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-160,1,5,0,True,4,4,242.384018262743,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-160,1,5,1,True,4,8,242.38401826275157,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-160,1,6,0,True,3,4,245.35401663380227,`xtol` termination condition is satisfied.
+confirmatory-260211-160,1,6,1,True,4,8,245.35401663381091,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-192,-1,0,0,True,2,17,198.13102841544915,`ftol` termination condition is satisfied.
+confirmatory-260211-192,-1,0,1,True,2,14,198.1310284154752,`ftol` termination condition is satisfied.
+confirmatory-260211-192,-1,1,0,True,2,15,197.45946762101914,`ftol` termination condition is satisfied.
+confirmatory-260211-192,-1,1,1,True,2,15,197.45946762083267,`ftol` termination condition is satisfied.
+confirmatory-260211-192,-1,2,0,True,2,17,197.80028966936663,`ftol` termination condition is satisfied.
+confirmatory-260211-192,-1,2,1,True,2,15,197.8002896694301,`ftol` termination condition is satisfied.
+confirmatory-260211-192,-1,3,0,True,2,16,197.6311100430306,`ftol` termination condition is satisfied.
+confirmatory-260211-192,-1,3,1,True,2,15,197.6311100431195,`ftol` termination condition is satisfied.
+confirmatory-260211-192,-1,4,0,True,2,16,197.54559225144615,`ftol` termination condition is satisfied.
+confirmatory-260211-192,-1,4,1,True,2,15,197.54559225140574,`ftol` termination condition is satisfied.
+confirmatory-260211-192,-1,5,0,True,2,16,197.50260518157674,`ftol` termination condition is satisfied.
+confirmatory-260211-192,-1,5,1,True,2,15,197.5026051817093,`ftol` termination condition is satisfied.
+confirmatory-260211-192,-1,6,0,True,2,15,197.48105513282758,`ftol` termination condition is satisfied.
+confirmatory-260211-192,-1,6,1,True,2,15,197.48105513271105,`ftol` termination condition is satisfied.
+confirmatory-260211-192,1,0,0,True,4,7,201.25302907697272,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-192,1,0,1,True,4,8,201.25302907692898,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-192,1,1,0,True,1,7,195.4920104804395,`gtol` termination condition is satisfied.
+confirmatory-260211-192,1,1,1,True,4,9,195.49201048039245,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-192,1,2,0,True,3,6,197.87101047182935,`xtol` termination condition is satisfied.
+confirmatory-260211-192,1,2,1,True,4,9,197.87101047195193,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-192,1,3,0,True,4,5,196.55801866223587,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-192,1,3,1,True,4,9,196.55801866217692,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-192,1,4,0,True,4,5,197.18340736869214,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-192,1,4,1,True,4,9,197.18340736879568,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-192,1,5,0,True,2,5,197.51940271409427,`ftol` termination condition is satisfied.
+confirmatory-260211-192,1,5,1,True,4,9,197.51940271395617,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-192,1,6,0,True,2,5,197.3494571712152,`ftol` termination condition is satisfied.
+confirmatory-260211-192,1,6,1,True,4,9,197.34945717123534,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-208,-1,0,0,True,2,7,59.85143632521606,`ftol` termination condition is satisfied.
+confirmatory-260211-208,-1,0,1,True,2,13,59.851436324354474,`ftol` termination condition is satisfied.
+confirmatory-260211-208,-1,1,0,True,2,8,60.65676642704973,`ftol` termination condition is satisfied.
+confirmatory-260211-208,-1,1,1,True,2,13,60.656766427052034,`ftol` termination condition is satisfied.
+confirmatory-260211-208,-1,2,0,True,2,7,60.2534337696767,`ftol` termination condition is satisfied.
+confirmatory-260211-208,-1,2,1,True,2,13,60.25343376873,`ftol` termination condition is satisfied.
+confirmatory-260211-208,-1,3,0,True,2,7,60.45506817449785,`ftol` termination condition is satisfied.
+confirmatory-260211-208,-1,3,1,True,2,13,60.45506817352816,`ftol` termination condition is satisfied.
+confirmatory-260211-208,-1,4,0,True,2,7,60.354227226529865,`ftol` termination condition is satisfied.
+confirmatory-260211-208,-1,4,1,True,2,13,60.35422722556997,`ftol` termination condition is satisfied.
+confirmatory-260211-208,-1,5,0,True,2,7,60.40464380105796,`ftol` termination condition is satisfied.
+confirmatory-260211-208,-1,5,1,True,2,13,60.40464380009677,`ftol` termination condition is satisfied.
+confirmatory-260211-208,-1,6,0,True,2,7,60.429855261620965,`ftol` termination condition is satisfied.
+confirmatory-260211-208,-1,6,1,True,2,13,60.42985526065698,`ftol` termination condition is satisfied.
+confirmatory-260211-208,1,0,0,True,2,8,62.95067683059123,`ftol` termination condition is satisfied.
+confirmatory-260211-208,1,0,1,True,2,9,62.95067684197429,`ftol` termination condition is satisfied.
+confirmatory-260211-208,1,1,0,True,2,7,60.91920403271981,`ftol` termination condition is satisfied.
+confirmatory-260211-208,1,1,1,True,2,9,60.919204027539934,`ftol` termination condition is satisfied.
+confirmatory-260211-208,1,2,0,True,2,7,60.05594441489178,`ftol` termination condition is satisfied.
+confirmatory-260211-208,1,2,1,True,2,9,60.05594441510258,`ftol` termination condition is satisfied.
+confirmatory-260211-208,1,3,0,True,2,7,60.47489439798442,`ftol` termination condition is satisfied.
+confirmatory-260211-208,1,3,1,True,2,9,60.474894396074326,`ftol` termination condition is satisfied.
+confirmatory-260211-208,1,4,0,True,2,7,60.262253751366615,`ftol` termination condition is satisfied.
+confirmatory-260211-208,1,4,1,True,2,9,60.26225375064552,`ftol` termination condition is satisfied.
+confirmatory-260211-208,1,5,0,True,2,7,60.36778205444446,`ftol` termination condition is satisfied.
+confirmatory-260211-208,1,5,1,True,2,9,60.36778205316181,`ftol` termination condition is satisfied.
+confirmatory-260211-208,1,6,0,True,2,7,60.42114015142941,`ftol` termination condition is satisfied.
+confirmatory-260211-208,1,6,1,True,2,9,60.421140149839,`ftol` termination condition is satisfied.
+confirmatory-260211-224,-1,0,0,True,2,11,101.42435479943498,`ftol` termination condition is satisfied.
+confirmatory-260211-224,-1,0,1,True,2,23,101.42435479943632,`ftol` termination condition is satisfied.
+confirmatory-260211-224,-1,1,0,True,4,11,102.51633602698,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-224,-1,1,1,True,2,25,102.51633602698037,`ftol` termination condition is satisfied.
+confirmatory-260211-224,-1,2,0,True,2,11,103.17121309752186,`ftol` termination condition is satisfied.
+confirmatory-260211-224,-1,2,1,True,2,27,103.17121120298339,`ftol` termination condition is satisfied.
+confirmatory-260211-224,-1,3,0,True,2,10,102.83422427764657,`ftol` termination condition is satisfied.
+confirmatory-260211-224,-1,3,1,True,2,26,102.83422427764265,`ftol` termination condition is satisfied.
+confirmatory-260211-224,-1,4,0,True,2,9,103.00031820353342,`ftol` termination condition is satisfied.
+confirmatory-260211-224,-1,4,1,True,2,24,103.00031820375023,`ftol` termination condition is satisfied.
+confirmatory-260211-224,-1,5,0,True,2,8,102.9166674343824,`ftol` termination condition is satisfied.
+confirmatory-260211-224,-1,5,1,True,2,23,102.91666743435266,`ftol` termination condition is satisfied.
+confirmatory-260211-224,-1,6,0,True,2,8,102.95834126612412,`ftol` termination condition is satisfied.
+confirmatory-260211-224,-1,6,1,True,2,22,102.95834126611615,`ftol` termination condition is satisfied.
+confirmatory-260211-224,1,0,0,True,1,14,105.11319659540271,`gtol` termination condition is satisfied.
+confirmatory-260211-224,1,0,1,True,1,33,105.11319659540571,`gtol` termination condition is satisfied.
+confirmatory-260211-224,1,1,0,True,4,12,103.44428761171787,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-224,1,1,1,True,4,28,103.44428761174292,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-224,1,2,0,True,2,11,102.68043044314783,`ftol` termination condition is satisfied.
+confirmatory-260211-224,1,2,1,True,4,24,102.68043044318267,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-224,1,3,0,True,4,12,103.05582514401326,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-224,1,3,1,True,4,27,103.05582514401229,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-224,1,4,0,True,1,12,102.86644366414342,`gtol` termination condition is satisfied.
+confirmatory-260211-224,1,4,1,True,4,30,102.86644366414198,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-224,1,5,0,True,1,12,102.96071975578796,`gtol` termination condition is satisfied.
+confirmatory-260211-224,1,5,1,True,4,28,102.9607197557883,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-224,1,6,0,True,1,12,102.91347725310315,`gtol` termination condition is satisfied.
+confirmatory-260211-224,1,6,1,True,4,30,102.91347725310251,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-240,-1,0,0,True,2,4,194.69409154191223,`ftol` termination condition is satisfied.
+confirmatory-260211-240,-1,0,1,True,2,5,194.6940915419088,`ftol` termination condition is satisfied.
+confirmatory-260211-240,-1,1,0,True,4,4,189.91713115354924,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-240,-1,1,1,True,2,5,189.9171311535487,`ftol` termination condition is satisfied.
+confirmatory-260211-240,-1,2,0,True,2,4,191.88287833343685,`ftol` termination condition is satisfied.
+confirmatory-260211-240,-1,2,1,True,2,5,191.8828783334574,`ftol` termination condition is satisfied.
+confirmatory-260211-240,-1,3,0,True,2,4,193.18059240513847,`ftol` termination condition is satisfied.
+confirmatory-260211-240,-1,3,1,True,2,5,193.18059240514103,`ftol` termination condition is satisfied.
+confirmatory-260211-240,-1,4,0,True,2,4,192.50504112327988,`ftol` termination condition is satisfied.
+confirmatory-260211-240,-1,4,1,True,2,5,192.50504112326985,`ftol` termination condition is satisfied.
+confirmatory-260211-240,-1,5,0,True,1,4,192.18732078791078,`gtol` termination condition is satisfied.
+confirmatory-260211-240,-1,5,1,True,2,5,192.1873207879047,`ftol` termination condition is satisfied.
+confirmatory-260211-240,-1,6,0,True,1,4,192.34451690353066,`gtol` termination condition is satisfied.
+confirmatory-260211-240,-1,6,1,True,2,5,192.3445169035214,`ftol` termination condition is satisfied.
+confirmatory-260211-240,1,0,0,True,1,4,194.01141874721907,`gtol` termination condition is satisfied.
+confirmatory-260211-240,1,0,1,True,2,5,194.011418747224,`ftol` termination condition is satisfied.
+confirmatory-260211-240,1,1,0,True,3,4,189.83183375396013,`xtol` termination condition is satisfied.
+confirmatory-260211-240,1,1,1,True,2,5,189.83183375396035,`ftol` termination condition is satisfied.
+confirmatory-260211-240,1,2,0,True,4,4,191.59495154320584,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-240,1,2,1,True,2,5,191.59495154318685,`ftol` termination condition is satisfied.
+confirmatory-260211-240,1,3,0,True,4,4,192.72332007727746,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-240,1,3,1,True,2,5,192.72332007728957,`ftol` termination condition is satisfied.
+confirmatory-260211-240,1,4,0,True,4,4,192.1389464362236,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-240,1,4,1,True,2,5,192.1389464362355,`ftol` termination condition is satisfied.
+confirmatory-260211-240,1,5,0,True,4,4,192.42611394709124,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-240,1,5,1,True,2,5,192.42611394709434,`ftol` termination condition is satisfied.
+confirmatory-260211-240,1,6,0,True,4,4,192.28127186917706,Both `ftol` and `xtol` termination conditions are satisfied.
+confirmatory-260211-240,1,6,1,True,2,5,192.28127186916575,`ftol` termination condition is satisfied.

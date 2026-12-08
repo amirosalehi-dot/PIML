@@ -1,0 +1,5 @@
+case_id,fixed_value,start,success,status,nfev,cost,message
+ppc-319-conservative-HN,-0.8906646779110363,0,True,2,211,1501.5702452502992,`ftol` termination condition is satisfied.
+ppc-319-conservative-HN,-0.8906646779110363,1,True,2,170,1501.5702452629164,`ftol` termination condition is satisfied.
+ppc-319-conservative-HN+DC,-0.8832910412829351,0,True,4,198,1501.7736327943408,Both `ftol` and `xtol` termination conditions are satisfied.
+ppc-319-conservative-HN+DC,-0.8832910412829351,1,True,4,240,1501.7736327944035,Both `ftol` and `xtol` termination conditions are satisfied.

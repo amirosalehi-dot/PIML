@@ -1,0 +1,12 @@
+{
+  "stage": "ablation",
+  "seconds": 71.89325682600611,
+  "peak_rss": 120668,
+  "rss_units": "KiB",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "config_sha256": "7c32ac1b90efac55c43cd669e929d927f8df04b642bc5a2deb5763e7d24a5f30",
+  "git_base": "3d9f57931bd9642096d7c9d3c94acb2e1222c14b"
+}

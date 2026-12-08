@@ -2,7 +2,7 @@
 
 ## Current checkpoint
 
-The project owner approved Phase 1 and authorized a draft Phase 2 PR. See the [Phase 2 report](docs/PHASE2.md) and [Phase 1 closeout](docs/PHASE1.md). The shared evaluator covers Debye, Cole–Cole and HN, with an optional DC conductivity term. The deterministic study produced 16 cases and verified all analytic peak frequencies against direct numerical maximization. Review the held-band edge and conductivity diagnostics before designing the Phase 3 identifiability study. Wait for explicit approval before starting Phase 3.
+The project owner authorized Phase 2.1 and Phase 3. Start with the [Phase 3 executive report](docs/PHASE3_RESULTS.md), [experimental corrections](docs/PHASE2_1_CORRECTIONS.md) and [Phase 4 readiness gate](docs/PHASE4_READINESS.md). The original raw files, 16 Phase 2 fixtures and earlier reviewed outputs are preserved. See the frozen protocol, pilot, 1,024 confirmatory cases, 768 paired runs, PPC diagnostics, and post-confirmation profile-grid refinement. Approval is needed to move to Phase 4.
 
 ## Original starting prompt
 

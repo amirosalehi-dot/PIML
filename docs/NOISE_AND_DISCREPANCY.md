@@ -1,0 +1,9 @@
+# Noise, instrument effects and physical discrepancy
+
+Define y=F(θ)+d+b+e. The generator stores the clean forward curve F, separately generated physical discrepancy d, instrument bias b and random perturbations e together with the resulting observations and predictions. NPZ sample matrices carry columns, per-case IDs and offsets, and a retained mask. The missing-band arm retains the excluded measurements for auditing.
+
+The primary covariance conditions are iid Gaussian, externally reference-relative Gaussian, heteroscedastic by frequency, AR(1) at 0.60/0.85 by sorted sample index, and a separable frequency/cross-component covariance. The cross-component arm includes different marginal scales for ε′ and ε″. Changing the grid changes the meaning of ordinal correlation. AR coefficients are stress values. The autocorrelation in a fitted PPC residual includes model mismatch and possible instrument bias.
+
+Paired controls share generating systems and random draws where applicable. The additional relaxation is an asymmetric second HN component. Debye and Cole–Cole fits to HN test shape mismatch. Conductivity omission removes a physical contribution from the fitting model. Bias implementations include a real gain and smooth loss trend, fixed-frequency loss steps and isolated outliers. The correlational misweighting experiment uses the same correlated observations with iid fitting weights. The instrument-step arm has no effect when the grid ends below its first 52.916 kHz threshold. Noise-free, same-family cases verify the estimator under known physics and are recorded separately from mismatched tests.
+
+Interview explanation: repeating one residual curve does not separate systematic physics, fixture bias and random noise. We simulate each contribution independently to diagnose which failure is caused by which mechanism. [Design code](../phase3_design.py) · [Phase 2.1 evidence](INSTRUMENT_ARTIFACT_ANALYSIS.md)
