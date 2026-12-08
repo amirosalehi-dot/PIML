@@ -131,7 +131,7 @@ class Fit:
     starts: list
 
 
-def fit_spectrum(f, y, model, whiten, *, fixed=None, anchor=None, extra=2.):
+def fit_spectrum(f, y, model, whiten, *, fixed=None, anchor=None, extra=2., max_nfev=160):
     active=ACTIVE[model]
     free=[i for i in active if fixed is None or i!=fixed[0]]
     lo,hi=bounds(f,extra)
@@ -169,7 +169,7 @@ def fit_spectrum(f, y, model, whiten, *, fixed=None, anchor=None, extra=2.):
     for k,p in enumerate(starts):
         try:
             result=least_squares(residual,np.clip(p[free],lo[free],hi[free]),jac=derivative,
-                                 bounds=(lo[free], hi[free]),max_nfev=160,x_scale="jac",
+                                 bounds=(lo[free], hi[free]),max_nfev=max_nfev,x_scale="jac",
                                  ftol=1e-8,xtol=1e-8,gtol=1e-8)
             success=result.success and np.isfinite(result.cost)
             records.append(dict(start=k,success=success,status=result.status,nfev=result.nfev,cost=2*result.cost,

@@ -1,0 +1,21 @@
+# Ten Phase 3 interview questions and answers
+
+1. **How can Debye spectra fit well with a wrong time constant?** Well below the loss peak, ε′ sees ε∞+Δε and ε″ sees Δετ. Different parameter pairs can preserve those combinations closely. Well above the peak the leading loss sees Δε/τ. The finite observations often have too little curvature to resolve the remaining direction. [Derivation](MATHEMATICAL_DERIVATIONS.md)
+
+2. **What makes ideal HN identifiable when your numerical fit can still fail?** Ideal exact spectral tails identify DC conduction and the static/high-frequency levels. The low and high dipolar slopes determine α and αβ, and the peak determines τ. These tail limits require exact response knowledge under a single-component model. Sparse, noisy, finite-band extrapolation is unstable. [Structural argument](STRUCTURAL_IDENTIFIABILITY.md)
+
+3. **Which relaxation time do you compare across models?** The dipolar peak time, 1/(2πfpeak), has a common spectral definition. HN's scale τ differs because the exponents change the peak's location relative to ωτ=1. Conductivity can change the maximum of total loss even when the pure dipolar peak stays fixed. [Forward verification](PHASE2.md)
+
+4. **Why can condition numbers change when the physics is identical?** Changing units rescales Jacobian columns. The raw σ column has units per S/m and can overwhelm columns expressed per decade or permittivity unit. Dimensionless scaling and noise whitening reveal geometry in declared coordinates. Even then local rank is only a tangent diagnostic. [Sensitivity](SENSITIVITY_ANALYSIS.md)
+
+5. **What happens to Fisher information when nuisance parameters are free?** Project the whitened target derivative onto the nuisance span and keep the squared norm of the residual. In the confirmatory HN+DC systems, the median retained fraction was about 0.28%, much smaller than the conditional information obtained by holding nuisance parameters fixed. [Fisher information](FISHER_INFORMATION.md)
+
+6. **Can correlated noise ever help a parameter contrast?** With fixed marginal variance, positive correlation shifts covariance eigenvalues. Smooth common modes have more variance, while some contrasts have less. On matched grids, the AR(1) 0.85 target SD ratio ranged from 0.75 to 2.04 relative to iid. That is a statement about the covariance assumed and the geometry of the target, with no claim about a universal benefit. [Paired controls](../results/phase3/controls/paired_covariance_information.csv)
+
+7. **Why did a nominal 95% profile set initially include truth only about 79% of the time?** A coarse grid connected rapidly rising costs to the minimum by linear interpolation and often placed crossings too close to the center. Actual reoptimization at refinements raised inclusion from 45/57 to 55/57 on the same cases. Model mismatch and finite samples still need independent checks. [Practical identifiability](PRACTICAL_IDENTIFIABILITY.md)
+
+8. **Give a numerical example of false confidence.** The second-relaxation arm produced a case accepted by the rule with a 0.163-decade profile width and a residual p-value of 0.128. Its primary peak estimate erred by 0.215 decade. The single-component fit could approximate the sum without recovering either individual timescale. [Ablation table](../results/phase3/ablation/recovery.csv)
+
+9. **How can one-frequency deletion look safe while frequency-window changes matter?** Individual deletions perturb one local contribution. Adding an entire tail changes the objective, relative leverage and available shape information simultaneously. On PPC 324 K the historical HN peak is 1.07 kHz and a single-bin deletion moves it at most 1.8%, while the full sweep moves it to 1.48 kHz. [Instrument and window analysis](INSTRUMENT_ARTIFACT_ANALYSIS.md)
+
+10. **Why preserve the 315 K value and restrict Zenodo's role?** PPC 315 K's published value implies 2.39 Hz while the sampled maximum and leave-one-temperature VFT extrapolation are about 23 and 22 Hz. The cause remains undocumented. For Zenodo, a large fraction of measured loss tangents is below the applicable probe recommendation, and four materials share features. Preserving discrepancies and restricting claim scope makes later validation falsifiable. [315 K discrepancy](PPC_DISCREPANCY_ANALYSIS.md) · [Experiment limits](EXPERIMENTAL_LIMITATIONS.md)

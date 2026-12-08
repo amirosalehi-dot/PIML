@@ -1,6 +1,6 @@
 # Start here
 
-Read the [Phase 1 closeout](docs/PHASE1.md) and the [repository README](README.md) first. The owner approved Phase 1. The [Phase 2 report](docs/PHASE2.md) is ready for review. The original Windsurf setup instructions below document the initial project workflow.
+Read the [Phase 1 closeout](docs/PHASE1.md) and the [repository README](README.md) first. The [Phase 3 review package](docs/PHASE3_RESULTS.md) and [experimental corrections](docs/PHASE2_1_CORRECTIONS.md) describe the current checkpoint. The original Windsurf setup instructions below document the initial project workflow.
 
 ## Original Windsurf setup
 Version 2 includes the research history. Begin with docs/EVIDENCE.md and docs/ROADMAP.md. See docs/METHODS.md for equations and docs/literature.csv for preliminary sources. The separate thermal-property project lives in related/openpoly/.

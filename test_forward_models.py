@@ -110,3 +110,24 @@ class ForwardModelTests(unittest.TestCase):
     def test_float32_frequency_promotes_to_float64_kernel(self):
         self.assertEqual(relative_permittivity(np.array([1, 10], dtype=np.float32), 2, .4, 1e-3).dtype,
                          np.dtype(np.complex128))
+
+    def test_against_independent_real_polar_reference(self):
+        rng = np.random.default_rng(42)
+        f = np.geomspace(.1, 1e7, 121)
+        omega = 2 * np.pi * f
+        for _ in range(160):
+            einf = rng.uniform(1, 4)
+            strength = rng.uniform(.01, 2)
+            tau = 10 ** rng.uniform(-9, 1)
+            alpha, beta = rng.uniform(.15, 1, size=2)
+            sigma = 10 ** rng.uniform(-14, -8)
+            x = (omega * tau) ** alpha
+            re = 1 + x * np.cos(np.pi * alpha / 2)
+            im = x * np.sin(np.pi * alpha / 2)
+            amplitude = strength / np.hypot(re, im) ** beta
+            angle = beta * np.arctan2(im, re)
+            expected = (einf + amplitude * np.cos(angle)
+                        - 1j * (amplitude * np.sin(angle) + sigma / (omega * EPSILON_0_F_M)))
+            actual = relative_permittivity(f, einf, strength, tau,
+                                           alpha=alpha, beta=beta, sigma_dc_s_m=sigma)
+            np.testing.assert_allclose(actual, expected, rtol=5e-15, atol=1e-16)

@@ -67,3 +67,18 @@ class IdentifiabilityTests(unittest.TestCase):
         np.testing.assert_array_equal(d,0)
         self.assertTrue(np.any(b.imag<0))
         self.assertTrue(np.all(np.isfinite(base)))
+
+    def test_preregistered_design_replays_and_keeps_group_ids(self):
+        import json
+        from pathlib import Path
+        from phase3_design import primary_design
+
+        cfg = json.loads(Path("configs/phase3.json").read_text())
+        a = list(primary_design(cfg, cfg["pilot_seed"], 2, "pilot"))
+        b = list(primary_design(cfg, cfg["pilot_seed"], 2, "pilot"))
+        self.assertEqual(len({row[0]["system_id"] for row in a}), 4)
+        for (desc_a, f_a, p_a, seed_a, _), (desc_b, f_b, p_b, seed_b, _) in zip(a, b, strict=True):
+            self.assertEqual(desc_a, desc_b)
+            np.testing.assert_array_equal(f_a, f_b)
+            np.testing.assert_array_equal(p_a, p_b)
+            np.testing.assert_array_equal(seed_a.generate_state(4), seed_b.generate_state(4))

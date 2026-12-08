@@ -2,7 +2,7 @@
 
 Can a measurement policy choose fewer frequencies while preserving the ability to reconstruct the unmeasured complex spectrum and estimate a relaxation time when the data support it?
 
-**Phase 2 is ready for review.** The [Phase 2 report](docs/PHASE2.md) records 16 synthetic cases and the shared Debye, Cole–Cole and Havriliak–Negami forward evaluator. The approved [Phase 1 closeout](docs/PHASE1.md) contains the experimental feasibility studies.
+**Phase 3 is ready for review.** Start with the [identifiability results](docs/PHASE3_RESULTS.md), [Phase 2.1 correction log](docs/PHASE2_1_CORRECTIONS.md), and [Phase 4 readiness recommendation](docs/PHASE4_READINESS.md). Earlier [Phase 1 measurements](docs/PHASE1.md) and [Phase 2 verification fixtures](docs/PHASE2.md) are preserved.
 
 ## Start with the findings
 
@@ -38,3 +38,7 @@ python phase2_forward.py
 ```
 
 The generator writes the [case manifest](results/phase2/cases.csv), [noiseless spectra](results/phase2/spectra.csv), [peak checks](results/phase2/peak_checks.csv), and [coverage figure](results/phase2/peak_coverage.png).
+
+## Reproduce Phases 2.1 and 3
+
+See the [Phase 3 reproduction commands](docs/PHASE3_RESULTS.md#reproduce-and-inspect-the-deliverables) for the instrument audit, preregistered runs, supplementary diagnostic controls and figures.

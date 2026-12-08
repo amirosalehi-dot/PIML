@@ -1,0 +1,13 @@
+arm,comparator,systems,paired_draws,change_recovery,resample_low,resample_high,pairs_with_both_fits,median_change_absolute_error
+assume_iid,matched,32,64,0.0,0.0,0.0,64,4.224750301884406e-05
+calibration_bias,matched,32,64,-0.0625,-0.171875,0.046875,64,0.001082588331168255
+fit_cole_cole,matched,32,64,-0.15625,-0.296875,-0.03125,64,0.03585727201127509
+fit_debye,matched,32,64,-0.0625,-0.125,-0.015625,64,0.011214782633609532
+instrument_step,matched,32,64,0.0,0.0,0.0,64,0.0
+isolated_outlier,matched,32,64,-0.140625,-0.25,-0.046875,64,0.010435357993946237
+matched,matched,32,64,0.0,0.0,0.0,64,0.0
+matched_conductive,matched,32,64,0.0,0.0,0.0,64,5.015633438376632e-05
+missing_band,matched,32,64,-0.03125,-0.078125,0.0,64,0.004375922413652034
+noise_free,matched,32,64,0.0625,0.0,0.140625,64,-0.010031228969650474
+omit_conductivity,matched_conductive,32,64,-0.390625,-0.546875,-0.21875,64,0.029881812989263068
+second_relaxation,matched,32,64,-0.5625,-0.734375,-0.375,64,0.13126828607475804

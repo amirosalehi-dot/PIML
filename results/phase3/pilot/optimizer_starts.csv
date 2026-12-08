@@ -1,0 +1,65 @@
+case_id,stage,fixed,start,success,status,nfev,cost,message
+pilot-1729-0,fit,,0,True,2,82,80.19186713519258,`ftol` termination condition is satisfied.
+pilot-1729-0,fit,,1,True,2,38,80.19186695137533,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-7.798179868358115,0,True,2,52,80.56328336410309,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-7.798179868358115,1,True,2,41,80.56328336603845,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-7.18106951084535,0,True,2,34,80.40928808137919,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-7.18106951084535,1,True,2,22,80.40928808146106,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-6.581069510845349,0,True,2,19,80.26462012079608,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-6.581069510845349,1,True,2,20,80.26462012045266,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-6.28106951084535,0,True,2,9,80.21310543545535,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-6.28106951084535,1,True,2,21,80.21310543508676,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-6.14106951084535,0,True,2,9,80.19839430866895,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-6.14106951084535,1,True,2,26,80.19839432030254,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-6.06106951084535,0,True,2,7,80.19356421346981,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-6.06106951084535,1,True,2,26,80.19356422193607,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-6.02106951084535,0,True,2,6,80.19229167397337,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-6.02106951084535,1,True,2,28,80.19229166649622,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-5.98106951084535,0,True,2,2,80.19186693933203,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-5.98106951084535,1,True,2,25,80.19186693929905,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-5.94106951084535,0,True,2,5,80.1923673057747,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-5.94106951084535,1,True,2,25,80.19236729746137,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-5.90106951084535,0,True,2,6,80.19388308110427,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-5.90106951084535,1,True,2,25,80.1938830543559,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-5.82106951084535,0,True,2,7,80.2004057071458,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-5.82106951084535,1,True,2,18,80.20040571383838,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-5.68106951084535,0,True,2,8,80.22626417813574,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-5.68106951084535,1,True,2,27,80.22626418281394,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-5.38106951084535,0,True,2,9,80.44996687216727,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-5.38106951084535,1,True,2,18,80.449966878979,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-4.78106951084535,0,True,2,17,83.91635379115398,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-4.78106951084535,1,True,2,20,83.91635460236596,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-3.9810695108453498,0,True,2,11,93.4370915365083,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,-3.9810695108453498,1,True,2,17,93.43709153446999,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,1.201820131641885,0,True,2,24,97.57499794342444,`ftol` termination condition is satisfied.
+pilot-1729-0,profile-log10_tau_peak-bounds-2.0,1.201820131641885,1,True,2,35,97.5749979431976,`ftol` termination condition is satisfied.
+pilot-1729-1,fit,,0,True,2,24,11.89413326332499,`ftol` termination condition is satisfied.
+pilot-1729-1,fit,,1,True,4,30,11.894133263325413,Both `ftol` and `xtol` termination conditions are satisfied.
+pilot-1729-2,fit,,0,True,2,15,95.815969997099,`ftol` termination condition is satisfied.
+pilot-1729-2,fit,,1,True,2,12,95.81596999710476,`ftol` termination condition is satisfied.
+pilot-1729-3,fit,,0,True,4,9,9.508189897359243,Both `ftol` and `xtol` termination conditions are satisfied.
+pilot-1729-3,fit,,1,True,4,8,9.508189897357902,Both `ftol` and `xtol` termination conditions are satisfied.
+pilot-1729-4,fit,,0,True,2,17,69.22739796900257,`ftol` termination condition is satisfied.
+pilot-1729-4,fit,,1,True,2,28,69.22739796902664,`ftol` termination condition is satisfied.
+pilot-1729-5,fit,,0,True,2,10,1.9200192558511,`ftol` termination condition is satisfied.
+pilot-1729-5,fit,,1,True,4,11,1.9200192558509175,Both `ftol` and `xtol` termination conditions are satisfied.
+pilot-1729-6,fit,,0,True,2,13,170.092459621184,`ftol` termination condition is satisfied.
+pilot-1729-6,fit,,1,True,2,20,170.09245962128392,`ftol` termination condition is satisfied.
+pilot-1729-7,fit,,0,True,2,10,66.0064471996489,`ftol` termination condition is satisfied.
+pilot-1729-7,fit,,1,True,2,12,66.00644719971925,`ftol` termination condition is satisfied.
+pilot-1729-8,fit,,0,True,2,9,101.37276818932739,`ftol` termination condition is satisfied.
+pilot-1729-8,fit,,1,True,2,12,101.37276818941507,`ftol` termination condition is satisfied.
+pilot-1729-9,fit,,0,True,2,6,19.682329493649068,`ftol` termination condition is satisfied.
+pilot-1729-9,fit,,1,True,2,45,1803173.2039957002,`ftol` termination condition is satisfied.
+pilot-1729-10,fit,,0,False,0,160,197.55700812165546,The maximum number of function evaluations is exceeded.
+pilot-1729-10,fit,,1,False,0,160,197.5569613376371,The maximum number of function evaluations is exceeded.
+pilot-1729-11,fit,,0,False,0,160,22.9050253383813,The maximum number of function evaluations is exceeded.
+pilot-1729-11,fit,,1,True,2,25,29.163325267209395,`ftol` termination condition is satisfied.
+pilot-1729-12,fit,,0,True,2,35,200.83494352131498,`ftol` termination condition is satisfied.
+pilot-1729-12,fit,,1,True,2,34,200.83494352131112,`ftol` termination condition is satisfied.
+pilot-1729-13,fit,,0,True,2,10,86.21155678293239,`ftol` termination condition is satisfied.
+pilot-1729-13,fit,,1,True,2,12,86.211556781141,`ftol` termination condition is satisfied.
+pilot-1729-14,fit,,0,False,0,160,67.33407859589185,The maximum number of function evaluations is exceeded.
+pilot-1729-14,fit,,1,False,0,160,67.33491785806793,The maximum number of function evaluations is exceeded.
+pilot-1729-15,fit,,0,True,2,15,9.653295319360087,`ftol` termination condition is satisfied.
+pilot-1729-15,fit,,1,True,2,18,9.65329531936099,`ftol` termination condition is satisfied.

@@ -17,4 +17,4 @@ December 8, 2026. Origin's Phase 1 and Phase 2 tips were the reviewed commits `8
 
 [Instrument limitations and working classifications](EXPERIMENTAL_LIMITATIONS.md) · [Discontinuity audit](INSTRUMENT_ARTIFACT_ANALYSIS.md) · [315 K discrepancy](PPC_DISCREPANCY_ANALYSIS.md) · [Numerical domain](NUMERICAL_STABILITY.md)
 
-Reproduce with `python -m unittest -v` and `python phase21.py` from the repository root. The script writes separate outputs under `results/phase21` and verifies existing source hashes via the original readers.
+The corrected core regenerated all three Phase 2 data CSVs and both prior experimental fit-summary CSVs byte-for-byte against the independently rerun baseline. Reproduce with `python -m unittest -v` and `python phase21.py` from the repository root. The script writes separate outputs under `results/phase21` and verifies existing source hashes via the original readers.
